@@ -1,0 +1,566 @@
+.contact-page h2,
+.contact-page h2 {
+  font-family: "Times New Roman", serif;
+  font-weight: 400;
+}
+.contact-page .faq-item button span {
+  font-family: "Marcellus", serif;
+  font-weight: 400;
+}
+.contact-intro {
+  height: auto;
+  min-height: 871rem;
+  padding: 110rem 0 70rem;
+}
+.contact-page #inquiry {
+  scroll-margin-top: calc(106rem + 32px);
+}
+.contact-page #business-inquiries {
+  scroll-margin-top: calc(106rem - 8px);
+}
+.contact-page #referral {
+  scroll-margin-top: calc(106rem + 60px);
+}
+.self-referral-intro {
+  max-width: 850rem;
+  color: #435271;
+  font-size: 20rem;
+  line-height: 1.5;
+  text-align: center;
+  margin: 0 auto 40rem;
+}
+.self-referral-contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8rem 16rem;
+  margin: 0 auto 24rem;
+  color: #435271;
+  font-family: "DM Sans", sans-serif;
+  font-size: 20rem;
+  text-align: center;
+}
+.self-referral-contact a {
+  color: #01569f;
+  font-weight: 700;
+  text-decoration: none;
+}
+.contact-inquiry h3 {
+  color: #435271;
+  font:
+    32rem "Times New Roman",
+    serif;
+  margin: 0;
+}
+.contact-page .inquiry-form > .inquiry-form-intro,
+.contact-page .inquiry-form > .business-copy {
+  grid-column: 1 / -1;
+}
+.contact-page .inquiry-form-intro {
+  display: grid;
+  gap: 18rem;
+}
+.contact-page .inquiry-form-intro .inquiry-guidance {
+  margin-bottom: 0;
+}
+.business-inquiry-form {
+  margin-top: 43rem;
+}
+.contact-inquiry .business-copy {
+  border-top: 1px solid #cdd8ef;
+  padding-top: 30rem;
+}
+.contact-inquiry .business-heading {
+  margin-bottom: 15rem;
+}
+.contact-inquiry .business-intro {
+  color: #435271;
+  font-size: 17rem;
+  line-height: 1.5;
+  margin: 0;
+}
+.business-inquiry-form textarea {
+  grid-column: 1 / -1;
+}
+.contact-intro h2,
+.self-referral h2 {
+  font-size: 70rem;
+  line-height: 1.15;
+  color: #435271;
+  margin: 20rem 0 45rem;
+}
+.contact-columns {
+  display: grid;
+  grid-template-columns: 600rem 646rem;
+  gap: 74rem;
+}
+.contact-information {
+  position: sticky;
+  top: 130px;
+  align-self: start;
+}
+.contact-detail {
+  font-size: 25rem;
+  margin: 0 0 30rem;
+  gap: 25rem;
+  line-height: 1.45;
+}
+.contact-detail small {
+  font-size: 20rem;
+}
+.contact-detail a {
+  text-decoration: none;
+}
+.line-icon {
+  width: 44rem;
+  height: 48rem;
+  flex: 0 0 44rem;
+  color: #01569f;
+  font-size: 48rem;
+}
+.email-details {
+  align-items: flex-start;
+  font-size: 20rem;
+}
+.email-details a {
+  font-weight: bold;
+  color: #01569f;
+  text-decoration: underline;
+}
+.email-details .email-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14rem;
+  width: 100%;
+}
+.email-details .email-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  line-height: 1.35;
+}
+.email-details .email-dept {
+  font-size: 16rem;
+  font-weight: 600;
+  color: #2c3a55;
+  text-transform: uppercase;
+  letter-spacing: 0.5rem;
+}
+.inquiry-guidance {
+  background: #edf7ff;
+  border-left: 4rem solid #01569f;
+  padding: 16rem 20rem;
+  border-radius: 8rem;
+  margin-bottom: 24rem;
+}
+.inquiry-guidance p {
+  font-size: 17rem;
+  line-height: 1.5;
+  color: #2c3a55;
+  margin: 0;
+}
+.inquiry-guidance a {
+  color: #01569f;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.form-trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.contact-inquiry > p {
+  font-size: 18rem;
+  line-height: 1.5;
+  margin: 0 0 25rem;
+}
+.contact-page .inquiry-form {
+  gap: 24rem 26rem;
+}
+.contact-page .inquiry-form textarea {
+  height: 96rem;
+}
+.self-referral {
+  height: auto;
+  min-height: 2064rem;
+  background: #f7f5fc;
+  padding: 100rem 0;
+}
+.self-referral h2 {
+  text-align: center;
+  margin: 0 0 16rem;
+}
+.self-referral-embed {
+  display: block;
+  width: 100%;
+  height: 1800px;
+  max-height: none;
+  border: 0;
+}
+.referral-notes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25rem;
+  max-width: 1100rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.referral-notes p {
+  font-size: 18rem;
+  line-height: 1.25;
+  color: #435271;
+  margin: 0;
+  text-align: center !important;
+}
+.referral-notes .processing-note {
+  width: 100%;
+  max-width: 646rem;
+  justify-self: center;
+  box-sizing: border-box;
+  background: white;
+  border: 2rem solid #a7c6eb;
+  border-left: 8rem solid #01569f;
+  border-radius: 8rem;
+  padding: 18rem 32rem;
+  font-size: 20rem;
+  color: #222;
+  text-align: justify;
+}
+.referral-thanks {
+  max-width: 1100rem;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 18rem;
+  line-height: 1.35;
+  color: #435271;
+  text-align: center;
+  margin: 45rem auto 55rem;
+}
+.referral-form {
+  background: white;
+  border-radius: 40rem;
+  padding: 75rem 98rem 110rem;
+}
+.referral-form h2 {
+  margin: 0 0 40rem;
+}
+.patient-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28rem;
+}
+.patient-fields[hidden] {
+  display: none !important;
+}
+.date-field {
+  position: relative;
+  display: block;
+  min-width: 0;
+}
+.date-field > span {
+  position: absolute;
+  left: 20rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9299a6;
+  font:
+    16rem Arial,
+    sans-serif;
+  pointer-events: none;
+  display: none;
+}
+.date-field input:focus + span,
+.date-field input:valid + span {
+  display: none;
+}
+.referral-form input,
+.referral-form select,
+.referral-form textarea {
+  font:
+    16rem Arial,
+    sans-serif;
+  border: 2rem solid #cdd8ef;
+  background: #f7f5fc;
+  color: #435271;
+  border-radius: 7rem;
+  padding: 14rem 20rem;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+  height: 54rem;
+}
+.referral-form input[type="date"] {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: textfield;
+  appearance: none;
+  background-color: #f7f5fc;
+}
+.referral-form input[type="date"]::-webkit-date-and-time-value {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 0;
+  min-height: 1.2em;
+  line-height: normal;
+}
+.referral-form input[type="date"]::-webkit-calendar-picker-indicator {
+  display: block;
+  cursor: pointer;
+  opacity: 0.7;
+}
+.referral-form input[type="date"]::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}
+.referral-form input::placeholder,
+.referral-form textarea::placeholder {
+  color: #9299a6;
+  opacity: 1;
+}
+.referral-form select {
+  color: #2c3a55;
+}
+.address-fields {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20rem;
+  margin: 28rem 0 40rem;
+}
+.referral-form input[type="file"] {
+  padding: 10rem 14rem;
+  margin-bottom: 35rem;
+  color: #2c3a55;
+}
+.referral-form > h2:nth-of-type(2) {
+  margin: 60rem 0 40rem;
+}
+.insurance-fields {
+  display: grid;
+  gap: 28rem;
+  margin-bottom: 40rem;
+}
+.referral-form textarea {
+  height: 204rem;
+  resize: vertical;
+}
+.referral-form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 646rem;
+  max-width: 100%;
+  height: 60rem;
+  border: 0;
+  margin: 60rem auto 0;
+  font-size: 27rem;
+}
+.form-status {
+  color: #435271;
+  font-size: 20rem;
+}
+.self-referral:has(.form-status:not([hidden])),
+.contact-intro:has(.form-status:not([hidden])) {
+  height: auto;
+}
+.contact-policies {
+  height: 792rem;
+  padding: 110rem 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40rem;
+}
+.contact-policies article {
+  background: #edf7ff;
+  border-radius: 20rem;
+  padding: 48rem 44rem;
+  color: #435271;
+}
+.contact-policies img {
+  height: 62rem;
+  width: 62rem;
+  object-fit: contain;
+  object-position: left center;
+  margin-bottom: 24rem;
+}
+.contact-policies h3 {
+  font:
+    24rem Arial,
+    sans-serif;
+  margin: 0 0 12rem;
+}
+.contact-policies p {
+  font:
+    18rem/1.55 Arial,
+    sans-serif;
+  margin: 0;
+  text-align: justify;
+}
+.contact-policies dl {
+  margin: 20rem 0 0;
+}
+.contact-policies dt {
+  font-size: 17rem;
+  margin-top: 20rem;
+}
+.contact-policies dd {
+  font-size: 26rem;
+  margin: 4rem 0 0;
+}
+.contact-page .hv2-faq {
+  height: auto;
+}
+@media (max-width: 767px) {
+  .date-field > span {
+    display: block;
+  }
+}
+@media (max-width: 1024px) {
+  .contact-intro {
+    height: auto;
+    padding: 55rem 0;
+  }
+  .contact-intro h2,
+  .self-referral h2 {
+    font-size: 44rem;
+  }
+  .contact-form-options {
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 35rem;
+  }
+  .contact-form-options .primary-btn {
+    width: 100%;
+  }
+  .contact-page #referral,
+  .contact-page #inquiry {
+    scroll-margin-top: 92px;
+  }
+  .contact-page #business-inquiries {
+    scroll-margin-top: 72px;
+  }
+  .contact-columns {
+    grid-template-columns: 1fr;
+    gap: 35rem;
+  }
+  .contact-information {
+    position: static;
+  }
+  .contact-detail {
+    font-size: 22rem;
+  }
+  .email-details {
+    font-size: 18rem;
+    overflow-wrap: anywhere;
+  }
+  .contact-inquiry > p {
+    font-size: 20rem;
+  }
+  .contact-page .inquiry-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .contact-page .contact-inquiry .inquiry-form > :not(.form-trap) {
+    grid-column: 1 / -1;
+  }
+  .self-referral {
+    height: auto;
+    padding: 55rem 0;
+  }
+  .referral-notes {
+    grid-template-columns: 1fr;
+    gap: 25rem;
+  }
+  .referral-notes p,
+  .referral-thanks {
+    font-size: 20rem;
+  }
+  .referral-thanks {
+    margin: 30rem 0;
+  }
+  .referral-form {
+    padding: 35rem 22rem;
+    border-radius: 25rem;
+  }
+  .patient-fields,
+  .address-fields {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18rem;
+  }
+  .address-fields {
+    margin: 18rem 0;
+  }
+  .referral-form input,
+  .referral-form select,
+  .referral-form textarea {
+    font-size: 20rem;
+    height: 60rem;
+    padding: 12rem;
+  }
+  .date-field > span {
+    left: 12rem;
+    font-size: 20rem;
+  }
+  .referral-form textarea {
+    height: 170rem;
+  }
+  .referral-form h2 {
+    font-size: 38rem;
+  }
+  .referral-form input[type="file"] {
+    font-size: 16rem;
+  }
+  .referral-form > h2:nth-of-type(2) {
+    margin-top: 45rem;
+  }
+  .insurance-fields {
+    gap: 18rem;
+  }
+  .contact-policies {
+    height: auto;
+    padding: 55rem 0;
+    grid-template-columns: 1fr;
+    gap: 25rem;
+  }
+  .contact-policies article {
+    padding: 35rem;
+  }
+  .contact-policies p {
+    font-size: 20rem;
+  }
+  .contact-page .hv2-faq {
+    height: auto;
+  }
+}
+.contact-page .contact-detail .line-icon {
+  display: block;
+  width: 44rem;
+  height: 48rem;
+  flex: 0 0 44rem;
+  object-fit: contain;
+}
+.contact-page .contact-detail.email-details {
+  align-items: flex-start;
+}
+.contact-page .contact-detail.email-details .line-icon {
+  margin-top: 8rem;
+}
+
+@media (min-width: 1024.02px) {
+  .contact-intro:has(.business-inquiry-form) {
+    min-height: 0;
+    padding-bottom: 90rem;
+  }
+}
+
+.contact-page main .referral-notes > p,
+.contact-page main .referral-thanks {
+  text-align: center !important;
+}

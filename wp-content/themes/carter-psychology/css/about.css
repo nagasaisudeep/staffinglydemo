@@ -1,0 +1,358 @@
+/* Desktop dimensions follow the supplied 3840 × 14766 design at half scale. */
+.about-hero {
+  height: 457rem;
+  position: relative;
+  overflow: hidden;
+}
+.about-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.about-hero h1 {
+  position: absolute;
+  top: 247rem;
+  margin: 0;
+  font:
+    80rem Arial,
+    sans-serif;
+  line-height: 1.15;
+  color: white;
+}
+.about-intro {
+  height: 943rem;
+  padding: 100rem 0;
+  display: grid;
+  grid-template-columns: 646rem 614rem;
+  gap: 60rem;
+  align-items: center;
+}
+.about-intro > picture {
+  display: block;
+  width: 646rem;
+  height: 743rem;
+  background-color: #edf1f5;
+  border-radius: 20rem;
+  overflow: hidden;
+}
+.about-team {
+  width: 646rem;
+  height: 743rem;
+  object-fit: cover;
+  border-radius: 20rem;
+}
+.about-intro h2 {
+  font-size: 50rem;
+  line-height: 1.12;
+  text-align: justify;
+  color: #435271;
+  margin: 0 0 40rem;
+  font-weight: 400;
+}
+.about-intro p {
+  font-size: 18rem;
+  line-height: 1.5;
+  text-align: justify;
+  margin: 0 0 40rem;
+}
+.about-intro .arrow-btn {
+  margin-top: 95rem;
+}
+.patient-policies {
+  height: auto;
+  padding: 100rem 0 65rem;
+}
+.patient-policies h2 {
+  margin: 0 0 60rem;
+  font-size: 70rem;
+}
+.policy-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30rem;
+}
+.policy-grid article {
+  height: auto;
+  padding: 32rem;
+  background: #edf7ff;
+  border-radius: 20rem;
+  color: #435271;
+}
+.policy-grid img {
+  height: 74rem;
+  width: 76rem;
+  object-fit: contain;
+  object-position: left center;
+  margin-bottom: 28rem;
+}
+.policy-grid h3 {
+  font:
+    24rem Arial,
+    sans-serif;
+  margin: 0 0 12rem;
+}
+.policy-grid p {
+  font:
+    18rem/1.28 Arial,
+    sans-serif;
+  margin: 0;
+}
+
+.home-v2.about-page main .patient-policies .policy-grid p {
+  text-align: left !important;
+}
+.about-contact {
+  height: 578rem;
+  background: #f7f5fc;
+  padding: 100rem 0;
+  text-align: center;
+}
+.about-contact h2 {
+  font-size: 70rem;
+  line-height: 1.17;
+  font-weight: 400;
+  color: #435271;
+  margin: 0 0 60rem;
+}
+.about-contact .primary-btn {
+  display: inline-flex;
+  width: 318rem;
+  height: 60rem;
+  font-size: 28rem;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+  text-align: center;
+}
+.about-page .hv2-services {
+  height: 1675rem;
+  padding: 100rem 0 53rem;
+}
+.about-page .hv2-services > .container {
+  /* Keep the services heading aligned to the viewport center. */
+  transform: none;
+}
+.about-page .hv2-services .center-title {
+  max-width: 1120rem;
+  margin: 30rem auto 25rem;
+}
+.about-page .hv2-service-grid {
+  margin-top: 60rem;
+}
+.about-page .hv2-doctors {
+  height: 850rem;
+  padding: 54rem 0 58rem;
+  transform: none;
+}
+.about-page .hv2-doctors .center-title {
+  margin-top: 18rem;
+  margin-bottom: 0;
+}
+.about-page .hv2-doctor-grid {
+  margin-top: 65rem;
+}
+.policy-grid p a {
+  color: #01569f;
+  text-decoration: underline;
+  font-weight: 700;
+}
+.policy-grid p a:hover {
+  color: #003666;
+}
+.about-page .doctor-prev,
+.about-page .doctor-next {
+  top: 500rem;
+}
+.partnerships {
+  height: auto;
+  padding: 60rem 40rem 100rem;
+}
+.partnerships h2 {
+  font-size: 70rem;
+  margin: 0 auto 60rem;
+  text-align: center;
+}
+.partner-logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36rem;
+  width: min(1320rem, calc(100vw - 96rem));
+  max-width: 1320rem;
+  margin-inline: auto;
+  flex-wrap: nowrap;
+}
+.partner-logos picture {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.partner-logos img {
+  display: block;
+  object-fit: contain;
+  height: 80rem;
+  max-height: 80rem;
+  width: auto;
+  max-width: 100%;
+}
+.about-page .hv2-faq {
+  height: auto;
+}
+@media (max-width: 1024px) {
+  .about-hero {
+    height: 420rem;
+  }
+  .about-hero-bg {
+    object-position: 60% center;
+  }
+  .about-hero h1 {
+    top: 265rem;
+    font-size: 56rem;
+    line-height: 1.15;
+  }
+  .about-intro {
+    height: auto;
+    padding: 55rem 0;
+    grid-template-columns: 1fr;
+    gap: 40rem;
+  }
+  .about-intro > picture {
+    width: 100%;
+    height: auto;
+  }
+  .about-team {
+    width: 100%;
+    height: auto;
+  }
+  .about-intro h2 {
+    font-size: 39rem;
+    text-align: left;
+    margin-bottom: 25rem;
+  }
+  .about-intro p {
+    font-size: 20rem;
+    line-height: 1.55;
+    margin-bottom: 25rem;
+  }
+  .about-intro .arrow-btn {
+    margin-top: 10rem;
+  }
+  .patient-policies {
+    height: auto;
+    padding: 55rem 0;
+  }
+  .patient-policies h2 {
+    font-size: 46rem;
+    margin-bottom: 35rem;
+  }
+  .policy-grid {
+    grid-template-columns: 1fr;
+    gap: 20rem;
+  }
+  .policy-grid article {
+    height: auto;
+    padding: 30rem;
+  }
+  .policy-grid h3 {
+    font-size: 28rem;
+  }
+  .policy-grid p {
+    font-size: 20rem;
+    line-height: 1.5;
+  }
+  .about-contact {
+    height: auto;
+    padding: 55rem 0;
+  }
+  .about-contact h2 {
+    font-size: 38rem;
+    margin-bottom: 35rem;
+  }
+  .about-page .hv2-services {
+    height: auto;
+    padding: 60rem 0;
+  }
+  .about-page .hv2-services > .container,
+  .about-page .hv2-doctors {
+    transform: none;
+  }
+  .about-page .hv2-services .center-title {
+    font-size: 42rem;
+  }
+  .about-page .hv2-doctors {
+    height: auto;
+    padding: 55rem 0;
+  }
+  .about-page .hv2-doctor-grid {
+    margin-top: 35rem;
+  }
+  .partnerships {
+    height: auto;
+    padding: 40rem 24rem 60rem;
+  }
+  .partnerships h2 {
+    font-size: 43rem;
+    margin-bottom: 40rem;
+    text-align: center;
+  }
+  .partner-logos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32rem 40rem;
+    width: 100%;
+    max-width: 900rem;
+    margin-inline: auto;
+  }
+  .partner-logos picture {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+  .partner-logos img {
+    height: 60rem;
+    max-height: 60rem;
+    width: auto;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+  .about-page .hv2-faq {
+    height: auto;
+  }
+}
+@media (max-width: 767px) {
+  .about-intro > picture {
+    height: 360px;
+  }
+  .about-team {
+    height: 360px;
+    object-fit: cover;
+  }
+}
+.about-page h2,
+.about-page .hv2-marquee div {
+  font-family: "Times New Roman", serif;
+}
+.about-page .faq-item button span {
+  font-family: "Marcellus", serif;
+}
+.about-page .hv2-marquee b {
+  font-size: 70rem;
+}
+@media (max-width: 760px) {
+  .about-page .hv2-marquee b {
+    font-size: 48rem;
+  }
+}
+@media (max-width: 600px) {
+  .partner-logos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24rem 28rem;
+  }
+  .partner-logos img {
+    height: 52rem;
+    max-height: 52rem;
+  }
+}

@@ -1,0 +1,238 @@
+/* Measured against the supplied 3840 × 12990 Doctors reference. */
+.doctors-page h2,
+.doctors-page .profile-card h3 {
+  font-family: "Times New Roman", serif;
+}
+.doctors-page .faq-item button span {
+  font-family: "Marcellus", serif;
+}
+.doctors-page .section-label,
+.doctors-page .leadership .section-label,
+.doctors-page .specialists .section-label,
+.doctors-page .center-title,
+.doctors-page .leadership .center-title,
+.doctors-page .specialists .center-title,
+.doctors-page .partnerships h2,
+.doctors-page .partnerships .center-title {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+.doctors-hero {
+  height: 457rem;
+  position: relative;
+  overflow: hidden;
+}
+.doctors-hero > img,
+.doctors-hero > picture > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.doctors-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgba(0, 74, 132, 0.48);
+  pointer-events: none;
+}
+.doctors-hero h1 {
+  position: absolute;
+  top: 247rem;
+  z-index: 2;
+  color: white;
+  font:
+    80rem Arial,
+    sans-serif;
+  line-height: 1.15;
+  margin: 0;
+}
+.leadership {
+  height: 888rem;
+  padding: 100rem 0 50rem;
+}
+.specialists {
+  height: auto;
+  padding: 50rem 0 100rem;
+}
+.doctors-page .center-title {
+  text-align: center;
+  font-size: 70rem;
+  line-height: 1.15;
+  margin: 20rem auto 65rem;
+  max-width: 1050rem;
+  width: 100%;
+}
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 406rem));
+  gap: 60rem;
+  justify-content: center;
+}
+.profile-card {
+  height: 479rem;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20rem;
+  background: #eee;
+}
+.profile-card .profile-link {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.profile-card .profile-link picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.profile-card > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.profile-card > div {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 100rem 30rem 30rem;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.95));
+  color: white;
+}
+.profile-card h3 {
+  font-size: 27rem;
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0 0 8rem;
+  white-space: nowrap;
+}
+.profile-card p {
+  font-size: 18rem;
+  margin: 0;
+  line-height: 1.2;
+}
+.home-v2 .profile-card p {
+  text-align: left !important;
+}
+.doctors-page .hv2-telehealth {
+  height: 1032rem;
+}
+.doctors-page .hv2-tele-grid h2 {
+  font-family: Georgia, serif;
+  letter-spacing: -4rem;
+}
+.doctors-page .partnerships {
+  height: auto;
+  padding: 100rem 80rem;
+}
+.doctors-page .partnerships h2,
+.doctors-page .partnerships .center-title {
+  text-align: center;
+  margin: 0 auto 60rem;
+  max-width: 1050rem;
+  width: 100%;
+}
+.doctors-page .hv2-faq {
+  height: auto;
+}
+@media (max-width: 1024px) {
+  .doctors-hero {
+    height: 420rem;
+  }
+  .doctors-hero > img,
+  .doctors-hero > picture > img {
+    object-position: center;
+  }
+  .doctors-hero h1 {
+    top: 265rem;
+    font-size: 56rem;
+  }
+  .leadership,
+  .specialists {
+    height: auto;
+    padding: 55rem 0;
+  }
+  .doctors-page .center-title {
+    font-size: 43rem;
+    margin: 20rem auto 35rem;
+    max-width: 100%;
+  }
+  .profile-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340rem), 406rem));
+    gap: 30rem;
+  }
+  .profile-card {
+    height: auto;
+    aspect-ratio: 406/479;
+  }
+  .profile-card h3 {
+    font-size: 25rem;
+    white-space: normal;
+  }
+  .profile-card p {
+    font-size: 18rem;
+  }
+  .doctors-page .hv2-telehealth {
+    height: auto;
+  }
+  .doctors-page .hv2-tele-grid h2 {
+    letter-spacing: -2rem;
+  }
+  .doctors-page .partnerships {
+    height: auto;
+    padding: 55rem 24rem;
+  }
+  .doctors-page .partnerships h2,
+  .doctors-page .partnerships .center-title {
+    text-align: center;
+    margin: 0 auto 40rem;
+    max-width: 100%;
+  }
+  .doctors-page .hv2-faq {
+    height: auto;
+  }
+}
+@media (max-width: 760px) {
+  .profile-grid {
+    grid-template-columns: minmax(0, 406rem);
+  }
+}
+@media (min-width: 761px) {
+  .leadership .center-title,
+  .specialists .center-title {
+    margin-bottom: 55rem;
+    margin-inline: auto;
+  }
+}
+.profile-card:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.16);
+  pointer-events: none;
+}
+.profile-card > div {
+  z-index: 2;
+  pointer-events: none;
+}
+.profile-card .profile-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.profile-card .profile-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.profile-card:has(.profile-link) > div {
+  pointer-events: none;
+}
+.profile-card > div a {
+  position: relative;
+  pointer-events: auto;
+}

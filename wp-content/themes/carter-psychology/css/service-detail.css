@@ -1,0 +1,541 @@
+/* ===== Service Detail Styles ===== */
+
+.neuro-page h2,
+.child-page h2,
+.forensic-page h2,
+.growth-page h2,
+.psychotherapy-page h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+.neuro-page .faq-item button span,
+.child-page .faq-item button span,
+.forensic-page .faq-item button span,
+.growth-page .faq-item button span,
+.psychotherapy-page .faq-item button span {
+  font-family: "Marcellus", serif;
+  font-weight: 400;
+}
+
+.services-hero {
+  height: 457rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.services-hero > img,
+.services-hero > picture > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.services-hero h1 {
+  position: absolute;
+  top: 247rem;
+  margin: 0;
+  font:
+    400 80rem/1.15 Georgia,
+    "Times New Roman",
+    serif;
+  color: white;
+}
+
+.neuro-layout {
+  height: auto;
+  min-height: 0;
+  padding: 80rem 0 100rem;
+  display: grid;
+  grid-template-columns: 425rem 835rem;
+  gap: 60rem;
+  align-items: start;
+}
+
+.service-sidebar {
+  position: sticky;
+  top: calc(106rem + 24px);
+  align-self: start;
+}
+
+.service-options {
+  display: grid;
+  gap: 14rem;
+  padding: 24rem;
+  background: #edf7ff;
+  border-radius: 20rem;
+}
+
+.service-options a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-radius: 10rem;
+  padding: 16rem 20rem;
+  font-size: 17rem;
+  line-height: 1.35;
+  color: #435271;
+  text-decoration: none;
+  min-height: 64rem;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.service-options a:hover {
+  background: #e1effc;
+}
+
+.service-options a[aria-current="page"],
+.service-options a[aria-current] {
+  background: #01569f;
+  color: white;
+}
+
+.service-options span {
+  display: grid;
+  place-items: center;
+  width: 20rem;
+  height: 24rem;
+  flex: 0 0 20rem;
+}
+
+.service-options span img {
+  width: 12rem;
+  height: 18rem;
+  object-fit: contain;
+}
+
+.service-options a[aria-current="page"] span img,
+.service-options a[aria-current] span img {
+  filter: brightness(0) invert(1);
+}
+
+.service-help {
+  padding: 30rem;
+  background: #edf7ff;
+  border-radius: 20rem;
+  margin-top: 30rem;
+}
+
+.service-help h2 {
+  font-size: 44rem;
+  color: #435271;
+  margin: 0 0 15rem;
+}
+
+.service-help p {
+  font-size: 18rem;
+  line-height: 1.5;
+  margin: 0 0 28rem;
+  color: #435271;
+}
+
+.service-help > a,
+.service-help-contact {
+  display: block;
+  background: #01569f;
+  color: white;
+  padding: 22rem 26rem;
+  border-radius: 12rem;
+  text-decoration: none;
+}
+
+.service-help-contact a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.service-help-contact a:not([href^="tel:"]):hover,
+.service-help-contact a:not([href^="tel:"]):focus-visible {
+  text-decoration: underline;
+}
+
+.service-help small,
+.service-help-contact small {
+  display: block;
+  font-size: 15rem;
+  color: #ffe000;
+}
+
+.service-help strong,
+.service-help-contact strong {
+  display: block;
+  font:
+    44rem "Times New Roman",
+    serif;
+  white-space: nowrap;
+  margin: 8rem 0 16rem;
+}
+
+.neuro-content {
+  color: #334155;
+  min-width: 0;
+}
+
+.neuro-content section {
+  height: auto;
+  min-height: 0;
+  margin-bottom: 60rem;
+}
+
+.neuro-content section:last-child {
+  margin-bottom: 0;
+}
+
+.neuro-content section > img,
+.neuro-content section > picture > img {
+  width: 100%;
+  max-width: 835rem;
+  height: 280rem;
+  object-fit: cover;
+  border-radius: 18rem;
+  border: 1rem solid #cdd8ef;
+  box-sizing: border-box;
+  display: block;
+  margin-bottom: 28rem;
+}
+
+.detail-copy {
+  padding: 10rem 0 0;
+  font:
+    18rem/1.7 Arial,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  color: #334155;
+}
+
+.detail-copy h2 {
+  font-size: 42rem;
+  line-height: 1.25;
+  color: #1a2744;
+  margin: 0 0 22rem;
+  letter-spacing: -0.01em;
+}
+
+.detail-copy h3 {
+  font:
+    600 24rem/1.35 Georgia,
+    "Times New Roman",
+    serif;
+  color: #01569f;
+  margin: 32rem 0 14rem;
+}
+
+.detail-copy p {
+  margin: 0 0 20rem;
+  line-height: 1.7;
+  text-align: left;
+}
+
+.detail-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.detail-copy strong,
+.detail-copy b {
+  color: #1a2744;
+  font-weight: 700;
+}
+
+.detail-copy ul,
+.detail-copy ol {
+  padding-left: 28rem;
+  margin: 0 0 24rem;
+  line-height: 1.7;
+  text-align: left;
+}
+
+.detail-copy li {
+  margin-bottom: 10rem;
+}
+
+.detail-copy li:last-child {
+  margin-bottom: 0;
+}
+
+.assessment-list,
+.treatment-list {
+  columns: 2;
+  column-gap: 32rem;
+  padding-left: 28rem;
+  line-height: 1.65;
+  margin: 20rem 0 28rem;
+  font-size: 18rem;
+}
+
+.step-up-evaluation-list {
+  columns: 1;
+}
+
+.care-columns {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 28rem;
+  margin: 24rem 0 36rem;
+}
+
+.care-columns ul {
+  padding-left: 26rem;
+  margin: 0;
+  line-height: 1.65;
+}
+
+.care-columns h3 {
+  margin: 0 0 16rem !important;
+}
+
+.appointment-banner {
+  height: auto;
+  min-height: 0;
+  background: #f7f5fc;
+  text-align: center;
+  padding: 80rem 24rem;
+  margin-top: 40rem;
+}
+
+.appointment-banner h2 {
+  font-size: 48rem;
+  line-height: 1.25;
+  color: #1a2744;
+  max-width: 960rem;
+  margin: 0 auto 20rem;
+}
+
+.appointment-banner p {
+  font-size: 18rem;
+  line-height: 1.6;
+  color: #435271;
+  max-width: 900rem;
+  margin: 0 auto 36rem;
+}
+
+.appointment-banner.why-us-banner p {
+  text-align: center;
+}
+
+.appointment-banner a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 318rem;
+  max-width: 100%;
+  height: 60rem;
+  font-size: 24rem;
+  margin: 0 auto;
+}
+
+.hv2-articles {
+  height: auto;
+  min-height: 0;
+}
+
+.hv2-faq {
+  height: auto;
+  min-height: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 1024px) {
+  .services-hero {
+    height: 420rem;
+  }
+  .services-hero h1,
+  .neuro-page .services-hero h1,
+  .forensic-page .services-hero h1,
+  .growth-page .services-hero h1,
+  .psychotherapy-page .services-hero h1 {
+    top: 265rem;
+    font-size: 56rem;
+    line-height: 1.15;
+    width: calc(100% - 48px);
+  }
+
+  .neuro-layout {
+    height: auto;
+    padding: 40px 0;
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .service-sidebar {
+    position: static;
+  }
+
+  .service-options {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .service-options a {
+    font-size: 15px;
+    min-height: 52px;
+    padding: 12px 14px;
+  }
+
+  .service-help {
+    display: none;
+  }
+
+  .neuro-content section {
+    height: auto;
+    margin-bottom: 36px;
+  }
+
+  .neuro-content section > picture {
+    display: block;
+    width: 100%;
+  }
+
+  .neuro-content section > img,
+  .neuro-content section > picture > img {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 20px;
+  }
+
+  .detail-copy {
+    font-size: 16px;
+    line-height: 1.65;
+    padding: 0;
+  }
+
+  .detail-copy h2 {
+    font-size: 28px;
+    line-height: 1.3;
+    margin-bottom: 16px;
+  }
+
+  .detail-copy h3 {
+    font-size: 20px;
+    margin: 24px 0 10px;
+  }
+
+  .detail-copy p {
+    font-size: 16px;
+    line-height: 1.65;
+    margin-bottom: 16px;
+  }
+
+  .detail-copy ul,
+  .detail-copy ol {
+    padding-left: 22px;
+    margin-bottom: 18px;
+  }
+
+  .assessment-list,
+  .treatment-list {
+    columns: 1;
+    font-size: 16px;
+    padding-left: 22px;
+  }
+
+  .care-columns {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .appointment-banner {
+    padding: 48px 20px;
+    margin-top: 24px;
+  }
+
+  .appointment-banner h2 {
+    font-size: 28px;
+    line-height: 1.3;
+    margin-bottom: 14px;
+  }
+
+  .appointment-banner p {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .appointment-banner a {
+    width: 100%;
+    max-width: 280px;
+    height: 52px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 580px) {
+  .service-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Step Up For Students highlight */
+.child-step-up {
+  margin: 40rem 0;
+}
+.step-up-card {
+  background: #edf7ff;
+  border: 2rem solid #b8daf8;
+  border-radius: 16rem;
+  padding: 36rem 32rem;
+  position: relative;
+}
+.step-up-badge {
+  display: inline-block;
+  background: #01569f;
+  color: #fff;
+  font-size: 13rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1rem;
+  padding: 4rem 12rem;
+  border-radius: 20rem;
+  margin-bottom: 16rem;
+}
+.step-up-card h2 {
+  font-size: 32rem;
+  color: #01569f;
+  margin-bottom: 16rem;
+}
+.step-up-card h3 {
+  font-size: 20rem;
+  margin-top: 24rem;
+  margin-bottom: 12rem;
+}
+.step-up-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rem;
+  align-items: center;
+  margin-top: 28rem;
+}
+.step-up-actions .primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14rem 24rem;
+  font-size: 16rem;
+  text-decoration: none;
+}
+.step-up-actions .phone-link-btn {
+  font-size: 16rem;
+  font-weight: 700;
+  color: #01569f;
+  text-decoration: underline;
+}

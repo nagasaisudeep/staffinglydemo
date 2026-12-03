@@ -1,0 +1,93 @@
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/dm-sans-regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/dm-sans-medium.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/dm-sans-semibold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/dm-sans-bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Marcellus";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/marcellus-regular.ttf") format("truetype");
+}
+
+/* Keep typography consistent across every page-specific stylesheet. */
+.home-v2,
+.home-v2 *,
+.home-v2 p,
+.home-v2 a,
+.home-v2 button,
+.home-v2 input,
+.home-v2 select,
+.home-v2 textarea,
+.home-v2 label,
+.home-v2 li,
+.home-v2 strong,
+.home-v2 small {
+  font-family: "DM Sans", sans-serif !important;
+}
+
+.home-v2 h1,
+.home-v2 h2,
+.home-v2 h3,
+.home-v2 h4,
+.home-v2 h5,
+.home-v2 h6 {
+  font-family: "Marcellus", serif !important;
+}
+
+.home-v2 .hv2-hero-title,
+.home-v2 .about-hero h1,
+.home-v2 .services-hero h1,
+.home-v2 .doctors-hero h1,
+.home-v2 .hv2-service-card h3,
+.home-v2 .hv2-doctor-grid h3,
+.home-v2 .profile-card h3,
+.home-v2 .hv2-steps h3 {
+  font-family: "DM Sans", sans-serif !important;
+}
+
+.home-v2 .hv2-marquee div,
+.home-v2 .hv2-articles h2,
+/* Keep the Need Help phone and fax numbers in the body font. */
+.home-v2 .service-help strong,
+.home-v2 .career-help strong {
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 42rem !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+}
+
+.home-v2 .faq-item button span {
+  font-family: "Marcellus", serif !important;
+  font-size: 42rem !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+}

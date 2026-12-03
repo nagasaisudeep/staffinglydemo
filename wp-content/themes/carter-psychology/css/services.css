@@ -1,0 +1,282 @@
+/* Desktop geometry is measured at half the 3840 × 12558 source image. */
+.services-page h2,
+.services-page h2 {
+  font-family: "Times New Roman", serif;
+}
+.services-page .faq-item button span {
+  font-family: "Marcellus", serif;
+}
+.services-hero {
+  height: 457rem;
+  position: relative;
+  overflow: hidden;
+}
+.services-hero > img,
+.services-hero > picture > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.services-hero h1 {
+  position: absolute;
+  top: 247rem;
+  margin: 0;
+  font:
+    80rem Arial,
+    sans-serif;
+  line-height: 1.15;
+  color: white;
+}
+.services-page .hv2-services {
+  height: auto;
+  min-height: 0;
+  padding: 100rem 0;
+}
+.services-page .hv2-services .center-title {
+  margin: 30rem auto 25rem;
+}
+.services-page .hv2-service-grid {
+  margin-top: 60rem;
+}
+.services-page .hv2-tele-grid h2 {
+  font-family: "Times New Roman", serif;
+  line-height: 1.25;
+  letter-spacing: -3rem;
+}
+.service-contact {
+  height: auto;
+  min-height: 0;
+  padding: 75rem 0 50rem;
+  display: grid;
+  grid-template-columns: 540rem 646rem;
+  gap: 134rem;
+}
+.service-contact h2 {
+  font-size: 70rem;
+  font-weight: 400;
+  line-height: 1.14;
+  color: #435271;
+  margin: 18rem 0 15rem;
+}
+.service-contact p {
+  font-size: 18rem;
+  line-height: 1.5;
+  margin: 0 0 36rem;
+}
+.service-contact .contact-copy > p a {
+  color: #01569f;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 25rem;
+  margin: 20rem 0;
+  font-size: 26rem;
+  line-height: 1.55;
+}
+.contact-detail img {
+  width: 42rem;
+  height: 50rem;
+  object-fit: contain;
+}
+.contact-phone {
+  display: block;
+  background: #01569f;
+  border-radius: 18rem;
+  color: white;
+  text-decoration: none;
+  padding: 25rem 44rem;
+  margin-top: 30rem;
+  white-space: nowrap;
+}
+.contact-phone small {
+  display: block;
+  font-size: 23rem;
+  color: #f5e200;
+  margin-bottom: 8rem;
+}
+.contact-phone span {
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 42rem !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+}
+.inquiry {
+  padding-top: 28rem;
+}
+.services-page .form-trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.inquiry h2 {
+  margin-top: 18rem;
+}
+.inquiry-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24rem 26rem;
+}
+.inquiry-form input,
+.inquiry-form select,
+.inquiry-form textarea {
+  width: 100%;
+  min-width: 0;
+  border: 2rem solid #cdd8ef;
+  border-radius: 7rem;
+  background: #f7f5fc;
+  padding: 15rem;
+  color: #435271;
+  font:
+    16rem Arial,
+    sans-serif;
+  height: 52rem;
+}
+.inquiry-form input::placeholder,
+.inquiry-form textarea::placeholder {
+  color: #9299a6;
+  opacity: 1;
+}
+.inquiry-form select {
+  color: #2c3a55;
+}
+.inquiry-form textarea {
+  grid-column: 1 / -1;
+  height: 96rem;
+  resize: vertical;
+}
+.inquiry-form button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  grid-column: 1 / -1;
+  border: 0;
+  height: 60rem;
+  font-size: 27rem;
+}
+.inquiry-form .form-status {
+  grid-column: 1 / -1;
+  font-size: 18rem;
+  margin: 0;
+  background: #edf7ff;
+  padding: 20rem;
+  border-radius: 8rem;
+}
+.service-contact:has(.form-status:not([hidden])) {
+  height: auto;
+  min-height: 769rem;
+}
+.services-page .hv2-articles {
+  height: auto;
+  min-height: 0;
+  padding: 55rem 0 100rem;
+}
+.services-page .hv2-articles h2 {
+  font-family: Arial, sans-serif;
+}
+.services-page .hv2-article-grid {
+  margin-top: 60rem;
+}
+.services-page .hv2-faq {
+  height: auto;
+}
+@media (max-width: 1024px) {
+  .services-hero {
+    height: 420rem;
+  }
+  .services-hero > img,
+  .services-hero > picture > img {
+    object-position: center;
+  }
+  .services-hero h1 {
+    top: 265rem;
+    font-size: 56rem;
+    line-height: 1.15;
+  }
+  .services-page .hv2-services {
+    height: auto;
+    padding: 60rem 0;
+  }
+  .services-page .hv2-service-grid {
+    margin-top: 35rem;
+  }
+  .service-contact {
+    height: auto;
+    padding: 55rem 0;
+    grid-template-columns: 1fr;
+    gap: 45rem;
+  }
+  .service-contact h2 {
+    font-size: 46rem;
+  }
+  .service-contact p {
+    font-size: 20rem;
+  }
+  .contact-detail {
+    font-size: 22rem;
+  }
+  .contact-phone {
+    padding: 25rem 30rem;
+    max-width: 100%;
+  }
+  .contact-phone span {
+    font-size: 56rem;
+  }
+  .inquiry {
+    padding-top: 0;
+  }
+  .inquiry-form {
+    gap: 18rem;
+  }
+  .inquiry-form input,
+  .inquiry-form select,
+  .inquiry-form textarea {
+    font-size: 20rem;
+    height: 60rem;
+    padding: 12rem;
+  }
+  .inquiry-form textarea {
+    height: 120rem;
+  }
+  .inquiry-form .form-status {
+    font-size: 20rem;
+  }
+  .services-page .hv2-articles {
+    height: auto;
+    padding: 55rem 0;
+  }
+  .services-page .hv2-faq {
+    height: auto;
+  }
+}
+@media (max-width: 1024px) {
+  .service-contact > * {
+    min-width: 0;
+  }
+  .contact-phone {
+    width: 100%;
+    white-space: normal;
+  }
+  .contact-phone span {
+    overflow-wrap: anywhere;
+  }
+}
+.services-page .hv2-tele-grid > div:last-child {
+  background: transparent;
+  border-radius: 0;
+}
+.services-page .hv2-tele-grid img {
+  background: transparent;
+  mix-blend-mode: normal;
+}
+.services-page .hv2-tele-grid h2 {
+  font-family: Georgia, serif;
+  letter-spacing: -4rem;
+}

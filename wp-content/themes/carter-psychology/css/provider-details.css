@@ -1,0 +1,366 @@
+.profito-page h2,
+.profito-page h2 {
+  font-family: "Times New Roman", serif;
+  font-weight: 400;
+}
+.profito-page .faq-item button span {
+  font-family: "Marcellus", serif;
+  font-weight: 400;
+}
+.profito-profile {
+  height: auto;
+  min-height: 0;
+  padding: 100rem 0;
+  display: grid;
+  grid-template-columns: 533rem 727rem;
+  gap: 60rem;
+}
+@media (min-width: 1024.02px) {
+  .profito-portrait,
+  .profito-sidebar {
+    position: sticky;
+    top: calc(106rem + 24px);
+    align-self: start;
+  }
+}
+.profito-portrait > img {
+  width: 533rem;
+  height: 743rem;
+  object-fit: cover;
+  border-radius: 22rem;
+}
+.provider-trust-marks {
+  display: flex;
+  align-items: center;
+  gap: 28rem;
+  margin-top: 24rem;
+  flex-wrap: wrap;
+}
+.provider-trust-marks .webmd-mark {
+  margin-top: 0;
+  height: 48rem;
+  line-height: 1;
+}
+.provider-trust-marks .webmd-mark img {
+  width: 48rem;
+  height: 48rem;
+}
+.provider-trust-marks .psypact-badge {
+  margin: 0;
+  height: 128rem;
+  display: flex;
+  align-items: center;
+}
+.provider-trust-marks .psypact-badge a {
+  display: flex;
+  align-items: center;
+  height: 128rem;
+  line-height: 0;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+.provider-trust-marks .psypact-badge img {
+  display: block;
+  height: 128rem;
+  width: 128rem;
+  object-fit: contain;
+}
+.webmd-mark {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font:
+    38rem Georgia,
+    serif;
+  color: #888;
+  margin-top: 26rem;
+  gap: 0;
+}
+.webmd-mark span {
+  font-style: italic;
+  margin-left: 5rem;
+}
+.webmd-mark strong {
+  color: #111;
+  font-weight: 400;
+  margin-left: 2rem;
+}
+.profito-bio {
+  padding-top: 32rem;
+  color: #435271;
+}
+.profito-bio > h2 {
+  font-size: 46rem;
+  margin: 0 0 8rem;
+}
+.profito-bio .professional-title {
+  font-size: 18rem;
+  font-weight: 700;
+  color: #273c67;
+  margin: 0 0 6rem;
+}
+.profito-bio .license-number {
+  font-size: 15rem;
+  color: #435271;
+  margin: 0 0 10rem;
+}
+.credential .credential-badge {
+  margin: 20rem 0 10rem;
+  width: min(260px, 100%);
+}
+.credential .credential-badge a {
+  display: inline-block;
+  line-height: 0;
+  transition: opacity 0.2s ease;
+}
+.credential .credential-badge a:hover {
+  opacity: 0.88;
+}
+.credential .credential-badge img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.profito-bio .accepting {
+  font-size: 28rem;
+  color: #111;
+  margin: 0 0 14rem;
+}
+.profito-bio .telehealth-only {
+  display: inline-block;
+  padding: 6rem 12rem;
+  border: 1rem solid #c5d3ed;
+  border-radius: 999rem;
+  background: #edf3ff;
+  color: #273c67;
+  font-size: 16rem;
+  font-weight: 700;
+  margin: 0 0 14rem;
+}
+.provider-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 12rem;
+  row-gap: 12rem;
+  margin: 18rem 0;
+}
+.provider-actions .provider-referral-cta {
+  margin: 0;
+}
+.profito-bio .provider-review-links {
+  display: contents;
+  margin: 0;
+}
+.profito-bio .provider-review-links .provider-review-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  border: 1rem solid var(--hv2-blue);
+  border-radius: 42rem;
+  padding: 13rem 22rem;
+  background: transparent;
+  color: var(--hv2-blue);
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+.profito-bio .provider-actions .provider-referral-cta,
+.profito-bio .provider-actions .provider-review-cta {
+  flex: 0 0 260rem;
+  width: 260rem;
+  min-height: 50rem;
+  padding: 12rem 20rem;
+  border-radius: 42rem;
+  font-family: Arial, sans-serif;
+  font-size: 16rem;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+.biography {
+  font-size: 18rem;
+  line-height: 1.7;
+  text-align: justify;
+  color: #111;
+  max-width: 620rem;
+  margin: 0 0 70rem;
+}
+.biography p {
+  margin: 0 0 1em;
+}
+.biography p:last-child {
+  margin-bottom: 0;
+}
+.credential {
+  border-bottom: 2rem solid #c9cedb;
+  padding: 0;
+}
+.credential summary {
+  list-style: none;
+  cursor: pointer;
+  font:
+    32rem "Times New Roman",
+    serif;
+  padding: 38rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.credential summary::-webkit-details-marker {
+  display: none;
+}
+.credential summary:after {
+  content: "▾";
+  font:
+    28rem Arial,
+    sans-serif;
+  margin-right: 24rem;
+}
+.credential[open] summary:after {
+  content: "▴";
+}
+.credential[open] summary {
+  padding: 38rem 0;
+}
+.credential > div {
+  font:
+    18rem/1.7 Arial,
+    sans-serif;
+  padding-bottom: 16rem;
+}
+.credential p {
+  margin: 0 0 22rem;
+  text-align: justify;
+}
+.credential ul {
+  padding-left: 24rem;
+  line-height: 1.5;
+}
+.profito-page .hv2-faq {
+  height: auto;
+}
+@media (max-width: 1024px) {
+  .credential summary::after {
+    background: image-set(url("../assets/optimized/home/caret-down-35.webp") 1x)
+      center/contain no-repeat;
+  }
+
+  .profito-page .services-hero h1 {
+    font-size: 56rem;
+    top: 265rem;
+    width: calc(100% - 48px);
+    line-height: 1.15;
+  }
+  .profito-profile {
+    height: auto;
+    grid-template-columns: 1fr;
+    padding: 55rem 0;
+    gap: 30rem;
+  }
+  .profito-portrait > img {
+    width: 100%;
+    height: auto;
+    max-height: 680rem;
+    object-position: top;
+  }
+  .profito-bio {
+    padding: 0;
+    min-width: 0;
+  }
+  .profito-bio > h2 {
+    font-size: 38rem;
+  }
+  .profito-bio .accepting {
+    font-size: 24rem;
+  }
+  .profito-bio .provider-actions .provider-referral-cta,
+  .profito-bio .provider-actions .provider-review-cta {
+    flex: 0 0 auto;
+    width: 100%;
+    justify-content: center;
+  }
+  .provider-actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 12rem;
+    margin: 18rem 0;
+  }
+  .biography {
+    font-size: 20rem;
+    text-align: left;
+    margin-bottom: 35rem;
+    width: 100%;
+    max-width: none;
+  }
+  .credential summary {
+    font-size: 28rem;
+  }
+  .credential > div {
+    font-size: 20rem;
+  }
+  .credential p {
+    text-align: left;
+  }
+  .profito-page .hv2-faq {
+    height: auto;
+  }
+}
+.portrait-frame {
+  width: 533rem;
+  height: 743rem;
+  overflow: hidden;
+  border-radius: 22rem;
+  background-color: #edf1f5;
+}
+.portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+@media (max-width: 1024px) {
+  .portrait-frame {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 533/743;
+  }
+  .portrait-frame img {
+    height: 100%;
+    aspect-ratio: 533/743;
+  }
+}
+.profito-profile:has(.provider-trust-marks) .portrait-frame {
+  height: 600rem;
+}
+@media (max-width: 1024px) {
+  .profito-profile:has(.provider-trust-marks) .portrait-frame {
+    height: auto;
+    aspect-ratio: 533/600;
+  }
+  .profito-profile:has(.provider-trust-marks) .portrait-frame img {
+    aspect-ratio: 533/600;
+  }
+}
+.webmd-mark img {
+  width: 42rem;
+  height: 42rem;
+  object-fit: contain;
+}
+.credential summary::after {
+  content: "";
+  display: block;
+  width: 16rem;
+  height: auto;
+  aspect-ratio: 35 / 29;
+  flex: 0 0 16rem;
+  background: url("../assets/home/caret-down.png") center/contain no-repeat;
+  transition: transform 0.25s ease;
+}
+.credential[open] summary::after {
+  content: "";
+  transform: rotate(180deg);
+}
