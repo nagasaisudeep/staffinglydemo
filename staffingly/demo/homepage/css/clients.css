@@ -1,0 +1,20 @@
+/* Clients: two rows of logo cards sliding in opposite directions. Four logos fill a row, so none shows twice at once. */
+#om #hp-main>#client-proof.hs-full{background:var(--pale);padding:76px 24px 80px}
+#om #hp-main #client-proof .hs-h2{margin-bottom:40px}
+#client-proof .hs-wrap{max-width:1280px;margin:0 auto}
+#client-proof .cl-rows{container-type:inline-size;display:grid;gap:18px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+#client-proof .cl-track{display:flex;width:max-content;animation:cl-go 40s linear infinite}
+#client-proof .cl-row:nth-child(2) .cl-track{animation-direction:reverse;animation-delay:-5s}
+#client-proof .cl-row:hover .cl-track{animation-play-state:paused}
+#om #client-proof .cl-track ul{display:flex;flex:none;list-style:none;margin:0;padding:0}
+#om #client-proof .cl-track li{position:relative;flex:none;box-sizing:border-box;display:grid;place-items:center;width:max(212px,25cqi - 18px);height:138px;margin:0 9px;padding:0 24px;border-radius:14px;background:#fff;overflow:hidden}
+#client-proof .cl-track img{display:block;width:auto;height:var(--h);max-width:100%;object-fit:contain;filter:brightness(.72)}
+@keyframes cl-go{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){#client-proof .cl-rows{-webkit-mask:none;mask:none}#client-proof .cl-track{animation:none!important;width:auto}#om #client-proof .cl-track ul{flex:1;flex-wrap:wrap;justify-content:center;gap:14px 0}#om #client-proof .cl-track ul[aria-hidden]{display:none}}
+@media(max-width:700px){#om #hp-main>#client-proof.hs-full{padding:52px 18px 56px}#om #hp-main #client-proof .hs-h2{margin-bottom:28px}#client-proof .cl-rows{gap:12px;margin:0 -18px}#om #client-proof .cl-track li{width:206px;height:112px;margin:0 6px;padding:0 20px}#client-proof .cl-track img{height:calc(var(--h)*.84)}#client-proof .cl-track{animation-duration:30s}}
+/* deeper lavender than the provider reviews above, so the two sections read as separate */
+#om #hp-main>#client-proof.hs-full{background:#e8daf8}
+#om #hp-main #client-proof a.btn.line{background:#fff}
+#om #hp-main #client-proof a.btn.line:hover{background:#f7f2fd}
+#om #hp-main>section#success-stories.vt{padding-bottom:80px}
+@media(max-width:700px){#om #hp-main>section#success-stories.vt{padding-bottom:52px}}

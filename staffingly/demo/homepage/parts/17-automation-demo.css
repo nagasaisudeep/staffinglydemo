@@ -1,0 +1,82 @@
+/* automation-demo (group-d, story design): centered intro + framed device window holding the live demo iframe */
+#automation-demo .ad-head{max-width:860px;margin:0 auto}
+#automation-demo .ad-ey svg{width:18px;height:18px}
+#automation-demo .ad-ey span{color:#a86b00}
+#automation-demo .hs-in{isolation:isolate}
+#hp-main #automation-demo h2.hs-h2{text-align:center;max-width:820px;margin-left:auto;margin-right:auto}
+#automation-demo h2 .acc{color:#6a2c91}
+#automation-demo .ad-dev{position:relative;margin:40px auto 0;max-width:1120px;padding:0 12px 12px;border-radius:30px;background:linear-gradient(160deg,#3b1659,#250934);box-shadow:0 0 0 1px rgba(106,44,145,.25),0 44px 80px -44px rgba(37,9,52,.7)}
+#automation-demo .ad-dev::before{content:"";position:absolute;z-index:-1;width:150px;height:150px;border-radius:50%;left:-46px;top:-40px;background:#ffbd4c;opacity:.9}
+#automation-demo .ad-dev::after{content:"";position:absolute;z-index:-1;width:110px;height:110px;border-radius:50%;right:-34px;bottom:-34px;background:#b79ad6}
+#automation-demo .ad-bar{display:flex;align-items:center;gap:8px;height:46px;padding:0 10px}
+#automation-demo .ad-bar i{width:12px;height:12px;border-radius:50%;background:#ff6b6b}
+#automation-demo .ad-bar i:nth-child(2){background:#ffbd4c}
+#automation-demo .ad-bar i:nth-child(3){background:#3ecf8e}
+#automation-demo .ad-url{display:flex;align-items:center;justify-content:center;flex:1;max-width:420px;height:24px;margin:0 auto;border-radius:999px;background:rgba(255,255,255,.12);color:#d9c6ee}
+#automation-demo .ad-url svg{width:13px;height:13px}
+#automation-demo .ad-frame{border-radius:20px;overflow:hidden;background:#fff}
+#automation-demo .ad-frame iframe{display:block;width:100%;height:760px;border:0;background:#fff}
+#automation-demo .ad-cta{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-top:44px}
+#automation-demo .ad-cta svg{flex:none}
+@media(max-width:820px){
+ #automation-demo .ad-dev{padding:0 6px 6px;border-radius:22px;margin-top:28px}
+ #automation-demo .ad-dev::before{width:90px;height:90px;left:-14px;top:-22px}
+ #automation-demo .ad-dev::after{width:70px;height:70px;right:-10px;bottom:-18px}
+ #automation-demo .ad-bar{height:38px}
+ #automation-demo .ad-frame{border-radius:16px}
+ #automation-demo .ad-frame iframe{height:780px}
+ #automation-demo .ad-cta .btn{width:100%;justify-content:center}
+}
+#hp-main #automation-demo.sec{padding:84px 0}@media(max-width:900px){#hp-main #automation-demo.sec{padding:52px 0}}
+
+/* r18 (Dan Dec 27 10:36 AM EST): light, static tabbed examples replace the dark animated iframe (no inner scroll, no animation) */
+#automation-demo .adw{max-width:1120px;margin:40px auto 0}
+#automation-demo .adw-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:18px}
+#automation-demo .adw-tabs button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:58px;padding:10px 16px;border-radius:16px;border:1px solid #e7dcf4;background:#fff;color:#250934;font:inherit;font-weight:700;font-size:15px;text-align:left;cursor:pointer;box-shadow:0 8px 18px -16px rgba(37,9,52,.5)}
+#automation-demo .adw-tabs button small{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6a5a7d}
+#automation-demo .adw-tabs button:hover{border-color:#c9aeea}
+#automation-demo .adw-tabs button[aria-selected="true"]{background:#f3eafc;border-color:#b79ad6;box-shadow:inset 0 -3px 0 #ffbd4c,0 8px 18px -16px rgba(37,9,52,.5)}
+#automation-demo .adw-tabs button:focus-visible{outline:3px solid #ffbd4c;outline-offset:2px}
+#automation-demo .adw-win{border-radius:24px;border:1px solid #e7dcf4;background:linear-gradient(170deg,#fbf8fe,#fff 55%);box-shadow:0 30px 60px -40px rgba(37,9,52,.5);overflow:hidden}
+#automation-demo .adw-top{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;padding:16px 24px;border-bottom:1px solid #eee5f7;background:#fff}
+#automation-demo .adw-dots{display:flex;gap:6px}
+#automation-demo .adw-dots i{width:10px;height:10px;border-radius:50%;background:#f3a6a6}
+#automation-demo .adw-dots i:nth-child(2){background:#ffd27a}
+#automation-demo .adw-dots i:nth-child(3){background:#9bdcbc}
+#automation-demo .adw-top strong{font-size:17px;color:#250934}
+#automation-demo .adw-desc{color:#5f5470;font-size:15px}
+#automation-demo .adw-msgs{list-style:none;margin:0;padding:22px 24px 8px;display:grid;gap:16px}
+#automation-demo .adw-m{display:flex;gap:12px;align-items:flex-start}
+#automation-demo .adw-av{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#eef2f7;color:#3d4f66}
+#automation-demo .adw-av svg{width:19px;height:19px}
+#automation-demo .is-ai .adw-av{background:#fff3da;color:#a86b00}
+#automation-demo .is-human .adw-av{background:#f0e6fb;color:#6a1b9a}
+#automation-demo .adw-m b{display:block;font-size:14px;color:#250934;margin-bottom:2px}
+#automation-demo .adw-m p{margin:0;font-size:15.5px;line-height:1.55;color:#3d3349;text-align:left}
+#automation-demo .is-human>div{padding:10px 14px;border-radius:4px 16px 16px 16px;background:#f6effd;border:1px solid #eadcf8}
+#automation-demo .adw-chip{display:inline-block;margin-top:8px;padding:4px 10px;border-radius:999px;background:#fff;border:1px solid #f0d89c;font-size:12.5px;font-weight:700;color:#7a4d00}
+#automation-demo .adw-foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:14px 24px 18px;border-top:1px solid #eee5f7;margin-top:12px;font-size:14px;color:#3d3349}
+#automation-demo .adw-st{padding:5px 12px;border-radius:999px;background:#e6f4f5;color:#005f69;font-weight:700}
+#automation-demo .adw-nx b{color:#250934}
+#automation-demo .adw-note{margin:14px 0 0;text-align:center;font-size:13.5px;color:#5f5470}
+@media(max-width:900px){#automation-demo .adw-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}#automation-demo .adw-msgs{padding:18px 16px 6px}#automation-demo .adw-top,#automation-demo .adw-foot{padding-left:16px;padding-right:16px}}
+/* r35 (Dan Dec 27 4:22 PM EST): whole Human + AI block in one panel; icons inside the tab cards; love/like reactions on messages like the original demo */
+#hp-main #automation-demo.hs-sec{padding:28px 0}
+@media(max-width:820px){#hp-main #automation-demo.hs-sec{padding:20px 0}}
+#automation-demo .adw-tabs [role=tab]{display:flex;align-items:center;gap:12px;text-align:left}
+#automation-demo .adw-ti{display:grid;place-items:center;width:40px;height:40px;flex:none;border-radius:12px;background:#f3ecfb;color:#6a1b9a}
+#automation-demo .adw-ti svg{width:20px;height:20px}
+#automation-demo [role=tab][aria-selected=true] .adw-ti{background:#44216a;color:#ffbd4c}
+#automation-demo .adw-tt{display:block;min-width:0}
+#automation-demo .adw-rx{display:inline-flex;align-items:center;gap:4px;margin:8px 8px 0 0;padding:3px 9px;border-radius:999px;background:#fff;border:1px solid #ece3f6;font-size:12px;font-weight:700;color:#3d3349;vertical-align:middle}
+#automation-demo .adw-rx svg{width:14px;height:14px}
+#automation-demo .adw-rx em{font-style:normal;margin-right:4px}
+#automation-demo .adw-rx em:last-child{margin-right:0}
+#automation-demo .adw-tabs button{flex-direction:row;align-items:center;gap:12px}
+#automation-demo .adw-tt small{display:block;margin-bottom:2px}
+/* r36 (Dan Dec 27 4:28 PM EST): Human + AI panel gets its own color so it doesn't blend with the lavender block above: very light teal (brand teal family) */
+#hp-main #automation-demo .ad-panel{background:radial-gradient(circle at 88% 10%,#d9f1f4 0,rgba(217,241,244,0) 42%),linear-gradient(160deg,#f2fbfc,#e6f5f7);border:1px solid #cfe9ed}
+#automation-demo .adw-tabs button[aria-selected="true"]{background:#fff}
+#hp-main section#client-reviews.hs-sec{padding-bottom:28px}@media(max-width:820px){#hp-main section#client-reviews.hs-sec{padding-bottom:20px}}
+/* r37 (Dan Dec 27 4:35 PM EST): no sky blue/teal; Human + AI panel = the same very light yellow as the testimonials panel */
+#hp-main #automation-demo .ad-panel{background:radial-gradient(circle at 12% 14%,#ffefcc 0,rgba(255,239,204,0) 40%),linear-gradient(180deg,#fffaf0,#fff4dc);border:1px solid #f6e3b4}

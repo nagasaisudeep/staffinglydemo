@@ -1,0 +1,46 @@
+/* 22 healthcare IT staffing: story framed photo split + lavender panel of role cards */
+#hp-main #healthcare-it-staffing.sec{padding:84px 0 72px}
+#healthcare-it-staffing .hs-in{max-width:1180px;padding:0 28px}
+#healthcare-it-staffing .it-hd{max-width:880px;margin:0 0 30px}
+#healthcare-it-staffing .hs-kick .kic{width:18px;height:18px}
+#healthcare-it-staffing h2 .acc,#healthcare-it-staffing h3 .acc{color:#6a1b9a}
+#healthcare-it-staffing .it-new{display:inline-block;margin-left:4px;padding:2px 9px;border-radius:999px;background:#ffbd4c;color:#250934;font-size:11.5px;letter-spacing:.06em}
+#healthcare-it-staffing .gd-eb{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:0 0 12px;font-size:13px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#6a1b9a}
+#healthcare-it-staffing .gd-eb .kic{width:16px;height:16px}
+#healthcare-it-staffing .gd-sq{display:inline-grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:#fff;color:#7b1fa2;box-shadow:0 6px 14px -8px rgba(37,9,52,.45)}
+#healthcare-it-staffing .gd-sq .kic{width:20px;height:20px}
+#healthcare-it-staffing .btn .kic{width:18px;height:18px}
+#healthcare-it-staffing .btn{min-height:48px}
+#healthcare-it-staffing .btn.line:hover{background:#250934;color:#fff}
+#healthcare-it-staffing .btn.gold:hover{background:#f5ab2b}
+#healthcare-it-staffing .it-ph{margin:10px 0 40px}
+#healthcare-it-staffing .it-ph img{aspect-ratio:3/2;object-position:50% 40%}
+#healthcare-it-staffing .it-card .hs-lead{margin:0 0 24px}
+#healthcare-it-staffing .it-act{display:flex;flex-wrap:wrap;gap:12px}
+/* expandable roles: lavender story panel */
+#healthcare-it-staffing details.it-more{margin:26px 0 0;padding:0;border:0;border-radius:24px;background:linear-gradient(145deg,#f8f3fd,#f1e9fa);box-shadow:none}
+#healthcare-it-staffing .it-more summary{display:flex;align-items:center;gap:14px;padding:22px 28px;min-height:64px;font-size:18px;font-weight:800;color:#250934}
+#healthcare-it-staffing .it-more summary::after{content:none}
+#healthcare-it-staffing .it-plus{position:relative;flex:none;width:36px;height:36px;border-radius:50%;background:#6a2c91}
+#healthcare-it-staffing .it-plus::before,#healthcare-it-staffing .it-plus::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;background:#fff;border-radius:2px;transform:translate(-50%,-50%)}
+#healthcare-it-staffing .it-plus::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .2s}
+#healthcare-it-staffing .it-more[open] .it-plus::after{transform:translate(-50%,-50%) rotate(0)}
+#healthcare-it-staffing .it-body{padding:6px 28px 30px}
+#healthcare-it-staffing .it-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#healthcare-it-staffing .it-c{display:flex;gap:14px;align-items:flex-start;padding:20px 18px;border-radius:16px;border-top:4px solid #6a2c91;background:linear-gradient(160deg,#f6effc,#fff 70%);box-shadow:0 12px 26px -22px rgba(37,9,52,.5)}
+#healthcare-it-staffing .it-c:nth-child(4n+2){border-top-color:#0097a7;background:linear-gradient(160deg,#e9f7f8,#fff 70%)}
+#healthcare-it-staffing .it-c:nth-child(4n+3){border-top-color:#ffbd4c;background:linear-gradient(160deg,#fff4dc,#fff 70%)}
+#healthcare-it-staffing .it-c:nth-child(4n){background:linear-gradient(160deg,#eaf7ef,#fff 70%)}
+#healthcare-it-staffing .it-c:nth-child(4n+2) .gd-sq{color:#00838f}
+#healthcare-it-staffing .it-c:nth-child(4n+3) .gd-sq{color:#a86b00}
+#healthcare-it-staffing .it-c:nth-child(4n) .gd-sq{color:#2e7d32}
+#healthcare-it-staffing .it-tx strong{display:block;color:#250934;font-size:16.5px;line-height:1.35;margin-bottom:4px}
+#healthcare-it-staffing .it-tx span{display:block;font-size:14.5px;line-height:1.55;color:#3d3349}
+#healthcare-it-staffing .it-ai{margin-top:36px;padding-top:30px;border-top:1px solid #e1d3f1}
+#healthcare-it-staffing .it-ai .gd-eb{justify-content:flex-start}
+#healthcare-it-staffing .it-ai h3{margin:0 0 12px;font-size:clamp(24px,1.2vw + 12px,30px);line-height:1.2;letter-spacing:-.02em;color:#250934;font-weight:800}
+#healthcare-it-staffing .it-aip{max-width:none;margin:0 0 24px;font-size:16.5px;line-height:1.7;text-align:justify}
+#healthcare-it-staffing .it-trust{margin:28px 0 0;padding:20px 22px;font-size:15px;line-height:1.65;text-align:justify;background:#fff}
+@media(max-width:1000px){#healthcare-it-staffing .it-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){#healthcare-it-staffing .it-ph{margin:6px 0 24px}}
+@media(max-width:560px){#hp-main #healthcare-it-staffing.sec{padding:56px 0 48px}#healthcare-it-staffing .hs-in{padding:0 18px}#healthcare-it-staffing .it-grid{grid-template-columns:1fr}#healthcare-it-staffing .it-act .btn{width:100%;justify-content:center}#healthcare-it-staffing .it-body{padding:4px 14px 20px}#healthcare-it-staffing .it-more summary{padding:16px;font-size:16.5px}#healthcare-it-staffing .it-aip,#healthcare-it-staffing .it-trust{text-align:left}}

@@ -1,0 +1,46 @@
+/* The ONE full-width yellow photo band on the page (kit block 06). */
+/* kit v1.1 bgband rules, scoped (the build copy of clean-blocks.v1.css predates them) */
+#book-a-call{position:relative;overflow:hidden}
+#book-a-call .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:80% 30%;z-index:0}
+#book-a-call::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(255,246,219,.96) 0,rgba(255,246,219,.9) 38%,rgba(255,246,219,.45) 55%,rgba(255,246,219,0) 66%)}
+#book-a-call .in{position:relative;z-index:2}
+#book-a-call mark.hl{background:#ffbd4c;color:#250934;padding:0 .18em;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#book-a-call .bgcards{display:grid;gap:14px}
+#book-a-call .dc{background:rgba(255,255,255,.92)!important;border:1px solid #efe3c4;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 14px 30px -22px rgba(37,9,52,.45)}
+@media(max-width:820px){#book-a-call .bgimg{position:relative;height:280px}#book-a-call::before{display:none}#book-a-call .in{padding-top:28px}#book-a-call .bgcards{max-width:none}}
+#hp-main>#book-a-call{background:#fff6db;padding:84px 0}
+#hp-main>#book-a-call.sec+.sec,#hp-main .sec+#book-a-call{padding-top:84px}
+#book-a-call .bh{margin-bottom:22px}
+#book-a-call .bh h2{text-align:left;margin:0;max-width:540px;font-size:38px}
+#book-a-call .bgcards{max-width:580px}
+#book-a-call .dc{padding:22px 24px;border-radius:20px}
+#book-a-call .dc p{margin:0;font-size:16px;line-height:1.65;color:#3d3349}
+#book-a-call .dc p+p{margin-top:10px}
+#book-a-call .bc-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+#book-a-call .bc-list li{display:flex;align-items:flex-start;gap:10px;font-size:16px;line-height:1.5;color:#250934}
+#book-a-call .bc-ok{display:grid;place-items:center;flex:none;width:24px;height:24px;border-radius:50%;background:#efe4fb;color:#6a1b9a;margin-top:1px}
+#book-a-call .bc-ok .kic{width:14px;height:14px}
+#book-a-call .bc-list a,#book-a-call .bc-trial a{font-weight:700}
+#book-a-call .bc-trial{font-weight:600;color:#250934!important}
+#book-a-call .bc-ctas{margin:24px 0 0;align-items:center}
+#book-a-call .btn .kic{width:18px;height:18px}
+#book-a-call .tel{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#250934;font-weight:600;text-decoration:none;padding:0 6px}
+#book-a-call .tel .kic{width:18px;height:18px;color:#6a1b9a}
+#book-a-call .tel:hover{color:#a86b00;text-decoration:underline}
+#book-a-call .tel b{font-weight:800}
+@media(max-width:1100px){#book-a-call .bgimg{object-position:86% 30%}#book-a-call::before{background:linear-gradient(90deg,rgba(255,246,219,.97) 0,rgba(255,246,219,.93) 46%,rgba(255,246,219,.5) 62%,rgba(255,246,219,0) 74%)}}
+@media(max-width:820px){#hp-main>#book-a-call{padding:0 0 48px}#book-a-call .dc{background:#fff!important}#hp-main .sec+#book-a-call{padding-top:0}#book-a-call .bgimg{object-position:84% 25%}#book-a-call .bh h2{font-size:28px}}
+/* story restyle (Dec 27 2026): keeps the approved yellow photo band, story heading, glass cards, icon circles */
+#hp-main>#book-a-call{padding:96px 0}
+#book-a-call .bh h2{font-size:clamp(28px,1.6vw + 14px,39px);line-height:1.15;font-weight:800;letter-spacing:-.03em;color:#250934}
+#book-a-call .dc{background:rgba(255,255,255,.74)!important;border:1px solid rgba(255,255,255,.9);border-radius:20px;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 16px 34px -16px rgba(37,9,52,.35)}
+#book-a-call .dc:first-child{border-top:4px solid #ffbd4c}
+#book-a-call .dc+.dc{border-top:4px solid #6a2c91}
+#book-a-call .dc p{color:#2e1f3a}
+#book-a-call .bc-ok{width:30px;height:30px;margin-top:-3px;background:#fff;color:#7b1fa2;box-shadow:0 6px 14px -8px rgba(37,9,52,.45)}
+#book-a-call .bc-list li:nth-child(4n+2) .bc-ok{color:#00838f}
+#book-a-call .bc-list li:nth-child(4n+3) .bc-ok{color:#a86b00}
+#book-a-call .bc-list li:nth-child(4n) .bc-ok{color:#2e7d32}
+#book-a-call .bc-list a,#book-a-call .bc-trial a{color:#250934;text-decoration-color:rgba(106,44,145,.35)}
+#book-a-call .bc-list a:hover,#book-a-call .bc-trial a:hover{color:#7a4d00}
+@media(max-width:820px){#hp-main>#book-a-call{padding:0 0 52px}#book-a-call .dc{background:#fff!important}}

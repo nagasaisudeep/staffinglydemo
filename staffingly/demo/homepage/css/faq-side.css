@@ -1,0 +1,28 @@
+/* Homepage FAQ: topics on the left, questions in two flat columns on the right, one answer open at a time. */
+#om #faq .fq-acc>summary{display:none}
+#om #faq details.fq-acc{margin:0}
+#om #faq .fq-box{display:grid;grid-template-columns:282px minmax(0,1fr);gap:0 36px;align-items:start}
+#om #faq .fq-tabs{position:sticky;top:150px;display:flex;flex-flow:column nowrap;gap:6px;margin:0;padding:0;border:0;border-radius:0;background:none}
+#om #faq .fq-tabs button{width:100%;min-height:50px;padding:11px 20px;border:1.5px solid transparent;border-radius:99px;background:none;box-shadow:none;color:#5b4a6e;font-size:16px;font-weight:600;line-height:1.35;text-align:left;transition:background-color .2s,color .2s,border-color .2s}
+#om #faq .fq-tabs button:hover{background:#f7f2fd;color:var(--ink)}
+#om #faq .fq-tabs button[aria-selected=true]{border-color:#b48ad6;background:#f1e7fc;color:#6a1b9a;font-weight:700}
+#om #faq .fq-grid{gap:0 24px}#om #faq .fq-col{gap:4px}
+#om #faq .fq-grid details,#om #faq .fq-col>details:nth-child(n){padding:0 22px;border:0;border-radius:16px;background:none;box-shadow:none;transition:background-color .25s}
+#om #faq .fq-col>details:not([open]):hover{background:#fbf8fe}
+#om #faq .fq-col>details[open]{background:#f5effc}
+#om #faq .fq-grid summary{box-sizing:border-box;min-height:76px;padding:14px 0;font-size:17px;font-weight:650;line-height:1.4;color:var(--ink);text-wrap:pretty}
+#om #faq .fq-grid summary::after,#om #faq .fq-grid details[open] summary::after{width:18px;height:18px;border-radius:0;background:linear-gradient(currentColor,currentColor) center/16px 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 16px no-repeat;box-shadow:none;color:#6a1b9a;transform:none;transition:background-size .25s}
+#om #faq .fq-grid details[open] summary::after{background-size:16px 2px,2px 0}
+#om #faq .fq-a{padding:0 34px 20px 0;font-size:16px;line-height:1.6;color:var(--tx)}
+#om #faq .fq-a p{text-align:left}
+#om #faq .meeting-context{max-width:none;margin:0 0 14px;padding:0 22px;font-size:15.5px;line-height:1.6;color:#5b4a6e}
+#om #faq .fq-note{margin:26px 0 0 340px;padding:0;border:0;background:none;font-size:14.5px;line-height:1.55;color:#5b4a6e}
+@supports selector(::details-content){@media(prefers-reduced-motion:no-preference){#om #faq .fq-grid{interpolate-size:allow-keywords}#om #faq .fq-grid details::details-content{height:0;overflow:clip;transition:height .3s ease,content-visibility .3s allow-discrete}#om #faq .fq-grid details[open]::details-content{height:auto}}}
+@media(max-width:1199px){#om #faq .fq-box{grid-template-columns:220px minmax(0,1fr);gap:0 24px}#om #faq .fq-tabs{top:90px}#om #faq .fq-tabs button{padding-inline:16px;font-size:15px}#om #faq .fq-grid{gap:0 8px}#om #faq .fq-grid summary{font-size:16px}#om #faq .fq-grid details,#om #faq .fq-col>details:nth-child(n){padding:0 16px}#om #faq .fq-a{padding-right:0}#om #faq .fq-note{margin-left:260px}}
+@media(max-width:900px){
+ #om #faq .fq-box{grid-template-columns:minmax(0,1fr);gap:18px}
+ #om #faq .fq-tabs{position:static;flex-direction:row;overflow-x:auto;margin-inline:-18px;padding:2px 18px;scroll-padding-inline:18px}
+ #om #faq .fq-tabs button{width:auto;min-height:46px;padding:10px 18px;border-color:#e8dbf5;white-space:nowrap}
+ #om #faq .fq-grid summary{min-height:64px}#om #faq .fq-col+.fq-col{margin-top:4px}
+ #om #faq .meeting-context{padding:0 16px}#om #faq .fq-note{margin:20px 0 0;padding:0 16px}
+}

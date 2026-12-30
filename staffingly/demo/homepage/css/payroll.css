@@ -1,0 +1,26 @@
+/* Payroll and benefits: centered heading, photo in the middle, two cards on each side. */
+#om #hp-main #eor-aor.sec{padding:84px 0}
+#om #hp-main #eor-aor .hs-in{max-width:1280px;padding:0}
+#om #hp-main #eor-aor .pb-hd{max-width:960px;margin:0 auto 40px;text-align:center}#om #hp-main #eor-aor .pb-hd .hs-kick{display:block;margin-inline:auto;text-align:center}#om #hp-main #eor-aor .pb-hd h2{margin-inline:auto;text-align:center;text-wrap:balance}
+#om #hp-main #eor-aor .pb-sub{max-width:960px;margin:16px auto 0;font-size:18px;line-height:1.55;color:var(--tx);text-align:center;text-wrap:pretty}#om #hp-main #eor-aor .pb-sub strong{color:var(--ink)}
+#om #hp-main #eor-aor .pb-g{display:grid;grid-template-columns:1fr 1.12fr 1fr;grid-template-rows:1fr 1fr;gap:16px}
+#om #hp-main #eor-aor .pb-c{display:flex;flex-direction:column;justify-content:flex-end;min-height:262px;margin:0;padding:30px;box-sizing:border-box;border-radius:32px;background:var(--lil);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+#om #hp-main #eor-aor .pb-1{grid-area:1/1}#om #hp-main #eor-aor .pb-2{grid-area:2/1}#om #hp-main #eor-aor .pb-3{grid-area:1/3}#om #hp-main #eor-aor .pb-4{grid-area:2/3}
+#om #hp-main #eor-aor .pb-c h3{margin:0 0 10px;font-size:25px;font-weight:700;line-height:1.2;letter-spacing:-.025em;color:var(--ink);text-wrap:balance}#om #hp-main #eor-aor .pb-c p{margin:0;font-size:16.5px;line-height:1.52;color:var(--tx);text-align:left;text-wrap:pretty}
+#om #hp-main #eor-aor .pb-1{background:linear-gradient(145deg,#7d3fae,#451b68 55%,#250934)}#om #hp-main #eor-aor .pb-1 h3{color:#fff}#om #hp-main #eor-aor .pb-1 p{color:#efe4fa}
+#om #hp-main #eor-aor .pb-4{background:#ffd487}#om #hp-main #eor-aor .pb-4 p{color:#4a3115}
+#om #hp-main #eor-aor .pb-ph{position:relative;grid-area:1/2/3/3;min-height:540px;margin:0;overflow:hidden;border-radius:32px;background:var(--lil)}
+#om #hp-main #eor-aor .pb-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+#om #hp-main #eor-aor .pb-go{position:absolute;left:20px;right:20px;bottom:20px;padding:17px 20px;border-radius:99px;background:#fff;color:var(--ink);font-size:16.5px;font-weight:700;line-height:1.3;text-align:center;text-decoration:none;transition:background .2s,color .2s}#om #hp-main #eor-aor .pb-go:hover{background:var(--ink);color:#fff}
+#om #hp-main #eor-aor .pb-go:focus-visible{outline:3px solid #ffbd4c;outline-offset:3px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){#om #hp-main #eor-aor .pb-c:hover{transform:translateY(-5px)}#om #hp-main #eor-aor .pb-ph:hover img{transform:scale(1.035)}}
+@media(max-width:1319px){#om #hp-main #eor-aor .hs-in{padding:0 24px}}
+@media(max-width:1060px){#om #hp-main #eor-aor .pb-g{grid-template-columns:1fr 1fr;grid-template-rows:auto}#om #hp-main #eor-aor .pb-c,#om #hp-main #eor-aor .pb-ph{grid-area:auto}#om #hp-main #eor-aor .pb-ph{grid-column:1/-1;order:-1;min-height:0;aspect-ratio:16/11}#om #hp-main #eor-aor .pb-c{min-height:220px}#om #hp-main #eor-aor .pb-2{order:3}#om #hp-main #eor-aor .pb-3{order:2}#om #hp-main #eor-aor .pb-4{order:4}}
+@media(max-width:620px){#om #hp-main #eor-aor.sec{padding:56px 0}#om #hp-main #eor-aor .hs-in{padding:0 16px}#om #hp-main #eor-aor .pb-hd{margin-bottom:28px}#om #hp-main #eor-aor .pb-sub{font-size:16.5px}#om #hp-main #eor-aor .pb-g{grid-template-columns:1fr;gap:12px}#om #hp-main #eor-aor .pb-ph{aspect-ratio:4/5}#om #hp-main #eor-aor .pb-c{min-height:0;padding:24px}#om #hp-main #eor-aor .pb-c h3{font-size:22px}}
+/* icons, and the middle photo that follows the card you point at (js/payroll.js) */
+#om #hp-main #eor-aor .pb-c{justify-content:space-between;gap:22px}
+#om #hp-main #eor-aor .pb-ic{display:grid;place-items:center;flex:none;width:58px;height:58px;border-radius:19px;background:#fff;color:var(--pu)}#om #hp-main #eor-aor .pb-ic svg{width:30px;height:30px}
+#om #hp-main #eor-aor .pb-1 .pb-ic{background:#ffbd4c;color:var(--ink)}#om #hp-main #eor-aor .pb-4 .pb-ic{background:var(--ink);color:#ffbd4c}
+#om #hp-main #eor-aor .pb-ph img{opacity:0;transform:scale(1.05);transition:opacity .55s ease,transform 1.1s cubic-bezier(.2,.8,.2,1)}#om #hp-main #eor-aor .pb-ph img.is-on{opacity:1;transform:none}
+#om #hp-main #eor-aor .pb-ph .pb-i2{object-position:50% 12%}#om #hp-main #eor-aor .pb-ph .pb-i3{object-position:86% 50%}#om #hp-main #eor-aor .pb-ph .pb-i4{object-position:50% 15%}
+@media(prefers-reduced-motion:reduce){#om #hp-main #eor-aor .pb-ph img{transform:none;transition:none}}

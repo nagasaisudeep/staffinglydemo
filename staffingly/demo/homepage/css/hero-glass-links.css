@@ -1,0 +1,85 @@
+/* Main page only: the hero background runs on behind the Watch Demo row and melts into the white section below */
+#om #hp-main>#home-i:first-child{--row:220px;--fade:128px;overflow:visible;z-index:0}
+#om #hp-main>#home-i:first-child::before{bottom:calc(-1*(var(--row) + var(--fade)))}
+#om #hp-main>#home-i:first-child::after{bottom:calc(-1*(var(--row) + var(--fade)));-webkit-mask:linear-gradient(#000 50%,transparent 82%);mask:linear-gradient(#000 50%,transparent 82%)}
+#om #home-i~#hu-links{position:relative;z-index:1;box-sizing:border-box;padding:20px 0 160px;background:linear-gradient(180deg,transparent 182px,rgba(58,18,96,.35) 204px,rgba(84,32,130,.72) 223px,rgba(118,62,170,.93) 243px,#a679d2 265px,#d0b1ea 286px,#ecdcf9 308px,#f9f4fd 328px,#fff 346px)}
+#om #home-i~#services{position:relative;z-index:1;padding-top:28px}
+/* the row: one glass bar, same glass as the hero cards */
+#om #home-i~#hu-links .d3-cards{border:1px solid rgba(255,255,255,.24)!important;background:linear-gradient(160deg,rgba(255,255,255,.18),rgba(255,255,255,.07))!important;-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3);box-shadow:none!important}
+#om #home-i~#hu-links .d3-cards li+li{border-left:1px solid rgba(255,255,255,.18)!important}
+#om #hp-main #home-i~#hu-links .d3-cards a{color:#fff;text-decoration:none}
+#om #hp-main #home-i~#hu-links .d3-cards a:hover,#om #hp-main #home-i~#hu-links .d3-cards a:focus-visible{background:rgba(255,255,255,.12);color:#fff}
+#om #hp-main #home-i~#hu-links .d3-cards a:focus-visible{outline:3px solid #ffbd4c;outline-offset:-4px;border-radius:24px}
+#om #hp-main #home-i~#hu-links .d3-cards li .ic{color:#ffbd4c}
+#om #hp-main #home-i~#hu-links .d3-cards .qa{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14);color:#fff}
+#om #hp-main #home-i~#hu-links .d3-cards a:hover .qa,#om #hp-main #home-i~#hu-links .d3-cards a:focus-visible .qa{border-color:#ffbd4c;background:#ffbd4c;color:#250934}
+/* the picture ends under the solid part of the fade, so its edge never shows */
+#om #hp-main>#home-i:first-child::before{bottom:calc(-1*(var(--row) + var(--fade) - 70px))}
+@media(min-width:1001px) and (max-width:1340px){#om #hp-main #home-i~#hu-links .d3-cards a{padding:14px 13px;gap:8px;font-size:14.5px}#om #hp-main #home-i~#hu-links .d3-cards li .ic{width:28px;height:28px}#om #hp-main #home-i~#hu-links .d3-cards .qa{width:28px;height:28px;padding:7px}}
+
+/* ratings and Ask AI bar under the links row, same glass */
+#om .ask-slot{margin-top:16px}
+#om #hp-main #ask-ai,#om #hp-main #ask-ai.stk{position:relative;top:auto;z-index:3;margin:0;padding:0!important;background:none}
+#om #ask-ai .in{width:auto;max-width:none;margin:0;padding:0}
+#om #ask-ai .ask-bar{box-sizing:border-box;min-height:66px;gap:16px;padding:9px 12px 9px 22px;border:1px solid rgba(255,255,255,.24);border-radius:26px;background:linear-gradient(160deg,rgba(255,255,255,.18),rgba(255,255,255,.07));-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3);box-shadow:none;color:#fff}
+#om #ask-ai .ask-rate{padding-right:16px;border-right:1px solid rgba(255,255,255,.24)}
+#om #ask-ai .ask-rate-b{gap:8px;color:#fff}
+#om #ask-ai .ask-rate-b .stf-rate-ic{width:22px;height:22px}
+#om #ask-ai .ask-rate-b b{font-size:21px;letter-spacing:-.02em;color:#fff}
+#om #ask-ai .ask-rate-b .stf-rate-st{font-size:17px;color:rgba(255,255,255,.35)}
+#om #ask-ai .ask-rate-b .stf-rate-st-on{color:#ffbd4c}
+#om #ask-ai .ask-rate-t{width:min-content;font-size:13px;line-height:1.2;text-align:left;color:#fff}
+#om #ask-ai .ask-rate-chev{stroke:#fff}
+#om #ask-ai .ask-also{display:flex;flex:none;align-items:center;gap:9px;font-size:14px;font-weight:600;color:#fff;white-space:nowrap}
+#om #ask-ai .ask-also svg{width:24px;height:24px}
+#om #ask-ai .ask-input{height:46px;padding:0 8px 0 18px;border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.13);color:#fff}
+#om #ask-ai .ask-input:focus-within{border-color:#ffbd4c;box-shadow:0 0 0 3px rgba(255,189,76,.3)}
+#om #ask-ai .ask-input input{font-size:15.500px;color:#fff}
+#om #ask-ai .ask-input input::placeholder{color:#f1e6fb}
+#om #ask-ai #copy-question{color:#fff}
+#om #ask-ai #copy-question:hover{background:rgba(255,255,255,.2)}
+#om #ask-ai .ai-providers{gap:8px}
+#om #ask-ai .ai-providers button{width:44px;height:44px;border-color:rgba(255,255,255,.7);background:#fff}
+#om #ask-ai .ai-providers img{width:21px;height:21px}
+#om #ask-ai .ai-providers button:hover{border-color:#ffbd4c;background:#fff6e4}
+#om #ask-ai button:focus-visible{outline-color:#ffbd4c}
+@media(min-width:1001px) and (max-width:1340px){#om #ask-ai .ask-bar{gap:12px;padding:9px 10px 9px 16px}#om #ask-ai .ask-rate{padding-right:12px}#om #ask-ai .ask-rate-b{gap:6px}#om #ask-ai .ask-rate-b .stf-rate-st{font-size:14px}#om #ask-ai .ask-rate-b b{font-size:19px}#om #ask-ai .ai-providers{gap:5px}#om #ask-ai .ai-providers button{width:40px;height:40px}#om #ask-ai .ask-input input{font-size:14.500px}}
+#om #hp-main #ask-ai{border:0!important;box-shadow:none!important}
+#om #hp-main #ask-ai .ai-status{position:absolute;left:0;right:0;top:calc(100% + 10px);margin:0;font-size:14px;font-weight:500;text-align:center;color:#fff}
+
+/* attached under the menu after scrolling past it: full-width dark glass strip, contents in line with the page */
+#om #home-i~#hu-links.ask-on{z-index:19}
+#om #hp-main .ask-on #ask-ai,#om #hp-main .ask-on #ask-ai.stk{position:fixed;top:var(--headh,68px);left:0;right:0;background:rgba(52,16,80,.92);transition:background-color .3s;-webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3);animation:ask-in .28s ease-out}
+#om .ask-on #ask-ai .in{width:var(--w);margin:0 auto}
+#om .ask-on #ask-ai .ask-bar{min-height:58px;padding:6px 0;border:0;border-radius:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+#om .ask-on #ask-ai .ask-input{height:42px}
+#om .ask-on #ask-ai .ai-providers button{width:40px;height:40px}
+#om #hp-main .ask-on #ask-ai .ai-status:not(:empty){left:50%;right:auto;width:max-content;padding:8px 18px;transform:translateX(-50%);border-radius:99px;background:#2b0c42}
+@media(min-width:1001px){html{scroll-padding-top:150px}}
+@keyframes ask-in{from{transform:translateY(-100%)}}
+@media(prefers-reduced-motion:reduce){#om #hp-main .ask-on #ask-ai{animation:none}}
+
+/* attached bar over a light part of the page */
+#om #hp-main .ask-on.ask-light #ask-ai{background:rgba(253,251,255,.93);box-shadow:0 1px 0 #e6daf4!important}
+#om .ask-on #ask-ai :is(.ask-rate-b,.ask-rate-b b,.ask-also,.ask-input,.ask-input input,#copy-question,.ai-providers button){transition:color .3s,background-color .3s,border-color .3s}
+#om .ask-on.ask-light #ask-ai :is(.ask-rate-b,.ask-rate-b b,.ask-also,.ask-input input){color:#250934}
+#om .ask-on.ask-light #ask-ai .ask-rate{border-color:#dfd0f0}
+#om .ask-on.ask-light #ask-ai .ask-rate-chev{stroke:#5b3f73}
+#om .ask-on.ask-light #ask-ai .ask-rate-b .stf-rate-st{color:#d9cfe3}
+#om .ask-on.ask-light #ask-ai .ask-rate-b .stf-rate-st-on{color:#b7791f}
+#om .ask-on.ask-light #ask-ai .ask-also svg:first-of-type{border-radius:50%;box-shadow:0 0 0 1px #dfd0f0}
+#om .ask-on.ask-light #ask-ai .ask-input{border-color:#dccbf0;background:#f5effc;color:#6a2c91}
+#om .ask-on.ask-light #ask-ai .ask-input:focus-within{border-color:#7b1fa2;box-shadow:0 0 0 3px rgba(123,31,162,.18)}
+#om .ask-on.ask-light #ask-ai .ask-input input::placeholder{color:#5a4a68}
+#om .ask-on.ask-light #ask-ai #copy-question{color:#6a2c91}
+#om .ask-on.ask-light #ask-ai #copy-question:hover{background:#eadcfb}
+#om .ask-on.ask-light #ask-ai .ai-providers button{border-color:#dccbf0}
+#om .ask-on.ask-light #ask-ai button:focus-visible{outline-color:#7b1fa2}
+@media(prefers-reduced-motion:reduce){#om .ask-on #ask-ai,#om .ask-on #ask-ai *{transition:none!important}}
+
+/* rating: Google and Trustpilot take turns in the same spot */
+#om #ask-ai .rr{display:grid}
+#om #ask-ai .rr-i{grid-area:1/1;display:flex;align-items:center;gap:8px;opacity:0;transform:translateY(9px);transition:opacity .4s,transform .4s}
+#om #ask-ai .rr-i.on{opacity:1;transform:none}
+#om #ask-ai .rr-i.off{transform:translateY(-9px)}
+@media(prefers-reduced-motion:reduce){#om #ask-ai .rr-i{transition:none}}

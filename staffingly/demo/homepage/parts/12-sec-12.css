@@ -1,0 +1,19 @@
+/* sec-12 (group-c): story framed photo split + top-border cards */
+#hp-main #sec-12.sec{padding:84px 0 72px}
+#sec-12 .s12-top{margin-bottom:58px}
+#sec-12 .s12-fr>img{object-position:50% 22%}
+#sec-12 .s12-gi{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#00737f;color:#fff;flex:none}
+#sec-12 .s12-gi svg{width:18px;height:18px}
+#sec-12 .hs-glass{justify-content:flex-start;gap:12px}
+#sec-12 .s12-txt .hs-h2{margin-bottom:18px}
+#sec-12 .s12-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+#sec-12 .s12-ctas .hs-btn{min-height:50px;padding:0 24px}
+#sec-12 .s12-ctas .kic{width:18px;height:18px}
+#sec-12 .s12-c{padding:26px 24px 24px}
+#sec-12 .s12-ic{margin-bottom:6px}
+#sec-12 .s12-ic .kic{width:22px;height:22px}
+#sec-12 .s12-c h3{margin:6px 0 2px;font-size:19px;line-height:1.3;color:#250934}
+#sec-12 .s12-c p{margin:0;font-size:15.5px;line-height:1.65;color:#3d3349}
+#sec-12 .s12-c strong{color:#250934;font-weight:700}
+@media(max-width:1000px) and (min-width:901px){#sec-12 .s12-grid.c3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){#hp-main #sec-12.sec{padding:52px 0}#sec-12 .hs-split.rev .hs-frame::after{left:-10px;top:-14px}#sec-12 .hs-glass{position:relative;left:auto;right:auto;bottom:auto;margin:12px 0 0}#sec-12 .s12-fr{margin-bottom:24px}#sec-12 .s12-top{margin-bottom:34px}#sec-12 .s12-ctas .hs-btn{width:100%;justify-content:center}#sec-12 .s12-c{padding:22px 20px}}

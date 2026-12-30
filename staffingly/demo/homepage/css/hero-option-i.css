@@ -1,0 +1,56 @@
+/* Hero option I, H with a flowing gradient background: centred heading, live video-call window, review on the left, numbers on the right (desktop first) */
+#om #hp-main #home-i{position:relative;overflow:hidden;padding:40px 0 48px;background:radial-gradient(46% 60% at 8% 42%,#fbe3f1 0,rgba(251,227,241,0) 100%),radial-gradient(46% 62% at 94% 30%,#e6d5fb 0,rgba(230,213,251,0) 100%),linear-gradient(180deg,#f6effe 0,#fff 100%)}
+#om #home-i .hg-in{width:var(--w);margin:0 auto}
+#om #home-i .hg-head{text-align:center}
+#om #hp-main #home-i :is(h1,h2){margin:0 auto 12px;max-width:none;text-align:center;font-size:clamp(34px,3.900vw,56px);line-height:1.1;letter-spacing:-.035em;font-weight:800;color:var(--ink)}
+#om #home-i :is(h1,h2) em{font-style:normal;color:var(--pu)}
+#om #hp-main #home-i .hg-t{margin:0 auto;max-width:700px;text-align:center;font-size:17px;line-height:1.55;color:var(--tx);text-wrap:balance}
+#om #home-i .hg-row{display:grid;grid-template-columns:1fr minmax(0,620px) 1fr;gap:44px;align-items:stretch;margin-top:72px}
+#om #home-i .hg-call{position:relative;aspect-ratio:620/415}
+#om #home-i .hg-win,#om #home-i .hg-pop{position:absolute;left:0;right:0;bottom:0;overflow:hidden}
+#om #home-i .hg-win{top:0;border:6px solid #fff;border-radius:34px}
+#om #home-i .hg-pop{top:-16%;border:6px solid transparent;border-top:0;border-radius:0 0 34px 34px}
+#om #home-i .hg-win img,#om #home-i .hg-pop img{position:absolute;left:50%;bottom:0;width:100%;height:auto;max-width:none;transform:translateX(-50%)}
+#om #home-i .hg-av{display:flex}
+#om #home-i .hg-av img{width:44px;height:44px;border-radius:50%;border:3px solid #fff;object-fit:cover;background:#eee}
+#om #home-i .hg-av img+img{margin-left:-12px}
+#om #home-i .hg-call .hg-av{position:absolute;z-index:3;left:24px;top:24px}
+#om #home-i .hg-live{position:absolute;z-index:3;right:24px;top:24px;display:flex;align-items:center;gap:8px;padding:8px 15px;border-radius:12px;background:rgba(28,10,42,.86);color:#fff;font-size:14px;font-weight:700}
+#om #home-i .hg-live::before{content:"";width:9px;height:9px;border-radius:50%;background:#ff5a4f;box-shadow:0 0 0 3px rgba(255,90,79,.3)}
+#om #home-i .hg-bar{position:absolute;z-index:3;left:50%;bottom:24px;display:flex;gap:14px;transform:translateX(-50%)}
+#om #home-i .hg-bar i{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:rgba(28,10,42,.82);color:#fff}
+#om #home-i .hg-bar i:nth-child(3){background:#ff5a4f}
+#om #home-i .hg-bar svg{width:21px;height:21px}
+#om #home-i .hg-cta{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:34px}
+#om #home-i .hg-cta .btn{display:inline-flex;align-items:center;gap:22px;min-height:56px;padding:0 8px 0 28px;font-size:17px;font-weight:700;background:#ffbd4c;color:var(--ink)}
+#om #home-i .hg-cta .btn svg{box-sizing:border-box;width:40px;height:40px;padding:11px;border-radius:50%;background:#fff}
+#om #home-i .hg-l2{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;border-radius:99px;border:1.500px solid #cda9ee;font-size:17px;font-weight:700;color:var(--ink);text-decoration:none;box-sizing:border-box}
+#om #home-i .hg-l2:hover{background:#fff}
+#om #home-i a:focus-visible{outline:3px solid #ffbd4c;outline-offset:3px}
+@media(max-width:1279px){#om #home-i .hg-row{grid-template-columns:1fr minmax(0,540px) 1fr;gap:28px}}
+@media(max-width:1000px){#om #home-i .hg-row{grid-template-columns:1fr;justify-items:center}#om #home-i .hg-call{width:100%;order:-1}#om #home-i .hg-cta{flex-wrap:wrap}}
+
+/* dark colours */
+#om #hp-main #home-i{--ink:#fff;--tx:#d9c9ea;background:radial-gradient(44% 60% at 50% 62%,#642a96 0,rgba(100,42,150,0) 100%),radial-gradient(40% 55% at 4% 40%,rgba(150,50,120,.38) 0,rgba(150,50,120,0) 100%),linear-gradient(135deg,#1d0a2b 0,#33104c 55%,#220b33 100%)}
+#om #home-i :is(h1,h2) em{color:#ffbd4c}
+#om #home-i .hg-t strong{color:#fff}
+#om #home-i .hg-win{border-color:#8f58bf}
+#om #home-i .hg-av img{border-color:#4a2166}
+#om #home-i .hg-call .hg-av img{border-color:#fff}
+#om #home-i .hg-cta .btn{color:#250934}
+#om #home-i .hg-l2{border-color:rgba(255,255,255,.45)}
+#om #home-i .hg-l2:hover{background:rgba(255,255,255,.1)}
+
+/* gradient image; it starts slightly above the section so the thin light line on the image's top edge stays hidden */
+#om #hp-main #home-i{background:#050208}
+#om #home-i::before{content:"";position:absolute;inset:-12px -2px -2px;background:url(../img/hero-gradient-violet-magenta.webp) 50% 0/100% 100% no-repeat}
+#om #home-i .hg-in{position:relative}
+#om #home-i .hg-t{color:#eee4f8}
+#om #home-i .hg-win{border-color:#120819;box-shadow:0 0 0 1px rgba(225,170,255,.28)}
+#om #home-i .hg-av img{border-color:#1b0b26}
+#om #home-i .hg-call .hg-av img{border-color:#fff}
+/* light grid over the gradient, behind the content; centered on the page and softer toward the bottom */
+#om #home-i::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(255,255,255,.09) 1px,transparent 1px) 50% 0/64px 64px,linear-gradient(rgba(255,255,255,.09) 1px,transparent 1px) 50% 0/64px 64px;-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}
+#om #home-i .hg-in{position:relative;z-index:1}
+/* first on the main page: leave room for the fixed menu */
+#om #hp-main>#home-i:first-child{margin-top:68px}

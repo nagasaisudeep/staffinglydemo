@@ -1,0 +1,47 @@
+/* Who We Serve: practice names on both sides of a photo that changes (js/practices.js). */
+#om #hp-main #practices .po{position:relative;overflow:hidden;border-top:14px solid var(--lil);background:#fff}
+#om #hp-main #practices .po-in{width:var(--w);margin:0 auto;padding:98px 0 84px}
+#om #hp-main #practices .po-hd{max-width:940px;margin:0 auto 40px;text-align:center}
+#om #hp-main #practices .po-k{margin:0 0 10px;font-size:16px;font-weight:700;color:var(--pu);text-align:center}
+#om #hp-main #practices h2{margin:0;font-size:clamp(28px,1.5vw + 20px,42px);line-height:1.14;letter-spacing:-.035em;font-weight:700;color:var(--ink);text-align:center;text-wrap:balance}
+#om #hp-main #practices h2 .acc{color:var(--pu)}
+#om #hp-main #practices .po-p{margin:16px auto 0;font-size:18px;line-height:1.55;color:var(--tx);text-align:center;text-wrap:pretty}
+#om #hp-main #practices .po-c{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
+#om #hp-main #practices .po-b{padding:16px 24px;border-radius:99px;background:#ffbd4c;color:var(--ink);font-size:16.5px;font-weight:700;line-height:1.4;text-align:center;text-decoration:none;transition:background .2s}
+#om #hp-main #practices .po-b:hover{background:#ffcb70}
+#om #hp-main #practices .po-t{background:var(--lil);font-weight:500}
+#om #hp-main #practices .po-t:hover{background:#dcc8f3}
+#om #hp-main #practices .po a:focus-visible{outline:3px solid #ffbd4c;outline-offset:3px}
+#om #hp-main #practices .po-ar{width:22px;height:22px;flex:none;transition:transform .3s}
+#om #hp-main #practices .po a:hover .po-ar{transform:translateX(4px)}
+@media(prefers-reduced-motion:reduce){#om #hp-main #practices *{transition:none!important}}
+@media(max-width:760px){#om #hp-main #practices .po-in{padding:84px 0 52px}
+#om #hp-main #practices .po-p{font-size:16.5px}
+#om #hp-main #practices .po-hd{margin-bottom:28px}
+#om #hp-main #practices .po-b{width:100%;box-sizing:border-box}}
+#om #hp-main #practices .po8-g a{color:var(--ink);text-decoration:none}
+#om #hp-main #practices .po8-g b{font-weight:700;line-height:1.25;letter-spacing:-.02em}
+#om #hp-main #practices .po8-g img{display:block;object-fit:cover}
+#om #hp-main #practices .po8-g{display:grid;grid-template-columns:1fr 430px 1fr;gap:44px;align-items:center}
+#om #hp-main #practices .po8-g figure{position:relative;height:520px;margin:0;overflow:hidden;border-radius:215px 215px 36px 36px;background:var(--lil)}
+#om #hp-main #practices .po8-g img{position:absolute;inset:0;width:100%;height:100%;opacity:0;transform:scale(1.06);transition:opacity .6s,transform 1.1s cubic-bezier(.2,.8,.2,1)}
+#om #hp-main #practices .po8-g img.on{opacity:1;transform:none}
+#om #hp-main #practices .po8-l{display:grid;gap:6px}
+#om #hp-main #practices .po8-l a{display:flex;flex-direction:row-reverse;align-items:center;gap:18px;min-height:84px;padding:0 22px;border-radius:24px;font-size:23px;text-align:right;color:#6d5b80;transition:background .3s,color .3s}
+#om #hp-main #practices .po8-l b{flex:1}
+#om #hp-main #practices .po8-r a{flex-direction:row;text-align:left}
+#om #hp-main #practices .po8-l svg{width:36px;height:36px;flex:none;stroke-width:1.5;color:#a878d3;transition:color .3s}
+#om #hp-main #practices .po8-l a.on{background:var(--lil);color:var(--ink)}
+#om #hp-main #practices .po8-l a.on svg{color:var(--pu)}
+@media(max-width:1060px){#om #hp-main #practices .po8-g{grid-template-columns:1fr 280px 1fr;gap:18px}
+#om #hp-main #practices .po8-g figure{height:440px;border-radius:140px 140px 28px 28px}
+#om #hp-main #practices .po8-l a{font-size:17px;gap:12px;padding:0 12px;min-height:72px}
+#om #hp-main #practices .po8-l svg{width:28px;height:28px}}
+@media(max-width:760px){#om #hp-main #practices .po8-g{grid-template-columns:1fr;gap:12px}
+#om #hp-main #practices .po8-g figure{order:-1;width:100%;height:340px;border-radius:170px 170px 28px 28px}
+#om #hp-main #practices .po8-l{gap:4px}
+#om #hp-main #practices .po8-l a,#om #hp-main #practices .po8-r a{flex-direction:row;text-align:left;min-height:56px;font-size:18px}}
+@media(prefers-reduced-motion:reduce){#om #hp-main #practices .po8-g *{transition:none!important}}
+#om #hp-main>#practices.ps:nth-child(n){width:100%;max-width:none;margin:0;padding:0;background:#fff}#om #hp-main #practices .po{border:0}#om #hp-main #practices .po-in{padding:76px 0 72px}
+@media(max-width:760px){#om #hp-main #practices .po-in{padding:52px 0}}
+#om #hp-main #practices .po8-g img{object-position:50% 12%}

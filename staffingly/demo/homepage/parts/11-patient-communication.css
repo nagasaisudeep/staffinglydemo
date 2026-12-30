@@ -1,0 +1,35 @@
+#hp-main #patient-communication{overflow:hidden;min-height:580px;padding-top:64px;padding-bottom:64px;background:radial-gradient(circle at 12% 18%,rgba(255,189,76,.16),rgba(0,0,0,0) 40%),linear-gradient(120deg,#250934 0,#3d1458 45%,#5a1f7d 100%)}
+#patient-communication .pc-in{position:static;width:100%;max-width:1120px;margin:0 auto}
+#patient-communication .pc-ph{position:absolute;z-index:0;top:0;right:0;bottom:0;width:64%;margin:0}
+#patient-communication .pc-ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:72% 30%}
+#patient-communication .pc-ph::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#3a1259 0,rgba(58,18,89,.8) 9%,rgba(58,18,89,.2) 19%,rgba(58,18,89,0) 28%)}
+#patient-communication .pc-play{position:absolute;z-index:2;right:28px;bottom:28px;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px 0 16px;border:1px solid rgba(255,255,255,.9);border-radius:999px;background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#250934;font:800 15px/1 "Plus Jakarta Sans",Arial,sans-serif;cursor:pointer;box-shadow:0 16px 34px -16px rgba(37,9,52,.55)}
+#patient-communication .pc-play .kic{width:16px;height:16px;color:#6a2c91}
+#patient-communication .pc-play:hover{background:#fff}
+#patient-communication .pc-card{position:relative;z-index:2;width:42%;max-width:480px;display:flex;flex-direction:column;gap:22px}
+#hp-main #patient-communication .pc-h{margin:0;color:#fff;text-wrap:balance}
+#patient-communication .pc-card p{margin:0;text-align:justify;hyphens:manual;font-size:17px;line-height:1.75;color:#f1e8fb}
+#patient-communication .pc-badges{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#patient-communication .pc-b{display:flex;align-items:center;gap:12px;min-height:58px;padding:10px 14px;border:1px solid rgba(255,255,255,.18);border-radius:16px;background:rgba(255,255,255,.08);color:#fff;font:700 15px/1.3 "Plus Jakarta Sans",Arial,sans-serif;text-align:left}
+#patient-communication .pc-ic{flex:none;width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center}
+#patient-communication .pc-ic .kic{width:19px;height:19px}
+#patient-communication .pc-hl{background:#fff;border-color:#fff;color:#250934;cursor:pointer}
+#patient-communication .pc-hl .pc-ic{background:#f6effc}
+#patient-communication .pc-hl:hover{box-shadow:0 10px 22px -12px rgba(0,0,0,.6)}
+#patient-communication .pc-go{margin-left:auto;flex:none;width:30px;height:30px;border-radius:50%;background:#ffbd4c;color:#250934;display:grid;place-items:center}
+#patient-communication .pc-go .kic{width:14px;height:14px}
+#patient-communication button:focus-visible{outline:3px solid #ffbd4c;outline-offset:3px}
+#patient-communication [aria-pressed="true"] .pc-go,#patient-communication .pc-play[aria-pressed="true"]{box-shadow:0 0 0 3px #ffbd4c}
+@media(max-width:1100px){#patient-communication .pc-ph{width:56%}#patient-communication .pc-card{width:46%}}
+@media(max-width:900px){
+#hp-main #patient-communication{display:block;min-height:0;padding:0 0 52px}
+#patient-communication .pc-ph{position:relative;width:auto;margin:0 -18px 30px}
+#patient-communication .pc-ph img{height:auto;aspect-ratio:16/10}
+#patient-communication .pc-ph::after{background:linear-gradient(180deg,rgba(52,16,80,0) 70%,#2c0c45 100%)}
+#patient-communication .pc-play{right:auto;left:16px;bottom:16px}
+#patient-communication .pc-in{padding:0 18px}
+#patient-communication .pc-card{width:auto;max-width:none}
+#patient-communication .pc-card p{text-align:left;font-size:16px}
+}
+@media(max-width:560px){#patient-communication .pc-badges{grid-template-columns:1fr}}
+#patient-communication .pc-ph img{object-position:72% 0%}

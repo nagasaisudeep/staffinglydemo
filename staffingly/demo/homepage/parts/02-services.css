@@ -1,0 +1,68 @@
+/* 02 services: story framed-photo split + top-border cards (Dec 27 2026) */
+#hp-main #services.hs-sec{padding:84px 0 72px}
+#services .hs-badge .kic{width:17px;height:17px}
+#services .sv-intro{margin:0 0 64px}
+#services .hs-frame>img{object-position:72% 24%}
+#services .hs-glass{left:-4%;right:10%}
+#services .sv-gl-ic{width:24px;height:24px;color:#6a2c91;flex:none}
+#services .sv-gl-a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+#services .sv-gl-a .kic{width:18px;height:18px}
+#services .hs-lead{margin-bottom:8px}
+#services .sv-ctas{justify-content:flex-start;margin:22px 0 0}
+#services .btn .kic{width:18px;height:18px}
+#services .sv-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+#services .sv-card{position:relative;padding:24px 22px 20px;gap:0}
+#services .sv-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:14px}
+#services .sv-ic{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fff;color:#7b1fa2;box-shadow:0 6px 14px -8px rgba(37,9,52,.45)}
+#services .sv-card:nth-child(4n+2) .sv-ic{color:#00838f}
+#services .sv-card:nth-child(4n+3) .sv-ic{color:#a86b00}
+#services .sv-card:nth-child(4n) .sv-ic{color:#2e7d32}
+#services .sv-ic .kic{width:22px;height:22px}
+#services .sv-watch{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 12px;border:1px solid rgba(106,44,145,.18);border-radius:999px;font-size:13px;font-weight:700;color:#250934;text-decoration:none;background:rgba(255,255,255,.8)}
+#services .sv-watch .kic{width:12px;height:12px;color:#6a2c91}
+#services .sv-watch:hover{border-color:#6a2c91;color:#7a4d00}
+#hp-main #services .sv-card h3{margin:0 0 8px;font-size:18px;line-height:1.3;color:#250934}
+#services .sv-card h3 a{color:inherit;text-decoration:none}
+#services .sv-card h3 a:hover{color:#7a4d00;text-decoration:underline}
+#hp-main #services .sv-card p{margin:0 0 16px;font-size:15px;line-height:1.6;color:#3d3349;text-align:left}
+#services .sv-card p a{font-weight:700;color:#6a2c91}
+#services .sv-go{display:inline-flex;align-items:center;gap:10px;margin-top:auto;align-self:flex-start;min-height:44px;font-weight:800;font-size:15px;color:#250934;text-decoration:none}
+#services .sv-go i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#fff;color:#6a2c91;box-shadow:0 6px 14px -8px rgba(37,9,52,.45);transition:background .15s,color .15s}
+#services .sv-go i .kic{width:17px;height:17px}
+#services .sv-go:hover i{background:#6a2c91;color:#fff}
+#services .sv-top{position:absolute;top:-15px;right:18px;display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;background:#ffbd4c;color:#250934;font-size:12.5px;box-shadow:0 8px 16px -10px rgba(160,100,0,.7)}
+#services .sv-top .kic{width:13px;height:13px}
+#services .sv-top strong{font-weight:800}
+#services h2{text-wrap:balance}
+@media(max-width:1100px){#services .sv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){#services .sv-intro{margin-bottom:48px}#hp-main #services .hs-glass{position:relative;left:auto;right:auto;bottom:auto;margin:12px 6px 0}#hp-main #services .hs-frame{margin-bottom:10px}#services .sv-txt{margin-top:22px}}
+@media(max-width:560px){#services .sv-grid{grid-template-columns:minmax(0,1fr);gap:24px}#services .sv-card{padding:22px 20px 18px}#services .sv-ctas .btn{width:100%;justify-content:center}}
+
+/* r19 (Dan Dec 27 3:23 PM EST): After-Hours card out, Enterprise RCM card first, pill strip replaced by CTA buttons */
+#services .sv-ent-card{background:linear-gradient(165deg,#fff4dc,#fff 70%)}
+#services .sv-ent-card .sv-ic{color:#6a1b9a}
+#services .sv-ctas2{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:14px;margin-top:40px}
+#services .sv-ctas2 .btn .kic{width:18px;height:18px}
+@media(max-width:560px){#services .sv-ctas2 .btn{width:100%;justify-content:center}}
+
+/* r21 (Dan Dec 27 3:33 PM EST): more room between intro and cards; intro CTA removed */
+#services .sv-intro{margin-bottom:104px}
+@media(max-width:900px){#services .sv-intro{margin-bottom:64px}}
+
+/* r23 (Dan Dec 27 3:37 PM EST): smaller testimonial/strategy pair under the intro text; old CTAs under the cards; more row gap */
+#services .sv-ctas-sm{display:flex;flex-wrap:wrap;gap:10px 12px;margin:26px 0 0}
+#services .sv-ctas-sm .btn{min-height:44px;padding:9px 18px;font-size:14.5px}
+#services .sv-ctas-sm .btn .kic{width:16px;height:16px}
+#services .sv-grid{row-gap:44px}
+#services .sv-ctas2{margin-top:52px}
+@media(max-width:560px){#services .sv-grid{row-gap:28px}#services .sv-ctas-sm .btn{flex:1 1 auto;justify-content:center}}
+/* r29 (Dan Dec 27 4:07 PM EST): the 8 service cards sit in one panel like Provider Video Testimonials: header left, pinned sticky right */
+#hp-main #services .sv-panel{margin-top:0}
+#services .sv-ptop{display:flex;align-items:flex-start;justify-content:space-between;gap:32px;margin:0 0 40px}
+#services .sv-ptl{max-width:760px}
+#services .sv-ph{margin:0}
+#hp-main #services .sv-note{flex:none;margin:18px 18px 0 0;--tilt:3deg;max-width:260px;text-align:left}
+#hp-main #services .sv-note .hs-note-t{font-size:20px;color:#3a2a00}
+#hp-main #services .sv-note .hs-note-s{color:#3a2a00;font-size:15.5px;font-weight:700;line-height:1.45}
+#hp-main #services .sv-panel{background:#fff;border:1px solid #ece3f6;box-shadow:0 30px 60px -36px rgba(37,9,52,.35),0 2px 0 rgba(255,255,255,.9) inset}
+@media(max-width:900px){#services .sv-ptop{flex-direction:column;gap:22px}#hp-main #services .sv-note{margin:14px auto 0 18px}}

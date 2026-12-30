@@ -1,0 +1,39 @@
+/* Healthcare outsourcing: dark full-width section, heading left, large list of services right. */
+#om #hp-main #book-a-call .oo{position:relative;overflow:hidden;background:radial-gradient(70% 60% at 50% 0,#5a2783 0,rgba(90,39,131,0) 100%),#250934;color:#fff}
+#om #hp-main #book-a-call .oo-in{position:relative;width:var(--w);margin:0 auto;padding:80px 0}
+#om #hp-main #book-a-call h2{margin:0;font-size:clamp(28px,1.5vw + 20px,42px);line-height:1.14;letter-spacing:-.035em;font-weight:700;color:#fff;text-wrap:balance}
+#om #hp-main #book-a-call h2 mark{padding:0;background:none;color:#ffbd4c}
+#om #hp-main #book-a-call .oo-p{margin:16px 0 0;font-size:18px;line-height:1.55;color:#e6d8f4;text-wrap:pretty}
+#om #hp-main #book-a-call .oo-l{margin:0 0 14px;font-size:17px;font-weight:600;color:#fff}
+#om #hp-main #book-a-call .oo-f{margin:0;font-size:20px;font-weight:600;line-height:1.35;color:#fff}
+#om #hp-main #book-a-call .oo-c{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+#om #hp-main #book-a-call .oo-b{padding:16px 24px;border-radius:99px;background:#ffbd4c;color:var(--ink);font-size:16.5px;font-weight:700;line-height:1.4;text-decoration:none;text-align:center;transition:background .2s}
+#om #hp-main #book-a-call .oo-b:hover{background:#ffcb70}
+#om #hp-main #book-a-call .oo-k{background:rgba(255,255,255,.15);color:#fff;font-weight:500}
+#om #hp-main #book-a-call .oo-k:hover{background:rgba(255,255,255,.26)}
+#om #hp-main #book-a-call .oo a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#om #hp-main #book-a-call small{display:block;margin-top:3px;font-size:15px;font-weight:500;line-height:1.35;letter-spacing:0;opacity:.85}
+#om #hp-main #book-a-call .oo3 .oo-in{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+#om #hp-main #book-a-call .oo3 .oo-f{margin-top:26px}
+#om #hp-main #book-a-call .oo3 .oo-c{margin-top:18px}
+#om #hp-main #book-a-call .oo3-g a{display:flex;align-items:center;gap:20px;min-height:76px;padding:12px 4px;box-sizing:border-box;border-top:1px solid rgba(255,255,255,.2);border-radius:0;color:#fff;font-size:24px;font-weight:600;line-height:1.2;letter-spacing:-.025em;text-decoration:none;transition:padding .35s cubic-bezier(.2,.8,.2,1),background .25s,color .25s,border-radius .25s}
+#om #hp-main #book-a-call .oo3-g span{flex:1}
+#om #hp-main #book-a-call .oo3-g svg{flex:none;width:30px;height:30px;color:#ffbd4c}
+#om #hp-main #book-a-call .oo3-g .oo-ar{width:24px;height:24px;color:inherit;opacity:.55;transition:transform .3s,opacity .3s}
+#om #hp-main #book-a-call .oo3-g a:hover,#om #hp-main #book-a-call .oo3-g a:focus-visible{padding-inline:22px;border-radius:20px;border-color:transparent;background:#ffbd4c;color:var(--ink)}
+#om #hp-main #book-a-call .oo3-g a:hover svg{color:var(--ink)}
+#om #hp-main #book-a-call .oo3-g a:hover+a{border-color:transparent}
+#om #hp-main #book-a-call .oo3-g a:hover .oo-ar{opacity:1;transform:translateX(4px)}
+@media(max-width:1060px){#om #hp-main #book-a-call .oo-in{padding:60px 0}
+#om #hp-main #book-a-call .oo3 .oo-in{grid-template-columns:1fr;gap:40px}}
+@media(max-width:700px){#om #hp-main #book-a-call .oo-in{padding:48px 0}
+#om #hp-main #book-a-call .oo-p{font-size:16.5px}
+#om #hp-main #book-a-call .oo-b{width:100%;box-sizing:border-box}
+#om #hp-main #book-a-call .oo-c{width:100%}
+#om #hp-main #book-a-call .oo3-g a{font-size:20px;min-height:66px;gap:14px}}
+@media(prefers-reduced-motion:reduce){#om #hp-main #book-a-call *{transition:none!important}}
+#om #hp-main #book-a-call .oo3 :is(h2,p){margin-inline:0;text-align:left}
+@media(min-width:701px){#om #hp-main #book-a-call .oo3 .oo-c{flex-wrap:nowrap;gap:10px}
+#om #hp-main #book-a-call .oo3 .oo-b{padding-inline:20px;font-size:16px;white-space:nowrap}}
+@media(min-width:1061px) and (max-width:1330px){#om #hp-main #book-a-call .oo3 .oo-c{flex-wrap:wrap}}
+#om #hp-main>#book-a-call.ow:nth-child(n)::before{display:none}

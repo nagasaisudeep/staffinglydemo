@@ -1,0 +1,14 @@
+#savings-block .sv-card{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:48px;align-items:center}
+#savings-block .sv-copy{display:flex;gap:20px;align-items:flex-start}
+#savings-block .sv-ic{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:#fff;box-shadow:0 8px 18px -10px rgba(37,9,52,.45)}
+#savings-block .sv-ic .kic{width:24px;height:24px}
+#savings-block .sv-copy p{margin:0;text-align:justify;hyphens:manual;font-size:17.5px;line-height:1.8;color:#2e1f3a}
+#savings-block .sv-copy a{color:#6a2c91;font-weight:700}
+#savings-block .sv-copy a:hover{color:#7a4d00}
+#savings-block .sv-side{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:30px 30px 28px;border-radius:24px;background:#fff;border:1px solid #f1e2bd;border-top:5px solid #ffbd4c;box-shadow:0 26px 50px -30px rgba(122,77,0,.45)}
+#savings-block .sv-ill{width:160px;height:auto;margin:0 0 10px}
+#savings-block .sv-side strong{font-size:26px;line-height:1.2;font-weight:800;color:#250934;letter-spacing:-.02em}
+#savings-block .sv-side>span{font-size:15.5px;color:#4a3a5a;margin-bottom:16px}
+#savings-block .hs-btn .kic{width:18px;height:18px}
+#savings-block a:focus-visible{outline:3px solid #7b1fa2;outline-offset:3px}
+@media(max-width:900px){#savings-block .sv-card{grid-template-columns:1fr;gap:28px}#savings-block .sv-copy{flex-direction:column;gap:14px}#savings-block .sv-copy p{text-align:left;font-size:16.5px}#savings-block .sv-side{padding:24px 20px}}
