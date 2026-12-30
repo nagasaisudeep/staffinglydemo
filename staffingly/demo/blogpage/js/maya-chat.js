@@ -67,7 +67,7 @@ const POOL=['Talk to a real person','How much does a VMA cost?','Is there a free
 const edge=()=>{const m=rail.scrollWidth-rail.clientWidth;prev.hidden=rail.scrollLeft<4;next.hidden=rail.scrollLeft>m-4;};
 /* one scrolling row: follow-ups to the last answer first, then popular questions that were not asked yet */
 function chips(s){const q=[...new Set([...(s||[]),...POOL])].filter(x=>!asked.has(x)).slice(0,6);rail.textContent='';
- (q.length?q:POOL.slice(0,4)).forEach(x=>{const b=el('button','',x);b.type='button';b.addEventListener('click',()=>{if(moved)return;ask(x);inp.focus({preventScroll:true});});rail.append(b);});rail.scrollLeft=0;edge();}
+ (q.length?q:POOL.slice(0,4)).forEach(x=>{const b=el('button','',x);b.type='button';b.addEventListener('click',()=>{if(moved)return;ask(x);if(matchMedia('(hover:hover)').matches)inp.focus({preventScroll:true});});rail.append(b);});rail.scrollLeft=0;edge();}
 let moved=false,dx=null,sl=0;
 const by=d=>rail.scrollBy({left:d*rail.clientWidth*.7,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 prev.addEventListener('click',()=>by(-1));next.addEventListener('click',()=>by(1));rail.addEventListener('scroll',edge,{passive:true});
@@ -85,7 +85,7 @@ function ask(q){
  setTimeout(()=>{if(busy!==id)return;busy=0;ty.remove();const m={t:a.t,l:a.l,s:a.s};hist.push(m);const b=bubble(m);chips(a.s);save();
   log.scrollTop=Math.min(log.scrollHeight,b.offsetTop-log.offsetTop-70);},650);
 }
-const open=()=>{win.hidden=false;go.hidden=true;go.setAttribute('aria-expanded','true');if(!log.childElementCount)draw();else down();edge();inp.focus({preventScroll:true});};
+const open=()=>{win.hidden=false;go.hidden=true;go.setAttribute('aria-expanded','true');if(!log.childElementCount)draw();else down();edge();if(matchMedia('(hover:hover)').matches)inp.focus({preventScroll:true});};
 const close=f=>{win.hidden=true;go.hidden=false;go.setAttribute('aria-expanded','false');if(f)go.focus({preventScroll:true});};
 go.addEventListener('click',open);$('.mc-x').addEventListener('click',()=>close(true));
 $('.mc-new').addEventListener('click',()=>{busy=0;hist=[];asked=new Set();save();draw();inp.focus({preventScroll:true});});

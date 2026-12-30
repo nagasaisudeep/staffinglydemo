@@ -22,8 +22,10 @@
  };
  let tm;const keep=()=>{clearTimeout(tm);tm=setTimeout(()=>{if(cur>=0)box.scrollTop=L[cur].offsetTop-box.clientHeight/2;},180);}; /* only after the page stops, so it never interrupts a jump */
  addEventListener('scroll',keep,{passive:true});
- post.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]'),t=a&&a.hash.length>1&&document.getElementById(a.hash.slice(1));if(!t)return;e.preventDefault();history.replaceState(null,'',a.hash);go(t);});
+ post.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]'),t=a&&a.hash.length>1&&document.getElementById(a.hash.slice(1));if(!t)return;e.preventDefault();if(box.contains(a))tg(false);history.replaceState(null,'',a.hash);go(t);});
  addEventListener('scroll',spy,{passive:true});spy();
+ /* phones: contents list opens on tap and closes after a choice */
+ const tb=box.querySelector('.toc-b'),tg=o=>{box.classList.toggle('open',o);tb.setAttribute('aria-expanded',o);};tb.addEventListener('click',()=>tg(!box.classList.contains('open')));
  /* drawings move only while they are on screen */
  const io=new IntersectionObserver(l=>l.forEach(x=>x.target.classList.toggle('play',x.isIntersecting)));post.querySelectorAll('.an,.sf').forEach(x=>io.observe(x));
 })();
