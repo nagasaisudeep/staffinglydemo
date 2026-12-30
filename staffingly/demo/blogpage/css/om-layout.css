@@ -1,0 +1,332 @@
+/* OM-style layout layer for the Staffingly homepage copy.
+   Remove this file, js/om-layout.js and id="om" on <body> to go back to the original look. */
+#om{--w:min(1280px,100% - 48px);--ink:#250934;--pu:#6a2c91;--tx:#4a3a5a;--line:#e8dbf5;--pale:#f7f2fd;--lil:#ece0f9;--r:28px;--dark:radial-gradient(80% 150% at 8% 0,#7b2fa8,transparent 80%),linear-gradient(120deg,#4a1a73,#250934 85%)}
+#om #hp-main{background:#fff!important}
+/* containers */
+#om #hp-main .hs-wrap,#om #hp-main .hs-in,#om #hp-main>section:not(#home):not(#ask-ai) .in,#om #practice-booking .shell{width:var(--w);max-width:none;margin-inline:auto;padding-inline:0}
+#om #hp-main .hs-wrap .hs-in,#om #hp-main .hs-panel .hs-in{width:100%}
+#om #hp-main .hs-panel{max-width:none;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+#om #hp-main>section>.hs-panel{width:var(--w);margin-inline:auto}
+#om #client-reviews .rv-panel{overflow:visible}
+#om #client-reviews .rv-panel::before,#om #security .hs-panel::before,#om #security .hs-panel::after,#om #client-proof .cp-frame::before,#om #client-proof .cp-frame::after{display:none}
+#om #hp-main>section.hs-sec,#om #hp-main>section.hs-full,#om #hp-main>section#practice-booking{padding:92px 0;background:#fff}
+#om #hp-main>#success-stories,#om #hp-main>#practice-booking,#om #hp-main>#enterprise,#om #hp-main>#ai-suite-teaser,#om #hp-main>#integrations,#om #hp-main>#client-reviews,#om #hp-main>#provider-communication,#om #hp-main>#healthcare-it-staffing,#om #hp-main>#clinical-compliance-oversight{background:var(--pale)}
+#om #hp-main>#how-it-works,#om #hp-main>#qualifications{background:radial-gradient(60% 60% at 50% 108%,#d9c0f5 0,rgba(217,192,245,0) 100%),linear-gradient(180deg,#fbf8fe,#f1e7fc)}
+/* headings: tag, two-tone title, plain text */
+#om #hp-main .hs-kick{display:flex;width:fit-content;max-width:100%;padding:7px 18px;margin:0 0 18px;border:1px solid #d9c5ee;border-radius:99px;background:var(--lil);color:var(--ink);font-size:15px;font-weight:600;letter-spacing:0;line-height:1.4;text-transform:none}
+#om #hp-main .hs-kick>svg,#om #hp-main .hs-kick>.hs-badge,#om #hp-main .hs-kick .fq-eyi{display:none}
+#om #hp-main .hs-center .hs-kick{margin-inline:auto}
+#om #hp-main h2,#om #hp-main .hs-h2,#om #hp-main .pricing-summary-title{font-size:clamp(28px,1.5vw + 20px,42px);line-height:1.14;letter-spacing:-.025em;text-wrap:balance}
+#om #hp-main h2 .acc,#om #hp-main .hs-h2 .acc,#om #hp-main h2 strong{color:var(--pu)}
+#om #hp-main p,#om #hp-main .hs-lead{text-align:left}
+#om #hp-main .hs-lead{font-size:18px;line-height:1.65;color:var(--tx)}
+/* buttons: flat */
+#om #hp-main .btn,#om #hp-main .hs-btn{box-shadow:none;border-radius:99px}
+#om #hp-main .btn:hover,#om #hp-main .hs-btn:hover{transform:none;box-shadow:none}
+#om #hp-main .btn.line{border:0;background:var(--lil);color:var(--ink)}
+#om #hp-main .btn.line:hover{background:#dcc8f3;color:var(--ink)}
+#om #hp-main .arrows button{width:52px;height:52px;border:1.5px solid var(--ink);background:none;color:var(--ink);box-shadow:none}
+#om #hp-main .arrows button:hover:not(:disabled){background:var(--ink);color:#fff}
+/* photos: clean, rounded, no ring or heart */
+#om #hp-main .hs-split{column-gap:72px}
+#om #hp-main .hs-frame{margin:0}
+#om #hp-main .hs-frame::before,#om #hp-main .hs-frame::after{display:none}
+#om #hp-main .hs-frame>img{aspect-ratio:6/5;border:0;border-radius:var(--r);box-shadow:none}
+#om #hp-main .hs-glass{left:20px;right:auto;bottom:20px;padding:6px 18px;border:0;border-radius:99px;background:#fff;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+/* notes: calm boxes instead of pinned stickers */
+#om #hp-main .hs-note{width:300px;max-width:100%;margin:0;padding:18px 22px;border-radius:20px;background:var(--lil);color:var(--ink);box-shadow:none;transform:none;animation:none}
+#om #hp-main .hs-note .hs-note-pin{display:none}
+#om #hp-main .hs-note p{color:var(--ink)!important;font-size:15.5px!important;font-weight:600!important}
+#om #hp-main .hs-note .hs-note-t{font-size:19px!important;font-weight:800!important}
+/* cards */
+#om #hp-main .hs-card,#om #hp-main .hs-stat{border:1px solid var(--line);border-radius:24px;background:#fff;box-shadow:none}
+#om #hp-main .hs-card:hover{transform:none;box-shadow:0 20px 44px -18px rgba(85,18,129,.28)}
+#om #hp-main .hs-ic,#om #hp-main .gd-sq,#om #hp-main .sv-ic{border-radius:14px;background:var(--lil);color:var(--pu)!important;box-shadow:none}
+/* quick links: one line, circle arrows */
+#om #hu-links{padding:26px 0;background:var(--pale)}
+#om #hu-links .hu-in{width:var(--w);max-width:none;padding:0}
+#om #hu-links .d3-cards{gap:0;border:1px solid var(--line)!important;border-radius:26px!important;background:#fff!important;overflow:hidden}
+#om #hu-links .d3-cards li,#om #hu-links .d3-cards li:first-child,#om #hu-links .d3-cards li:last-child{border:0!important;border-radius:0!important;background:none;box-shadow:none;transform:none}
+#om #hu-links .d3-cards li+li{border-left:1px solid var(--line)!important}
+#om #hu-links .d3-cards a{min-height:84px;padding:14px 20px;border-radius:0;white-space:nowrap}
+#om #hu-links .d3-cards .ic,#om #hu-links .d3-cards li:nth-child(even) .ic{padding:4px;width:30px;height:30px;background:none;color:var(--pu);box-shadow:none}
+#om #hu-links .d3-cards .qa{background:var(--lil);box-shadow:none}
+/* services: scrolling cards with arrows */
+#om #services .sv-intro{margin-bottom:92px}
+#om #services .sv-ptop{align-items:flex-end;margin-bottom:36px}
+#om #services .sv-grid{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:26px 2px 30px;margin:-26px -2px 0}
+#om #services .sv-grid::-webkit-scrollbar{display:none}
+#om #services .sv-card{flex:0 0 calc((100% - 54px)/4);min-height:350px;padding:28px 26px;scroll-snap-align:start;scroll-margin-left:2px;border-radius:var(--r)}
+#om #services .sv-card .sv-head{margin-bottom:0;padding-bottom:52px}
+#om #services .sv-card .sv-go{margin-top:auto}
+#om #hp-main .sv-go i,#om #hp-main .en-go i,#om #hp-main .pr-go i{background:var(--lil);box-shadow:none}
+#om #services .sv-card h3{font-size:21px}
+#om #services .sv-ic{width:52px;height:52px}
+#om #services .sv-card.sv-ent-card{background:var(--dark);border-color:transparent}
+#om #services .sv-ent-card h3,#om #services .sv-ent-card h3 a,#om #services .sv-ent-card p,#om #services .sv-ent-card .sv-go{color:#fff}
+#om #services .sv-watch{background:#fff}
+#om .om-rail{display:flex;justify-content:center;gap:12px;margin:0}
+#om #services .sv-ctas2{margin-top:30px}
+/* provider videos: tall photo cards, words on the photo */
+#om #success-stories .ss-top{align-items:flex-end}
+#om #success-stories .ss-grid{align-items:stretch;gap:24px;grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+#om #success-stories .ss-rail{height:calc(100% - 70px);min-height:560px;margin:0;padding:0;gap:16px}
+#om #success-stories .ss-car{position:relative}
+#om #success-stories .ss-card{position:relative;padding:0;border:0;border-radius:var(--r);background:var(--ink);box-shadow:none;justify-content:flex-end}
+#om #success-stories .ss-ph{position:absolute;inset:0;border-radius:0}
+#om #success-stories .ss-ph img{height:100%;aspect-ratio:auto;object-position:50% 20%}
+#om #success-stories .ss-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(37,9,52,.12) 0,rgba(37,9,52,0) 30%,rgba(37,9,52,.72) 62%,rgba(37,9,52,.95) 100%)}
+#om #success-stories .ss-nc{display:none}
+#om #success-stories .ss-pc{z-index:1;top:36%;box-shadow:none}
+#om #success-stories .ss-play:focus-visible::after{content:"";position:absolute;inset:6px;z-index:3;border:3px solid #ffbd4c;border-radius:24px}
+#om #success-stories .ss-meta{position:absolute;z-index:1;top:16px;left:16px;right:16px;padding:0;justify-content:space-between}
+#om #success-stories .ss-meta>span{background:rgba(37,9,52,.72);color:#fff}
+#om #success-stories .ss-meta .ss-w{background:#fff;color:var(--ink)}
+#om #success-stories .ss-body{position:relative;z-index:2;flex:none;padding:24px;pointer-events:none}
+#om #success-stories .ss-body a{pointer-events:auto}
+#om #success-stories .ss-body h3{font-size:22px;color:#fff}
+#om #success-stories .ss-body .ss-org,#om #success-stories .ss-body .ss-t{color:#f1e8fb}
+#om #success-stories .ss-grev{background:#fff}
+#om #success-stories .ss-body .ss-cta{background:#fff}
+#om #success-stories .arrows{margin-top:18px}
+#om #success-stories .ss-form{border:1px solid var(--line);border-radius:var(--r);box-shadow:none;padding:30px 28px}
+#om #success-stories .ss-fi{border-radius:14px;background:var(--lil);color:var(--pu)}
+/* client logos */
+#om #client-proof .cp-win{border:1px solid var(--line);border-radius:var(--r);box-shadow:none}
+/* pricing + booking */
+#om #practice-booking .homepage-pricing{border:1px solid var(--line);border-radius:36px;background:#fff;box-shadow:none}
+/* photo call-out: dark rounded banner */
+#om #hp-main>#book-a-call,#om #hp-main>#patient-communication{width:var(--w);margin:92px auto;border-radius:36px;overflow:hidden}
+#om #hp-main>#book-a-call{padding:64px 0;background:var(--ink)}
+#om #hp-main>#book-a-call .in{width:auto;padding-inline:56px}
+#om #book-a-call::before{background:linear-gradient(90deg,#250934 0,rgba(48,14,70,.94) 36%,rgba(58,18,89,.45) 56%,rgba(58,18,89,0) 70%)}
+#om #book-a-call .bh h2{color:#fff}
+#om #book-a-call mark.hl{padding:0;background:none;color:#ffbd4c}
+#om #book-a-call .dc{padding:0;border:0;background:none!important;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+#om #book-a-call .dc+.dc{padding-top:20px;border-top:1px solid rgba(255,255,255,.22);border-radius:0}
+#om #book-a-call .dc p,#om #book-a-call .bc-list li,#om #book-a-call .bc-trial,#om #book-a-call .tel{color:#fff!important}
+#om #book-a-call .tel .kic{color:#ffbd4c}
+#om #book-a-call .bgcards{max-width:500px}
+/* enterprise: numbered cards */
+#om #enterprise .en-grid{counter-reset:n;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:56px}
+#om #enterprise .en-card{counter-increment:n;position:relative;min-height:300px;padding:26px 22px}
+#om #enterprise .en-card::before{content:counter(n,decimal-leading-zero) ".";font-size:44px;line-height:1;font-weight:800;letter-spacing:-.04em;color:#dcc8f3;transition:color .2s}
+#om #enterprise .en-card:hover::before{color:var(--pu)}
+#om #enterprise .en-card .en-ic{margin-top:auto}
+#om #enterprise .en-ai{border:0;border-radius:var(--r);padding:30px 32px;background:var(--dark);box-shadow:none}
+#om #enterprise .en-ai h3,#om #enterprise .en-ai p,#om #enterprise .en-ai .en-go{color:#fff}
+/* practices: divided rows with circle arrows */
+#om #practices .pr-top{margin-bottom:56px}
+#om #practices .pr-grid{gap:0 40px}
+#om #practices .pr-card{padding:20px 4px;border:0;border-top:1px solid #d9c5ee;border-radius:0;background:none;box-shadow:none;transform:none}
+#om #practices .pr-card:nth-child(n+7){border-bottom:1px solid #d9c5ee}
+#om #practices .pr-card:hover{background:var(--pale)}
+#om #practices .pr-card .pr-ic{border-radius:14px;background:var(--lil);color:var(--pu)}
+#om #practices .pr-card b{font-size:17px}
+#om #practices .pr-go i{width:38px;height:38px}
+/* savings: dark banner */
+#om #hp-main>#savings-block{padding:0 0 92px}
+#om #savings-block .sv-card{padding:52px 56px;border-radius:36px;background:var(--dark)}
+#om #savings-block .sv-copy p,#om #savings-block .sv-copy a,#om #savings-block .sv-copy strong{color:#fff}
+#om #savings-block .sv-copy .sv-ic{display:none}
+#om #savings-block .sv-side{border:0;border-radius:var(--r);box-shadow:none}
+/* lists with lines instead of boxes */
+#om #hp-main .hs-dyk{padding:0;border:0;border-radius:0;background:none}
+#om #hp-main .hs-dyk li{padding:18px 0;border-top:1px solid #d9c5ee;align-items:center}
+#om #hp-main .hs-dyk li:last-child{border-bottom:1px solid #d9c5ee}
+#om #hp-main .hs-dyk ul,#om #hp-main ul.hs-dyk{gap:0}
+#om #hp-main .hs-dyk li p{margin:0}
+#om #ai-suite-teaser .ai-tags span{box-shadow:none;border-color:#d9c5ee}
+/* patients banner */
+#om #patient-communication .pc-in{padding-left:56px;width:100%;max-width:none}
+/* back office team: OM card grid */
+#om #sec-12 .s12-grid{margin-top:56px}
+#om #sec-12 .hs-card{padding:30px 28px}
+/* press */
+#om #hp-main #security .sc-press{border:1px solid var(--line);border-radius:var(--r);box-shadow:none}
+#om #security .sc-shield{border-radius:14px;box-shadow:none;background:var(--lil)}
+/* FAQ */
+#om #faq .fq-grid details{border:1px solid var(--line);border-radius:16px;background:#faf7fe;box-shadow:none}
+/* reviews: all six at once, quote marks */
+#om #client-reviews .rv-rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;overflow:visible;padding:0;align-items:start}
+#om #client-reviews .rv-card{width:auto;border:1px solid var(--line);border-radius:24px;box-shadow:none;padding:28px}
+#om #client-reviews .rv-card::before{content:"\201C";height:34px;font:800 72px/1 Georgia,serif;color:var(--pu)}
+#om #client-reviews .rv-foot .arrows{display:none}
+#om #client-reviews .rv-foot{justify-content:center;margin-top:36px}
+#om #hp-main #client-reviews h2,#om #hp-main #automation-demo h2{text-align:center}
+#om #client-reviews .rv-more{border:0;background:var(--lil)}
+#om #client-reviews .rv-more:hover{background:#dcc8f3;color:var(--ink)}
+/* human + AI demo */
+#om #automation-demo [role=tab],#om #automation-demo .ad-tab{box-shadow:none}
+/* founder note: dark banner */
+#om #leadership-note .ln-card{max-width:none;padding:56px 64px;border-radius:36px;background:var(--dark)}
+#om #leadership-note .ln-photo::before,#om #leadership-note .ln-photo::after{display:none}
+#om #leadership-note .ln-photo img{border:0;border-radius:24px;box-shadow:none}
+#om #leadership-note blockquote{border:0;padding:0}
+#om #leadership-note blockquote p,#om #leadership-note figcaption,#om #leadership-note figcaption strong a{color:#fff}
+#om #leadership-note .ln-q{box-shadow:none;border-radius:14px}
+#om #leadership-note .ln-more{background:#ffbd4c;color:var(--ink)}
+/* how it works: title on top, photo left, steps down the right */
+#om #how-it-works .hs-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:88px}
+#om #how-it-works .hs-in>*{grid-column:1/-1}
+#om #how-it-works .hw-top{display:contents}
+#om #how-it-works .gd-hd{grid-column:1/-1;grid-row:1;margin:0 auto 56px;max-width:800px;text-align:center}
+#om #how-it-works .gd-hd .hs-kick{margin-inline:auto}
+#om #hp-main #how-it-works .gd-hd h2,#om #hp-main #how-it-works .gd-hd .intro{text-align:center}
+#om #how-it-works .hw-frame{grid-column:1;grid-row:2;height:100%}
+#om #how-it-works .hw-frame>img{height:100%;min-height:520px;aspect-ratio:auto}
+#om #how-it-works .hw-steps{grid-column:2;grid-row:2;display:grid;grid-template-columns:1fr;gap:0;margin:0;align-content:center}
+#om #how-it-works .hw-steps::before{display:none}
+#om #how-it-works .hw-step{display:grid;grid-template-columns:52px 1fr;column-gap:22px;padding:0 0 30px;border:0;border-radius:0;background:none;box-shadow:none}
+#om #how-it-works .hw-step:not(:last-child)::before{content:"";position:absolute;left:25px;top:52px;bottom:0;width:2px;background:#d9c5ee}
+#om #how-it-works .hw-step .hs-n{grid-row:1/3;width:52px;height:52px;margin:0;border-radius:16px;background:var(--pu);box-shadow:none}
+#om #how-it-works .hw-step h3{margin:2px 0 4px;font-size:20px}
+#om #how-it-works .hw-save{margin-top:56px;padding:32px 36px;border:0;border-radius:var(--r);background:#fff;box-shadow:none}
+#om #how-it-works .hw-kpi{border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:none}
+/* team: rows left of photo */
+#om #talent .tl-split{gap:72px}
+#om #talent .tl-vid{margin:0}
+#om #talent .tl-vid::before,#om #talent .tl-vid::after{display:none}
+#om #talent .tl-ph{border:0;border-radius:var(--r);aspect-ratio:6/5;box-shadow:none}
+#om #talent .tl-ph img{border-radius:0}
+#om #talent .tl-play{background:#fff}
+#om #talent .tl-lbl.hs-glass{left:20px;bottom:20px}
+#om #talent .tl-grid.hs-cards{grid-template-columns:1fr;gap:0}
+#om #talent .tl-c{display:grid;grid-template-columns:44px 1fr;column-gap:18px;row-gap:2px;padding:20px 0;border:0;border-top:1px solid #d9c5ee;border-radius:0;background:none}
+#om #talent .tl-c:last-child{border-bottom:1px solid #d9c5ee}
+#om #talent .tl-c:hover{box-shadow:none}
+#om #talent .tl-c .hs-ic{grid-row:1/3}
+#om #talent .tl-c h3{margin:0}
+/* IT staffing + EOR */
+#om #healthcare-it-staffing .it-more{border:1px solid var(--line);border-radius:20px;background:#fff}
+#om #healthcare-it-staffing .it-split,#om #whats-included .wi-split{align-items:center}
+/* screening: cards joined by arrows */
+#om #qualifications .ql-hd{max-width:860px;margin:0 auto 48px;text-align:center}
+#om #qualifications .ql-hd .hs-kick{margin-inline:auto}
+#om #hp-main #qualifications .ql-hd h2,#om #hp-main #qualifications .ql-hd p.hs-lead{text-align:center;margin-inline:auto}
+#om #qualifications .ql-grid{gap:12px}
+#om #qualifications .ql-c{position:relative;padding:30px 26px;border-radius:32px;overflow:visible}
+#om #qualifications .ql-c:not(:last-child)::after{content:"\2192";position:absolute;z-index:2;top:50%;right:-32px;width:52px;height:52px;margin-top:-26px;display:grid;place-items:center;border:7px solid #efe4fb;border-radius:18px;background:var(--pu);color:#fff;font-size:18px;font-weight:700}
+#om #qualifications .ql-num{background:none;box-shadow:none;color:#dcc8f3;font-size:30px;width:auto;letter-spacing:-.03em}
+#om #qualifications .gd-ill{box-shadow:none;border:0;background:none}
+#om #qualifications .gd-cta{justify-content:center;text-align:center}
+/* quick facts */
+#om #hp-main>#vetting-highlights{padding:56px 0 0}
+#om #vetting-highlights .vh-grid{gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+#om #vetting-highlights .hs-stat{border:0;border-radius:0;padding:26px 24px}
+#om #vetting-highlights .hs-stat+.hs-stat{border-left:1px solid var(--line)}
+/* service plan + leaders */
+#om #whats-included .wi-d{border:1px solid var(--line);border-radius:var(--r);background:var(--pale);box-shadow:none}
+#om #clinical-compliance-oversight details.ld-d{background:none;border-radius:0}
+#om #clinical-compliance-oversight .ld-sum{padding:0;gap:56px}
+#om #clinical-compliance-oversight .ld-m{padding:14px;border:1px solid var(--line);border-radius:20px;box-shadow:none}
+#om #clinical-compliance-oversight .ld-m img{width:64px;height:64px;border:0;border-radius:16px;box-shadow:none}
+#om #clinical-compliance-oversight .ld-tg{border-radius:14px;box-shadow:none}
+#om #clinical-compliance-oversight .ld-grid{padding:0}
+/* clean-ups */
+#om #integrations .in-kic{display:none}
+#om #integrations .in-card{border:1px solid var(--line);border-radius:var(--r);background:#fff;box-shadow:none}
+#om #integrations .in-tabs{background:var(--lil)}
+#om #integrations .in-tabs button[aria-selected="true"]{background:var(--pu);color:#fff;box-shadow:none}
+#om #integrations .in-ic,#om #practice-booking .pricing-preview-benefits svg{border-radius:12px;background:var(--lil);color:var(--pu);box-shadow:none}
+#om #integrations .in-vis{border:0;background:var(--pale)}
+#om #integrations .in-t{box-shadow:none;border-color:var(--line)}
+#om #integrations .in-t .in-let{background:var(--lil);color:var(--pu)}
+#om #integrations .in-card~div{border:1px solid var(--line);box-shadow:none}
+#om #practice-booking .pricing-mini-card:nth-child(n){background:#fff}
+#om #practice-booking .transparent-price-card:nth-child(n){border:1px solid var(--line);border-radius:24px;background:#fff;box-shadow:none}
+#om #practice-booking .inquiry-contact-card{border:1px solid var(--line);box-shadow:0 24px 60px -36px rgba(85,18,129,.35)}
+#om #automation-demo .adw-win{box-shadow:none}
+#om #sec-12 .hs-glass .s12-gi{background:var(--lil);color:var(--pu)}
+#om #hp-main #sf-press-title{font-size:15px;letter-spacing:.06em}
+#om #hp-main>section#practice-booking{padding-top:0}
+#om #practice-booking .pricing-mini-card{border:1px solid var(--line);box-shadow:none}
+#om #success-stories .arrows .ss-pause{width:auto;padding:0 22px}
+#om #success-stories .ss-rail{min-height:620px;scroll-padding:0}
+#om #success-stories .ss-body{padding:20px 22px 22px}
+#om #success-stories .ss-body .ss-org{margin:2px 0 10px}
+#om #success-stories .ss-body .ss-t{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-bottom:14px;font-size:14.5px}
+#om #success-stories .ss-grev{position:absolute;right:22px;top:24px;margin:0}
+#om #success-stories .ss-pc{top:58%;width:52px;height:52px}
+#om #success-stories .ss-ph::after{background:linear-gradient(180deg,rgba(37,9,52,.12) 0,rgba(37,9,52,0) 45%,rgba(37,9,52,.8) 72%,rgba(37,9,52,.96) 100%)}
+#om #enterprise .en-card .en-ic{margin-top:30px}
+#om #integrations .hs-kick>span:first-child:has(svg){display:none}
+#om #provider-communication .pcm-demo::before,#om #provider-communication .pcm-demo::after{display:none}
+#om #provider-communication .pcm-demo{border:1px solid var(--line);box-shadow:none}
+#om #client-reviews h2{margin-bottom:40px}
+#om #client-reviews .rv-card::before{height:44px}
+#om #automation-demo .hs-in,#om #automation-demo .in{max-width:none}
+@media(max-width:1100px){
+#om #services .sv-card{flex-basis:calc((100% - 18px)/2)}
+#om #enterprise .en-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#om #enterprise .en-card{min-height:240px}
+#om #qualifications .ql-grid{grid-template-columns:1fr 1fr}
+#om #qualifications .ql-c::after{display:none!important}
+#om #client-reviews .rv-rail{grid-template-columns:1fr 1fr}
+#om #how-it-works .hs-in{column-gap:44px}
+#om #hp-main .hs-split,#om #talent .tl-split{column-gap:40px}
+#om #clinical-compliance-oversight .ld-sum{grid-template-columns:1fr}
+#om #hu-links .d3-cards{grid-template-columns:1fr 1fr}
+#om #hu-links .d3-cards li:first-child{grid-column:1/-1}
+#om #hu-links .d3-cards li:nth-child(n+2){border-top:1px solid var(--line)!important}
+#om #hu-links .d3-cards li:nth-child(even){border-left:0!important}
+}
+@media(max-width:1000px){#om #success-stories .ss-grid,#om #talent .tl-split{grid-template-columns:minmax(0,1fr)}#om #success-stories .ss-rail{height:560px}#om #success-stories .ss-card{width:calc((100% - 16px)/2)}#om #practices .pr-card:nth-child(n+7){border-bottom:0}}
+@media(max-width:900px){
+#om{--w:calc(100% - 36px);--r:22px}
+#om #hp-main>section.hs-sec,#om #hp-main>section.hs-full,#om #hp-main>section#practice-booking{padding:56px 0}
+#om #hp-main>#savings-block{padding:0 0 56px}
+#om #hp-main>#vetting-highlights{padding:40px 0 0}
+#om #hp-main .hs-split,#om #how-it-works .hs-in{grid-template-columns:minmax(0,1fr)}
+#om #hp-main .hs-split{row-gap:26px}
+#om #hp-main .hs-glass{position:absolute;left:14px;right:auto;bottom:14px;margin:0;font-size:14px}
+#om #hp-main .hs-note{margin:0!important}
+#om #services .sv-ptop,#om #success-stories .ss-top{align-items:flex-start}
+#om #services .sv-intro{margin-bottom:56px}
+#om #how-it-works .gd-hd{margin-bottom:28px}
+#om #how-it-works .hw-frame{grid-row:2;grid-column:1}
+#om #how-it-works .hw-frame>img{min-height:0;height:auto;aspect-ratio:6/5}
+#om #how-it-works .hw-steps{grid-row:3;grid-column:1;margin-top:30px}
+#om #hp-main>#book-a-call,#om #hp-main>#patient-communication{margin:56px auto;border-radius:26px}
+#om #hp-main>#book-a-call{padding:0 0 36px}
+#om #hp-main>#book-a-call .in{padding-inline:22px}
+#om #patient-communication .pc-in{padding:0 22px}
+#om #patient-communication .pc-ph{margin:0 -22px 26px}
+#om #savings-block .sv-card,#om #leadership-note .ln-card{padding:30px 22px;border-radius:26px}
+#om #vetting-highlights .vh-grid{grid-template-columns:1fr 1fr}
+#om #vetting-highlights .hs-stat{padding:18px 14px}
+#om #vetting-highlights .hs-stat:nth-child(3){border-left:0}
+#om #vetting-highlights .hs-stat:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media(max-width:600px){
+#om #services .sv-card{flex-basis:86%;min-height:300px}
+#om #success-stories .ss-card{width:100%}
+#om #success-stories .ss-rail{height:520px;min-height:0}
+#om #enterprise .en-grid,#om #qualifications .ql-grid,#om #client-reviews .rv-rail,#om #clinical-compliance-oversight .ld-mini{grid-template-columns:minmax(0,1fr)}
+#om #enterprise .en-card{min-height:0;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center}
+#om #enterprise .en-card::before{font-size:32px}
+#om #enterprise .en-card h3,#om #enterprise .en-card p,#om #enterprise .en-card .en-go{grid-column:1/-1}
+#om #enterprise .en-card .en-ic{margin:0;justify-self:end}
+#om #practices .pr-card:last-child{border-bottom:1px solid #d9c5ee}
+#om #hu-links .d3-cards a{min-height:64px;padding:10px 12px;font-size:14px;white-space:normal}
+#om #hu-links .d3-cards .qa{display:none}
+#om #how-it-works .hw-step{padding:0 0 26px}
+}
+@media(max-width:600px){
+#om #enterprise .en-grid{grid-template-columns:1fr 1fr;gap:12px}
+#om #enterprise .en-card{padding:18px 16px;grid-template-columns:1fr auto;align-content:start}
+#om #enterprise .en-card::before{font-size:28px}
+#om #enterprise .en-card h3{font-size:15.5px}
+#om #enterprise .en-card .en-go{align-self:end}
+#om #client-reviews .rv-rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:14px}
+#om #client-reviews .rv-card{flex:0 0 88%;padding:22px;scroll-snap-align:start}
+#om #client-reviews .rv-foot .arrows{display:flex}
+#om #automation-demo .adw-tabs button{padding-inline:12px 6px;min-width:0}
+#om #automation-demo .adw-tabs button *{letter-spacing:0;overflow-wrap:anywhere}
+}
+/* phone header: logo, menu, book button at the far right */
+@media(max-width:900px){#om .nav-shell .menu-toggle{order:2;margin-left:auto}#om .nav-shell .stf-hdr-rot{order:3;margin-left:6px}}
+#om #security .sc-b>a{border:1px solid var(--line);border-radius:24px;box-shadow:none}
+#om #clinical-compliance-oversight .ld-grid{padding-top:32px}
+/* top AI search bar removed: delete "hidden" on #ask-ai in index.html to bring it back */
+#om #ask-ai[hidden]{display:none!important}

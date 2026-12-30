@@ -1,0 +1,38 @@
+/* live header on the preview (Dan Dec 29 2026 11:06 AM EST): no top bar, roomy menu, bolder items,
+   Tools and Games as separate items, Book a strategy call flips with the phone number, no trial button */
+@media(min-width:1200px){
+ html body header.site-header .navigation{justify-content:space-between!important;column-gap:12px!important;margin:0 18px 0 10px}
+ html body header.site-header .navigation .nav-direct,html body header.site-header .navigation .nav-trigger{font-size:15px!important;font-weight:650!important;color:#241137}
+}
+@media(min-width:1200px) and (max-width:1399px){
+ html body header.site-header .navigation .nav-direct,html body header.site-header .navigation .nav-trigger{font-size:13.5px!important}
+ html body header.site-header .navigation{column-gap:8px!important;margin:0 10px 0 6px}
+}
+.site-header .stf-hdr-rot{position:relative;display:inline-grid;flex:none}
+.site-header .stf-hdr-rot>.stf-rot-i{grid-area:1/1;justify-content:center;transition:opacity .6s ease,transform .6s ease}
+.site-header .stf-hdr-rot>.stf-rot-i:not(.is-on){opacity:0;transform:translateY(6px);pointer-events:none;visibility:hidden;transition:opacity .6s ease,transform .6s ease,visibility 0s linear .6s}
+.site-header .stf-hdr-rot>.stf-rot-i.is-on{opacity:1;transform:none;visibility:visible}
+.site-header .stf-hdr-tel{display:inline-flex;align-items:center;gap:8px;padding:0 18px;border-radius:999px;background:#fff;border:2px solid #44216a;color:#250934;font-weight:800;white-space:nowrap;text-decoration:none}
+.site-header .stf-hdr-tel svg{width:17px;height:17px;flex:none;color:#6a1b9a}
+.site-header .stf-hdr-tel:hover{background:#f3eafc;color:#250934}
+.site-header .text-cta{animation:none!important}
+@media(max-width:1199px){.site-header .stf-hdr-rot{margin-left:auto;margin-right:8px}.site-header .stf-hdr-rot .text-cta{display:inline-flex!important}}
+@media(max-width:480px){.site-header .stf-hdr-rot .text-cta,.site-header .stf-hdr-tel{font-size:13px;padding:0 12px;min-height:40px}.site-header .text-cta svg{display:none}}
+@media(prefers-reduced-motion:reduce){.site-header .stf-hdr-rot>.stf-rot-i{transition:none}}
+html body header.site-header .stf-hdr-rot .text-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;background:#3a1166;border:2px solid #3a1166;color:#fff;font-size:15px;font-weight:700;line-height:1;white-space:nowrap;text-decoration:none;width:auto;height:auto}
+html body header.site-header .stf-hdr-rot .text-cta:hover{background:#250934;border-color:#250934;color:#fff}
+html body header.site-header .stf-hdr-rot .text-cta svg{width:18px;height:18px;flex:none}
+html body header.site-header .stf-hdr-tel{min-height:44px;font-size:15px}
+
+/* Dan Dec 29 11:32 AM EST: Games + Contact live in the menu icon; roomier menu; bold phone number */
+@media(min-width:1200px){
+ html body header.site-header .navigation{column-gap:22px!important;justify-content:flex-start!important;margin:0 8px 0 14px}
+ .site-header .stf-mm-btn{display:inline-flex!important;margin:0 14px 0 auto}
+}
+@media(min-width:1200px) and (max-width:1399px){html body header.site-header .navigation{column-gap:14px!important}}
+html body header.site-header .stf-hdr-tel{font-weight:800!important;letter-spacing:.01em}
+@media(min-width:1400px){html body header.site-header .navigation{column-gap:16px!important}}
+@media(min-width:1200px) and (max-width:1399px){html body header.site-header .navigation{column-gap:10px!important}}
+html body header.site-header .stf-hdr-tel b.stf-hdr-num{font-weight:800;color:#250934}
+/* r10: live header css turned the AI bar icons white on white buttons; restore brand colors */
+html body:not(.sfh-y) #hp-main #ask-ai .ai-providers button img,html body #ask-ai .ai-providers img{filter:none!important;opacity:1!important}

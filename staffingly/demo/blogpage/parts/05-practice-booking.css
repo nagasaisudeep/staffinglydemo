@@ -1,0 +1,245 @@
+/* #practice-booking: live layout, text and behavior kept; recolored to the clean plum design (Dec 24 2026). Section is transparent, the page gradient shows through. */
+#practice-booking{color:#3d3349;font-size:15px;line-height:1.6}
+#practice-booking .shell{max-width:1240px;margin:0 auto;padding:0 28px}
+#practice-booking svg{flex:none}
+#practice-booking button{font-family:inherit}
+#practice-booking a:focus-visible,#practice-booking button:focus-visible,#practice-booking summary:focus-visible,#practice-booking [role="button"]:focus-visible,#practice-booking input:focus-visible,#practice-booking select:focus-visible,#practice-booking textarea:focus-visible{outline:3px solid #7b1fa2;outline-offset:2px}
+
+/* ---------- pricing card (live: cream gradient; now the .gcard lavender, pink, peach gradient) ---------- */
+#practice-booking .homepage-pricing{padding:0;margin:0 0 56px;box-shadow:0 30px 60px -44px rgba(37,9,52,.45)}
+#practice-booking .pricing-summary{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:28px;align-items:center;padding:52px 56px;cursor:pointer;list-style:none;position:relative}
+#practice-booking .pricing-summary::-webkit-details-marker{display:none}
+#practice-booking .pricing-summary-copy{display:block}
+#practice-booking .pricing-summary-title{display:flex;align-items:center;gap:10px;font-size:34px;line-height:1.18;font-weight:800;color:#250934;letter-spacing:-.02em;max-width:470px}
+#practice-booking .pricing-summary-title>svg{display:none}
+#practice-booking .pricing-summary-sub{display:block;max-width:520px;margin:12px 0 0;font-size:16.5px;line-height:1.55;font-weight:400;color:#4a3a5a}
+#practice-booking .pricing-preview-benefits{display:flex;flex-direction:column;gap:10px;margin:20px 0 24px}
+#practice-booking .pricing-preview-benefits>span{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:700;color:#250934}
+#practice-booking .pricing-preview-benefits svg{width:38px;height:38px;padding:9px;border-radius:12px;background:#fff;border:1px solid #e0d2f3;color:#6a1b9a}
+#practice-booking .stf-ctas{display:flex;flex-wrap:wrap;gap:10px}
+#practice-booking .stf-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 24px;border-radius:999px;border:2px solid #250934;background:#250934;color:#fff;font-size:15px;font-weight:700;line-height:1.2;transition:background .15s,color .15s,transform .15s}
+#practice-booking .stf-btn:hover{background:#4a148c;border-color:#4a148c;transform:translateY(-1px)}
+#practice-booking .stf-btn.ghost{background:#fff;color:#250934}
+#practice-booking .stf-btn.ghost:hover{background:#f5effc;color:#250934;border-color:#250934}
+#practice-booking .pricing-summary-chevron{display:none}
+#practice-booking .homepage-pricing[open] .pricing-summary-chevron{display:grid;place-items:center;position:absolute;top:22px;right:24px;width:36px;height:36px;border-radius:50%;background:#fff;border:1px solid #e0d2f3;color:#250934;font-size:18px;line-height:1;transform:rotate(180deg)}
+
+/* mini cards */
+#practice-booking .pricing-mini-grid{display:grid;grid-template-columns:1fr 1.16fr 1fr;align-items:center;padding-top:26px}
+#practice-booking .pricing-mini-card{position:relative;display:flex;flex-direction:column;padding:12px;background:#fff;border:1px solid #e7dcf4;border-radius:20px;box-shadow:0 12px 28px -20px rgba(37,9,52,.35)}
+#practice-booking .pricing-mini-card:first-child{margin-right:-10px}
+#practice-booking .pricing-mini-card:nth-child(3){margin-left:-10px}
+#practice-booking .pricing-mini-card.is-popular{z-index:1;padding:30px 12px 12px;box-shadow:0 22px 44px -22px rgba(37,9,52,.5)}
+#practice-booking .pricing-mini-top{display:flex;flex-direction:column;gap:4px;padding:14px;border-radius:14px;background:#f5effc;color:#250934}
+#practice-booking .is-popular .pricing-mini-top{background:#250934;color:#fff;padding:18px 16px}
+#practice-booking .pricing-mini-top strong{display:block;font-size:14px;font-weight:700;line-height:1.4}
+#practice-booking .pricing-mini-top b{display:block;font-size:32px;line-height:1.1;font-weight:800;letter-spacing:-.03em}
+#practice-booking .is-popular .pricing-mini-top b{font-size:40px}
+#practice-booking .pricing-mini-top small{display:block;font-size:11px;line-height:1.4;font-weight:700}
+#practice-booking .pricing-mini-detail{display:block;padding:10px 0 2px;text-align:center;font-size:12px;font-weight:700;line-height:1.4;color:#250934}
+#practice-booking .is-popular .pricing-mini-detail{font-size:13px}
+#practice-booking .pricing-mini-badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:5px;white-space:nowrap;padding:6px 13px;border-radius:999px;background:#ffbd4c;color:#250934;font-size:11px;font-weight:800;letter-spacing:.06em;line-height:1;box-shadow:0 6px 14px -6px rgba(160,100,0,.6)}
+#practice-booking .pricing-mini-badge svg{width:12px;height:12px}
+#practice-booking .stf-nopct{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:center;gap:0 5px;margin-top:22px;font-size:14px;font-weight:700;line-height:1.5;color:#250934}
+#practice-booking .stf-nw{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+#practice-booking .stf-nopct svg{width:15px;height:15px;color:#6a1b9a}
+
+/* expanded plans (opens from the summary, like live) */
+#practice-booking .transparent-pricing{padding:0 56px 48px;color:#3d3349}
+#practice-booking .transparent-pricing>p{margin:22px 0 0;text-align:justify}
+#practice-booking .transparent-price-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#practice-booking .transparent-price-card{display:flex;flex-direction:column;gap:6px;padding:22px;background:#fff;border:1px solid #e7dcf4;border-radius:20px}
+#practice-booking .price-plan-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#practice-booking .transparent-price-card h3{margin:0;font-size:19px;color:#250934}
+#practice-booking .price-popular{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:999px;background:#ffbd4c;color:#250934;font-size:11px;font-weight:800;letter-spacing:.05em}
+#practice-booking .price-popular svg{width:12px;height:12px}
+#practice-booking .price-number{margin:4px 0 8px;font-size:34px;font-weight:800;line-height:1.1;color:#250934;letter-spacing:-.02em}
+#practice-booking .price-number small{font-size:13px;font-weight:600;letter-spacing:0;color:#4a3a5a}
+#practice-booking .price-detail{display:flex;align-items:flex-start;gap:10px;margin:0;font-size:14.5px}
+#practice-booking .price-detail svg{width:18px;height:18px;margin-top:3px;color:#6a1b9a}
+#practice-booking .price-plan-action{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:auto;min-height:44px;padding:10px 18px;border-radius:999px;background:#250934;color:#fff;font-weight:700;font-size:14.5px;text-decoration:none}
+#practice-booking .transparent-price-card .price-plan-action{margin-top:14px}
+#practice-booking .price-plan-action:hover{background:#4a148c}
+#practice-booking .price-plan-action .t4i,#practice-booking .price-actions .t4i{display:none}
+#practice-booking .price-plan-action svg,#practice-booking .price-actions svg{width:18px;height:18px}
+#practice-booking .stf-price-more{margin:16px 0 0;padding:20px 22px 20px 40px;background:#fff;border:1px solid #e7dcf4;border-radius:18px;display:grid;gap:8px;font-size:14.5px}
+#practice-booking .stf-price-more strong{color:#250934}
+#practice-booking .transparent-offer{margin-top:16px;padding:20px 22px;background:#fff;border:1px solid #e7dcf4;border-radius:18px}
+#practice-booking .pricing-summary-offer{display:flex;flex-direction:column;gap:4px}
+#practice-booking .pricing-summary-offer strong{display:flex;align-items:center;gap:10px;font-size:18px;color:#250934}
+#practice-booking .pricing-summary-offer strong small{font-size:13px;font-weight:600;color:#4a3a5a}
+#practice-booking .pricing-offer-heart{width:34px;height:31px}
+#practice-booking .transparent-offer p{margin:10px 0 0;font-size:14.5px;text-align:justify}
+#practice-booking .stf-offer{margin-top:16px;padding:24px;background:#fff;border:1px solid #e7dcf4;border-radius:18px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:24px;align-items:center}
+#practice-booking .stf-pill{display:inline-block;padding:5px 12px;border-radius:999px;background:#f5effc;color:#4a148c;font-size:12.5px;font-weight:700}
+#practice-booking .stf-offer h3{margin:10px 0 4px;font-size:22px;color:#250934}
+#practice-booking .stf-offer-h p{margin:0;font-size:14.5px}
+#practice-booking .stf-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#practice-booking .stf-steps li{padding:16px;border-radius:16px;background:#f5effc}
+#practice-booking .stf-steps b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#250934;color:#fff;font-size:14px}
+#practice-booking .stf-steps li.alt b{background:#ffbd4c;color:#250934}
+#practice-booking .stf-steps h4{margin:10px 0 4px;font-size:15px;color:#250934}
+#practice-booking .stf-steps p{margin:0;font-size:13.5px}
+#practice-booking .transparent-pricing>details{margin:16px 0 0;padding:0 20px;background:#fff;border:1px solid #e7dcf4;border-radius:18px}
+#practice-booking .transparent-pricing>details>summary{padding:16px 30px 16px 0;font-size:15px}
+#practice-booking .transparent-pricing>details p{margin:0 0 14px;font-size:14.5px}
+#practice-booking .price-table-wrap{overflow-x:auto;margin:0 0 14px}
+#practice-booking table{width:100%;border-collapse:collapse;font-size:14.5px}
+#practice-booking caption{text-align:left;font-weight:700;color:#250934;padding-bottom:8px}
+#practice-booking th,#practice-booking td{padding:10px 12px;border-bottom:1px solid #e7dcf4;text-align:left}
+#practice-booking th{background:#f5effc;color:#250934}
+#practice-booking .stf-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:18px}
+#practice-booking .price-fee-note{margin:0;font-size:12px;font-weight:700;letter-spacing:.04em;color:#4a3a5a}
+#practice-booking .price-actions{display:flex;flex-wrap:wrap;gap:10px}
+#practice-booking .price-actions .button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid #250934;background:#fff;color:#250934;font-weight:700;font-size:14.5px;text-decoration:none}
+#practice-booking .price-actions .button:hover{background:#f5effc}
+
+/* ---------- inquiry: left text + booking card ---------- */
+#practice-booking .practice-inquiry{background:transparent;padding:0}
+#practice-booking .inquiry-layout{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:60px;align-items:start;max-width:1120px;margin:0 auto}
+#practice-booking .inquiry-heading h3{margin:0;font-size:36px;line-height:1.18;font-weight:800;color:#250934;letter-spacing:-.02em}
+#practice-booking .inquiry-heading h3 strong{color:#6a1b9a;font-weight:800}
+#practice-booking .inquiry-heading p{margin:14px 0 0;font-size:16.5px;line-height:1.6;color:#4a3a5a}
+#practice-booking .inquiry-learn{margin-top:30px}
+#practice-booking .inquiry-guide-label{margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6a1b9a}
+#practice-booking .inquiry-guide-item{margin:0;padding:0;background:transparent;border:0;border-bottom:1px solid #e7dcf4;border-radius:0}
+#practice-booking .inquiry-guide-item>summary{display:flex;align-items:center;gap:12px;min-height:52px;padding:12px 30px 12px 0;font-size:16px;font-weight:600;color:#4a3a5a}
+#practice-booking .inquiry-guide-item>summary svg{width:20px;height:20px;color:#6a1b9a}
+#practice-booking .inquiry-guide-item>summary::after{top:50%;transform:translateY(-50%);line-height:1}
+#practice-booking .inquiry-guide-item>summary:hover,#practice-booking .inquiry-guide-item[open]>summary{color:#250934}
+#practice-booking .fx-learn-desc{margin:-4px 0 14px 32px;font-size:15px;line-height:1.55;color:#3d3349}
+#practice-booking .inquiry-caveat{margin:22px 0 0;font-size:14px;line-height:1.6;color:#5f5470;text-align:justify}
+
+#practice-booking .inquiry-contact-card{padding:22px;background:#fff;border:1px solid #e7dcf4;border-radius:24px;box-shadow:0 30px 60px -40px rgba(37,9,52,.45)}
+#practice-booking .inquiry-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 0 20px;padding:4px;border-radius:999px;background:#f5effc;border:1px solid #e7dcf4}
+#practice-booking .inquiry-tab{min-height:44px;padding:10px 8px;border:0;border-radius:999px;background:transparent;color:#4a148c;font-size:12.5px;font-weight:800;letter-spacing:.06em;cursor:pointer;transition:background .15s,color .15s}
+#practice-booking .inquiry-tab:hover{background:#ebdff9;color:#250934}
+#practice-booking .inquiry-tab[aria-selected="true"]{background:#250934;color:#fff}
+#practice-booking [role="tabpanel"][hidden]{display:none}
+#practice-booking .bk-lbl{margin:0 0 10px;font-size:14.5px;font-weight:700;color:#250934}
+#practice-booking .bk-lbl em{font-style:normal;color:#b3261e}
+#practice-booking .bk-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+#practice-booking .bk-sel{display:inline-flex;align-items:center;padding:6px 14px;border:1px solid #e7dcf4;border-radius:999px;font-size:13.5px;font-weight:600;color:#250934}
+#practice-booking .bk-arrows{display:flex;gap:6px}
+#practice-booking .bk-arrows button{display:grid;place-items:center;width:36px;height:36px;padding:0;border:1px solid #e7dcf4;border-radius:50%;background:#fff;color:#250934;cursor:pointer}
+#practice-booking .bk-arrows button svg{width:16px;height:16px}
+#practice-booking .bk-arrows button:hover:not(:disabled){background:#f5effc;border-color:#cdb6ea}
+#practice-booking .bk-arrows button:disabled{color:#8f849b;cursor:default}
+#practice-booking .bk-days{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+#practice-booking .bk-day{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:64px;padding:9px 4px;border:1px solid #e7dcf4;border-radius:16px;background:#fff;color:#250934;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+#practice-booking .bk-day small{font-size:12px;color:#5f5470}
+#practice-booking .bk-day strong{font-size:18px;font-weight:800;line-height:1.2}
+#practice-booking .bk-day:hover{background:#f5effc;border-color:#cdb6ea}
+#practice-booking .bk-day.on,#practice-booking .bk-day[aria-pressed="true"]{background:#250934;border-color:#250934;color:#fff}
+#practice-booking .bk-day.on small,#practice-booking .bk-day[aria-pressed="true"] small{color:#e9def5}
+#practice-booking .bk-tz{position:relative;display:flex;justify-content:center;align-items:center;gap:6px;margin:14px 0 10px;color:#250934}
+#practice-booking .bk-tz select{appearance:none;-webkit-appearance:none;min-height:36px;padding:4px 30px 4px 14px;border:1px solid transparent;border-radius:999px;background:transparent;font:600 13.5px/1.4 inherit;font-family:inherit;color:#250934;cursor:pointer;text-align:center}
+#practice-booking .bk-tz select:hover{background:#f5effc}
+#practice-booking .bk-tz svg{position:absolute;right:calc(50% - 110px);width:16px;height:16px;pointer-events:none;color:#6a1b9a}
+#practice-booking .bk-times{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#practice-booking .bk-time{min-height:42px;padding:8px;border:1px solid #e7dcf4;border-radius:999px;background:#fff;color:#250934;font-size:13.5px;font-weight:600;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+#practice-booking .bk-time:hover{background:#f5effc;border-color:#cdb6ea}
+#practice-booking .bk-time[aria-pressed="true"]{background:#250934;border-color:#250934;color:#fff}
+#practice-booking .bk-sep{height:1px;margin:16px 0;background:#e7dcf4}
+#practice-booking .bk-meta{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#practice-booking .bk-meta>div{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:#f5effc;font-size:12.5px;color:#5f5470}
+#practice-booking .bk-meta-icon{width:20px;height:20px;color:#6a1b9a}
+#practice-booking .bk-meta span{display:flex;flex-direction:column;line-height:1.45}
+#practice-booking .bk-meta b{font-size:14px;color:#250934}
+#practice-booking .bk-foot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#practice-booking .bk-note{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#5f5470}
+#practice-booking .bk-note i{width:8px;height:8px;border-radius:50%;background:#6a1b9a}
+#practice-booking .bk-go,#practice-booking .inquiry-submit{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 22px;border:0;border-radius:999px;background:#250934;color:#fff;font-size:14.5px;font-weight:700;cursor:pointer;transition:background .15s}
+#practice-booking .bk-go:hover:not(:disabled),#practice-booking .inquiry-submit:hover{background:#4a148c}
+#practice-booking .bk-go:disabled{cursor:not-allowed;background:#ebdff9;color:#4a148c}
+#practice-booking .inquiry-submit svg{width:18px;height:18px}
+#practice-booking .pv-note{margin:12px 0 0;padding:8px 12px;border-radius:12px;background:#f5effc;border:1px dashed #cdb6ea;font-size:13px;color:#250934}
+#practice-booking .pv-note[hidden]{display:none}
+
+/* request information form */
+#practice-booking .inquiry-card h4{margin:0 0 6px;font-size:19px;color:#250934}
+#practice-booking .inquiry-note{margin:0 0 14px;font-size:13.5px;color:#5f5470}
+#practice-booking .inquiry-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#practice-booking .inquiry-field{display:flex;flex-direction:column;gap:6px;font-size:13.5px;font-weight:600;color:#250934}
+#practice-booking .inquiry-field input,#practice-booking .inquiry-field select,#practice-booking .inquiry-field textarea{width:100%;min-height:44px;padding:10px 12px;border:1px solid #d9c9ee;border-radius:12px;background:#fff;font:400 15px/1.4 inherit;font-family:inherit;color:#250934}
+#practice-booking .inquiry-field textarea{min-height:110px;resize:vertical}
+#practice-booking .inquiry-field input:focus,#practice-booking .inquiry-field select:focus,#practice-booking .inquiry-field textarea:focus{border-color:#6a1b9a;outline:none;box-shadow:0 0 0 3px rgba(106,27,154,.18)}
+#practice-booking .inquiry-card details{margin:12px 0 0;padding:0 16px;border:1px solid #e7dcf4;border-radius:16px;background:#fff}
+#practice-booking .inquiry-card details>summary{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;min-height:48px;padding:12px 28px 12px 0;font-size:14.5px}
+#practice-booking .inquiry-card details>summary::after{content:none}
+#practice-booking .fx-chev{position:absolute;right:0;top:50%;width:18px;height:18px;margin-top:-9px;color:#6a1b9a;transition:transform .2s}
+#practice-booking .inquiry-card details[open]>summary .fx-chev{transform:rotate(180deg)}
+#practice-booking .inquiry-step-title{color:#250934;font-weight:700}
+#practice-booking .inquiry-step-hint{font-size:12.5px;font-weight:600;color:#5f5470}
+#practice-booking .inquiry-card details .inquiry-fields,#practice-booking .inquiry-service-list,#practice-booking .inquiry-step-body{padding:0 0 16px}
+#practice-booking .inquiry-service-list{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#practice-booking .inquiry-consent{display:flex;align-items:flex-start;gap:10px;font-size:13.5px;line-height:1.5;color:#3d3349;cursor:pointer}
+#practice-booking .inquiry-consent input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:#250934}
+#practice-booking .inquiry-step-body .inquiry-consent+.inquiry-consent{margin-top:12px}
+#practice-booking .inquiry-consent a{color:#4a148c;font-weight:600;text-decoration:underline}
+#practice-booking .inquiry-consent a:hover{color:#a86b00}
+#practice-booking .inquiry-trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+#practice-booking .inquiry-form-actions{margin-top:16px}
+#practice-booking .inquiry-feedback:empty{display:none}
+
+@media (max-width:1100px){
+ #practice-booking .pricing-summary{grid-template-columns:1fr;padding:40px 36px}
+ #practice-booking .pricing-mini-grid{max-width:640px;width:100%;margin:0 auto}
+ #practice-booking .transparent-pricing{padding:0 36px 40px}
+ #practice-booking .inquiry-layout{grid-template-columns:1fr;gap:36px;max-width:680px}
+}
+@media (max-width:820px){
+ #practice-booking .shell{padding:0 18px}
+ #practice-booking .pricing-summary{padding:30px 20px;gap:12px}
+ #practice-booking .pricing-summary-title{font-size:27px}
+ #practice-booking .transparent-pricing{padding:0 18px 30px}
+ #practice-booking .transparent-price-grid,#practice-booking .stf-steps{grid-template-columns:1fr}
+ #practice-booking .stf-offer{grid-template-columns:1fr}
+ #practice-booking .inquiry-heading h3{font-size:28px}
+ #practice-booking .inquiry-contact-card{padding:14px;border-radius:20px}
+}
+@media (max-width:560px){
+ #practice-booking .pricing-mini-grid{grid-template-columns:1fr;gap:12px;padding-top:6px}
+ #practice-booking .pricing-mini-card:first-child,#practice-booking .pricing-mini-card:nth-child(3){margin:0}
+ #practice-booking .pricing-mini-card.is-popular{margin-top:14px}
+ #practice-booking .pricing-mini-top{flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:10px}
+ #practice-booking .pricing-mini-top strong{flex-basis:100%}
+ #practice-booking .is-popular .pricing-mini-top b,#practice-booking .pricing-mini-top b{font-size:30px}
+ #practice-booking .stf-nopct{order:3;margin-top:8px}
+ #practice-booking .bk-days{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #practice-booking .bk-times{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #practice-booking .bk-meta,#practice-booking .inquiry-fields,#practice-booking .inquiry-service-list{grid-template-columns:1fr}
+ #practice-booking .bk-foot{flex-direction:column;align-items:stretch}
+ #practice-booking .bk-go{justify-content:center;width:100%}
+}
+#practice-booking .pricing-summary::after{content:none}
+
+/* ---------- story restyle (Dec 27 2026): colors and frames only, layout and behavior unchanged ---------- */
+#hp-main #practice-booking.sec{padding:84px 0 80px}
+#practice-booking .homepage-pricing.gcard{position:relative;overflow:hidden;border:1px solid #e6dcf2;border-radius:24px;background:radial-gradient(circle at 92% 8%,#e9dcfa 0,rgba(0,0,0,0) 38%),radial-gradient(circle at 4% 100%,rgba(255,189,76,.22) 0,rgba(0,0,0,0) 34%),linear-gradient(145deg,#f8f3fd,#f1e9fa);box-shadow:0 34px 60px -44px rgba(37,9,52,.5)}
+#practice-booking .pricing-summary-title{font-size:clamp(28px,1.6vw + 14px,39px);line-height:1.15;letter-spacing:-.03em;color:#250934}
+#practice-booking .pricing-summary-sub{color:#2e1f3a}
+#practice-booking .pricing-preview-benefits svg{border-radius:50%;border:0;box-shadow:0 6px 14px -8px rgba(37,9,52,.45);color:#7b1fa2}
+#practice-booking .pricing-preview-benefits>span:nth-child(2) svg{color:#00838f}
+#practice-booking .stf-btn{background:#44216a;border-color:#44216a}
+#practice-booking .stf-btn.ghost{background:#fff;color:#250934;border-color:#44216a}
+#practice-booking .pricing-mini-card{border:0;border-top:4px solid #6a2c91;border-radius:16px;background:linear-gradient(160deg,#f6effc,#fff 70%)}
+#practice-booking .pricing-mini-card:nth-child(3){border-top-color:#0097a7;background:linear-gradient(160deg,#e9f7f8,#fff 70%)}
+#practice-booking .pricing-mini-card.is-popular{border-top-color:#ffbd4c;background:#fff;box-shadow:0 0 0 1px #f1e2bd,0 22px 36px -22px rgba(37,9,52,.5)}
+#practice-booking .pricing-mini-top{background:rgba(255,255,255,.75)}
+#practice-booking .is-popular .pricing-mini-top{background:linear-gradient(120deg,#250934,#5a1f7d)}
+#practice-booking .transparent-price-card{border:0;border-top:4px solid #6a2c91;border-radius:16px;background:linear-gradient(160deg,#f6effc,#fff 70%);box-shadow:0 12px 26px -22px rgba(37,9,52,.5)}
+#practice-booking .transparent-price-card:nth-child(2){border-top-color:#ffbd4c;background:linear-gradient(160deg,#fff4dc,#fff 70%)}
+#practice-booking .transparent-price-card:nth-child(3){border-top-color:#0097a7;background:linear-gradient(160deg,#e9f7f8,#fff 70%)}
+#practice-booking .price-plan-action,#practice-booking .bk-go,#practice-booking .inquiry-submit{background:#44216a}
+#practice-booking .inquiry-heading h3{font-size:clamp(28px,1.6vw + 14px,39px);line-height:1.15;letter-spacing:-.03em}
+#practice-booking .inquiry-heading h3 strong{color:#6a2c91}
+#practice-booking .inquiry-heading p{font-size:17.9px;line-height:1.75;color:#2e1f3a}
+#practice-booking .inquiry-guide-label{color:#6a2c91;font-weight:800;letter-spacing:.08em}
+#practice-booking .inquiry-learn{background:#fbf8fe;border:1px solid #e6dcf2;border-radius:20px;padding:18px 20px 8px}
+#practice-booking .inquiry-guide-item:last-child{border-bottom:0}
+#practice-booking .inquiry-contact-card{position:relative;border:10px solid #fff;border-radius:28px;box-shadow:0 0 0 1px rgba(106,44,145,.16),0 34px 60px -34px rgba(37,9,52,.55)}
+#practice-booking .inquiry-tabs{background:#f6effc;border-color:#e6dcf2}
+#practice-booking .inquiry-tab[aria-selected="true"],#practice-booking .bk-day.on,#practice-booking .bk-day[aria-pressed="true"],#practice-booking .bk-time[aria-pressed="true"]{background:#44216a;border-color:#44216a}
+#practice-booking .bk-meta>div{background:#fbf8fe;border:1px solid #e6dcf2}
+@media(max-width:900px){#hp-main #practice-booking.sec{padding:52px 0}#practice-booking .inquiry-contact-card{border-width:6px}}
