@@ -1,0 +1,16 @@
+/* 25 vetting highlights: story stat tiles under the qualifications panel */
+#hp-main #vetting-highlights.sec{padding:0 24px 72px}
+#vetting-highlights .hs-in{max-width:1232px;padding:0 52px}
+#vetting-highlights .vh-grid.hs-stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+#vetting-highlights .vh-c{grid-template-columns:46px 1fr;padding:18px 18px;box-shadow:0 12px 26px -22px rgba(37,9,52,.5)}
+#vetting-highlights .vh-c:nth-child(4n){border-top-color:#2e7d32;background:linear-gradient(160deg,#eaf7ef,#fff 75%)}
+#vetting-highlights .gd-sq{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fff;color:#7b1fa2;box-shadow:0 6px 14px -8px rgba(37,9,52,.45)}
+#vetting-highlights .vh-c:nth-child(2) .gd-sq{color:#00838f}
+#vetting-highlights .vh-c:nth-child(3) .gd-sq{color:#a86b00}
+#vetting-highlights .vh-c:nth-child(4) .gd-sq{color:#2e7d32}
+#vetting-highlights .gd-sq .kic{width:22px;height:22px}
+#vetting-highlights .vh-c b{display:block;font-size:25px;line-height:1.15;font-weight:800;color:#250934}
+#vetting-highlights .vh-c span:not(.gd-sq){display:block;font-size:14px;line-height:1.4;color:#4a3a5a}
+@media(max-width:1100px){#vetting-highlights .vh-grid.hs-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){#hp-main #vetting-highlights.sec{padding:0 12px 52px}#vetting-highlights .hs-in{padding:0}}
+@media(max-width:560px){#vetting-highlights .vh-grid.hs-stats{grid-template-columns:1fr;gap:12px}}

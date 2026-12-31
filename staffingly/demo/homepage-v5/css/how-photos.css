@@ -1,0 +1,5 @@
+/* How It Works: 3D step images (option 29) */
+#om #hp-main>#how-it-works:nth-child(n){display:block;padding:64px 0 72px;background:linear-gradient(180deg,#f7f2fd,#efe4fb)}#om #hp-main #how-it-works .ht-d{height:auto;aspect-ratio:1.1;overflow:hidden}#om #hp-main #how-it-works .ht-d::before{display:none}
+#om #hp-main #how-it-works .ht-d img{position:absolute;inset:14px;width:calc(100% - 28px);height:calc(100% - 28px);border-radius:18px;object-fit:cover;object-position:50% 60%;transition:inset .5s cubic-bezier(.3,.7,.2,1),width .5s cubic-bezier(.3,.7,.2,1),height .5s cubic-bezier(.3,.7,.2,1),border-radius .5s}#om #hp-main #how-it-works .on .ht-d img{inset:0;width:100%;height:100%;border-radius:0}
+@media(max-width:700px){#om #hp-main #how-it-works .ht-d,#om #hp-main #how-it-works .on .ht-d{aspect-ratio:1.4}#om #hp-main #how-it-works .ht-d img,#om #hp-main #how-it-works .on .ht-d img{inset:0;width:100%;height:100%;border-radius:20px}}@media(prefers-reduced-motion:reduce){#om #hp-main #how-it-works .ht-d img{transition:none}}
+#om #hp-main #how-it-works .gd-cta .btn.line{background:#fff}

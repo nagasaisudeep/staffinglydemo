@@ -1,0 +1,32 @@
+#practices .hs-kick .kic{width:20px;height:20px}
+#practices .pr-top{margin-bottom:60px}
+#practices .pr-fr>img{object-position:40% 40%}
+#hp-main #practices .pr-mob{display:none}
+#practices .hs-glass{justify-content:flex-end}
+#practices .tel{display:inline-flex;align-items:center;gap:8px;min-height:40px;color:#250934;font-weight:700;text-decoration:none}
+#practices .tel .kic{width:20px;height:20px;color:#6a2c91}
+#practices .tel:hover{color:#7a4d00;text-decoration:underline}
+#practices .tel b{font-weight:800}
+#practices .pr-ctas{display:flex;flex-wrap:wrap;gap:12px}
+#practices .hs-btn .kic{width:18px;height:18px}
+#practices .pr-mt{display:none}
+#practices .pr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#practices .pr-card{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:#fff;border:1px solid #e6dcf2;border-left:4px solid #6a2c91;box-shadow:0 12px 26px -22px rgba(37,9,52,.5);text-decoration:none;color:#250934;transition:transform .18s,box-shadow .18s}
+#practices .pr-card:nth-child(3n+2){border-left-color:#0097a7}
+#practices .pr-card:nth-child(3n){border-left-color:#ffbd4c}
+#practices .pr-card:hover{transform:translateY(-3px);box-shadow:0 18px 30px -20px rgba(37,9,52,.5)}
+#practices .pr-ic{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:50%;background:#f6effc;color:#6a2c91}
+#practices .pr-card:nth-child(3n+2) .pr-ic{background:#e9f7f8;color:#00838f}
+#practices .pr-card:nth-child(3n) .pr-ic{background:#fff4dc;color:#a86b00}
+#practices .pr-ic .kic{width:21px;height:21px}
+#practices .pr-card b{font-size:16px;line-height:1.3}
+#practices .pr-go{display:inline-flex;align-items:center;gap:8px;margin-left:auto;font-weight:700;font-size:14px;color:#250934}
+#practices .pr-go i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#eadcfb;color:#6a2c91;transition:background .15s,color .15s}
+#practices .pr-go i .kic{width:16px;height:16px}
+#practices .pr-card:hover .pr-go i{background:#6a2c91;color:#fff}
+#practices a:focus-visible{outline:3px solid #7b1fa2;outline-offset:3px}
+#practices h2{text-wrap:balance}
+@media(max-width:1000px){#practices .pr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){#practices .pr-top{margin-bottom:40px}}
+@media(max-width:820px){#hp-main #practices .pr-desk{display:none}#hp-main #practices .pr-mob{display:block}#practices .pr-dt{display:none}#practices .pr-mt{display:inline}}
+@media(max-width:560px){#practices .pr-grid{grid-template-columns:1fr;gap:10px}#practices .pr-card{padding:12px 14px}#practices .pr-card b{font-size:15px}}

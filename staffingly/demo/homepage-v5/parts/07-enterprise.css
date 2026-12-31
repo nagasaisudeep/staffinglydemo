@@ -1,0 +1,48 @@
+#hp-main #enterprise{padding:88px 0 80px}
+#enterprise .en-top{margin-bottom:64px}
+#enterprise .en-fr>img{object-position:50% 30%}
+#enterprise .en-kick .kic{width:20px;height:20px}
+#enterprise .en-ctas{display:flex;flex-wrap:wrap;gap:12px;margin:4px 0 0}
+#enterprise .hs-btn .kic{width:18px;height:18px}
+#enterprise .hs-glass{justify-content:flex-end}
+#enterprise .en-demo{display:inline-flex;align-items:center;gap:8px;min-height:40px}
+#enterprise .en-demo .kic{width:22px;height:22px;color:#6a2c91}
+#hp-main #enterprise .en-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+#enterprise .en-card{text-decoration:none;color:#250934;padding:22px 18px 18px}
+#enterprise .en-ic .kic{width:22px;height:22px}
+#enterprise .en-card h3{margin:8px 0 2px;font-size:16.5px}
+#enterprise .en-card p{margin:0 0 12px;font-size:14.5px;line-height:1.55;text-align:left}
+#enterprise .en-go{display:inline-flex;align-items:center;gap:10px;margin-top:auto;font-weight:700;font-size:14.5px;color:#250934;text-decoration:none}
+#enterprise .en-go i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;color:#6a2c91;box-shadow:0 6px 14px -8px rgba(37,9,52,.45);transition:background .15s,color .15s}
+#enterprise .en-go i .kic{width:16px;height:16px}
+#enterprise .en-card:hover .en-go i,#enterprise .en-ai:hover .en-go i{background:#6a2c91;color:#fff}
+#enterprise a:focus-visible{outline:3px solid #7b1fa2;outline-offset:3px}
+#enterprise .en-ai{margin-top:26px;text-decoration:none;padding:26px 30px;background:linear-gradient(140deg,#f6effc,#fff 70%)}
+#enterprise .en-aitx{display:block;max-width:820px}
+#enterprise .en-ai .pill{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;background:#44216a;color:#fff;border:0;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+#enterprise .en-ai .pill .kic{width:14px;height:14px}
+#enterprise .en-ai h3{font-size:22px;font-weight:800;color:#250934;margin:12px 0 8px;line-height:1.3}
+#enterprise .en-badge{display:inline-block;vertical-align:middle;margin-left:6px;padding:3px 12px;border-radius:999px;background:#ffbd4c;color:#1a0533;font-size:13px;font-weight:700}
+#enterprise .en-ai p{margin:0;font-size:15.5px;line-height:1.6;color:#3d3349;text-align:left}
+#enterprise .en-ai .en-go{flex:none}
+#enterprise h2{text-wrap:balance}
+@media(max-width:1100px){#hp-main #enterprise .en-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){#hp-main #enterprise{padding:56px 0}#enterprise .en-top{margin-bottom:40px}#hp-main #enterprise .en-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#enterprise .en-ai{padding:22px 18px}}
+@media(max-width:560px){#enterprise .en-card{padding:16px 14px 12px}#enterprise .en-card h3{font-size:15.5px}#enterprise .en-card p{font-size:14px}#enterprise .en-card:last-child:nth-child(odd){grid-column:1/-1}}
+
+#enterprise .hs-frame img[src*="team-lead-yellow"]{object-position:72% 28%}
+/* r30 (Dan Dec 27 4:13 PM EST): enterprise block merged into ONE panel like testimonials and services; CTA moved to the bottom, centered */
+
+#enterprise .en-ctas-b{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:44px 0 0}
+#enterprise .en-panel .en-top{margin-bottom:56px}
+@media(max-width:820px){#enterprise .en-ctas-b{margin-top:32px}#enterprise .en-ctas-b .hs-btn{width:100%;justify-content:center}#enterprise .en-panel .en-top{margin-bottom:36px}}
+/* r34 (Dan Dec 27 4:20 PM EST): second enterprise CTA = "Speak to an Enterprise Specialist" (booking) slowly rotating with the phone number; same rotator JS as the hero */
+#enterprise .stf-rot{position:relative;display:inline-grid;min-width:300px}
+#enterprise .stf-rot>.stf-rot-i{grid-area:1/1;justify-content:center;transition:opacity .7s ease,transform .7s ease}
+#enterprise .stf-rot>.stf-rot-i:not(.is-on){opacity:0;transform:translateY(8px);pointer-events:none;visibility:hidden;transition:opacity .7s ease,transform .7s ease,visibility 0s linear .7s}
+#enterprise .stf-rot>.stf-rot-i.is-on{opacity:1;transform:none;visibility:visible}
+#hp-main #enterprise .hs-btn.en-rot-tel{background:#fff;color:#250934;box-shadow:inset 0 0 0 1.5px #44216a;letter-spacing:.01em}
+#hp-main #enterprise .hs-btn.en-rot-tel svg{color:#6a1b9a}
+@media(max-width:820px){#enterprise .stf-rot{width:100%;min-width:0}#enterprise .stf-rot>.stf-rot-i{width:100%}}
+@media (prefers-reduced-motion:reduce){#enterprise .stf-rot>.stf-rot-i{transition:none}}
+@media(max-width:820px){#hp-main #enterprise .en-ctas-b .hs-btn{white-space:nowrap;font-size:14px;padding:0 14px}}

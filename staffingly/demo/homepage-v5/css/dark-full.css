@@ -1,0 +1,10 @@
+/* Dark sections run the full width of the screen; their content keeps the same left and right edge as every other section. */
+#om #hp-main>:is(#book-a-call,#patient-communication,#savings-block,#leadership-note):nth-child(n){width:100%;max-width:none;margin:0;border-radius:0;box-sizing:border-box}
+#om #hp-main>#savings-block:nth-child(n),#om #hp-main>#leadership-note:nth-child(n){padding:72px 0;background:var(--dark)}
+#om #hp-main #savings-block .hs-in,#om #hp-main #leadership-note .hs-in{width:var(--w);max-width:none;margin-inline:auto;padding:0}
+#om #hp-main #savings-block .sv-card,#om #hp-main #leadership-note .ln-card{margin:0;padding:0;border-radius:0;background:none}
+#om #hp-main #patient-communication .pc-in{padding-inline:calc((100% - var(--w))/2) 0}
+@media(max-width:900px){#om #hp-main>#savings-block:nth-child(n),#om #hp-main>#leadership-note:nth-child(n){padding:52px 0}}
+#om #hp-main>#patient-communication:nth-child(n){padding-inline:0}
+@media(max-width:900px){#om #hp-main #patient-communication .pc-in{padding-inline:18px}#om #hp-main #patient-communication .pc-ph{margin-inline:-18px}}
+#om #hp-main>#book-a-call.ow:nth-child(n){padding:0}

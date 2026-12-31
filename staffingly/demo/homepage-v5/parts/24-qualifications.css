@@ -1,0 +1,25 @@
+/* 24 qualifications: lavender story panel, numbered top-border cards with line drawings */
+#hp-main #qualifications.sec{padding:84px 24px 28px}
+#qualifications .ql-panel{max-width:1232px;padding:68px 52px}
+#qualifications .ql-hd{max-width:900px;margin:0 0 34px}
+#qualifications .hs-kick .kic{width:18px;height:18px}
+#qualifications .ql-intro{margin:0}
+#qualifications .gd-sq{display:inline-grid;place-items:center;flex:none;width:42px;height:42px;border-radius:50%;background:#fff;color:#7b1fa2;box-shadow:0 6px 14px -8px rgba(37,9,52,.45)}
+#qualifications .gd-sq .kic{width:22px;height:22px}
+#qualifications .ql-c:nth-child(4n+2) .gd-sq{color:#00838f}
+#qualifications .ql-c:nth-child(4n+3) .gd-sq{color:#a86b00}
+#qualifications .ql-c:nth-child(4n) .gd-sq{color:#2e7d32}
+#qualifications .ql-c{padding:24px 22px 22px;gap:0}
+#qualifications .ql-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+#qualifications .ql-num{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#250934;color:#fff;font-size:15px;font-weight:800;box-shadow:0 0 0 4px #fff,0 0 0 6px #ffbd4c}
+#qualifications .ql-c h3{margin:0 0 2px;font-size:18.5px;color:#250934}
+#qualifications .ql-lb{margin:0 0 8px;font-size:13.5px;font-weight:700;color:#6a1b9a}
+#qualifications .ql-d{margin:0 0 18px;font-size:15px;line-height:1.6;text-align:left}
+#qualifications .gd-ill{display:block;width:100%;max-width:160px;height:auto;margin:auto auto 0;padding:8px;border-radius:14px;background:#fff;box-shadow:0 8px 18px -14px rgba(37,9,52,.4)}
+#qualifications .gd-cta{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px;margin-top:32px}
+#qualifications .btn{min-height:48px}
+#qualifications .btn .kic{width:18px;height:18px}
+#qualifications .btn.gold:hover{background:#f5ab2b}
+@media(max-width:1100px){#qualifications .ql-grid.hs-cards.c4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){#hp-main #qualifications.sec{padding:52px 0 20px}#qualifications .ql-panel{padding:44px 18px}}
+@media(max-width:600px){#qualifications .ql-grid.hs-cards.c4{grid-template-columns:1fr;gap:14px}#qualifications .gd-ill{max-width:120px;margin:0}#qualifications .gd-cta .btn{width:100%;justify-content:center}#qualifications .ql-intro{text-align:left}}

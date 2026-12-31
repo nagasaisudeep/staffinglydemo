@@ -1,0 +1,8 @@
+/* Version 6: offer card and small gift button in light mode. */
+#offer-card{background:radial-gradient(70% 46% at 0 100%,rgba(240,168,212,.6),transparent),radial-gradient(60% 50% at 46% 0,rgba(178,150,246,.55),transparent),#f3ecfd;box-shadow:0 40px 90px -30px rgba(37,9,52,.45)}
+#offer-card::backdrop{background:rgba(58,28,88,.38)}
+#offer-card .oc-l{color:#250934}
+#offer-card .oc-grid{opacity:.5}
+#offer-card h2{color:#250934}#offer-card h2 b{color:#7b1fa2}
+#offer-card .oc-l p{color:#4a3a5a}
+#offer-chip .oc-mini{background:radial-gradient(circle,#fbf6ff,#e3d2f7 80%)}

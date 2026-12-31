@@ -1,0 +1,33 @@
+/* Version 6: first screen in light mode. Background and grid are the ones from the OM Diagnostic demo. */
+#om #hp-main>#home-m#home-m.hj{--ink:#250934;--tx:#4a3a5a;--pu:#7b1fa2;background:#f4f5fb;color:#250934}
+#om #hp-main>#home-m#home-m::before{inset:0 0 calc(-1*(var(--row) + var(--fade) - 70px));background:radial-gradient(46% 44% at 0 104%,#7d5fee 12%,rgba(125,95,238,.55) 48%,transparent),radial-gradient(34% 34% at 0 68%,rgba(240,168,212,.72),transparent),radial-gradient(26% 52% at 102% 72%,#8466ee 8%,rgba(132,102,238,.5) 50%,transparent),radial-gradient(46% 38% at 100% 104%,#8a6ff0 15%,transparent),radial-gradient(30% 34% at 72% 100%,rgba(243,176,214,.85),transparent),#f4f5fb}
+#om #hp-main>#home-m#home-m::after{background:linear-gradient(rgba(123,31,162,.13) 1px,transparent 1px) 0 0/76px 76px,linear-gradient(90deg,rgba(123,31,162,.13) 1px,transparent 1px) 0 0/76px 76px;-webkit-mask:radial-gradient(44% 62% at 72% 46%,#000 30%,transparent);mask:radial-gradient(44% 62% at 72% 46%,#000 30%,transparent)}
+/* DNA: same picture turned light, so only a faint violet shape stays */
+#om #hp-main #home-m#home-m .hm-cells{mix-blend-mode:multiply;opacity:.07}#om #hp-main #home-m#home-m .hm-cells img{filter:invert(1) hue-rotate(180deg)}
+/* text */
+#om #hp-main #home-m#home-m .hj-x h2{color:#250934}#om #hp-main #home-m#home-m .hj-x h2 .acc{color:#7b1fa2}
+#om #hp-main #home-m#home-m .hj-x p.vf-t{color:#4a3a5a}#om #hp-main #home-m#home-m .vf-t strong{color:#250934}
+#om #hp-main #home-m#home-m .hj-x p.vf-q{color:#250934}#om #hp-main #home-m#home-m .vf-q>svg{color:#7b1fa2}
+#om #hp-main #home-m#home-m .vf-qa{background:#e6d6f7;color:#5a1f7d}#om #hp-main #home-m#home-m .vf-qa:hover{background:#7b1fa2;color:#fff}
+#om #hp-main #home-m#home-m .vf-r{color:#250934}#om #hp-main #home-m#home-m .vf-rst{color:#f0980c}#om #hp-main #home-m#home-m .vf-rq{background-image:linear-gradient(90deg,#f0980c 70%,#d9cbe6 70%)}
+#om #hp-main #home-m#home-m :is(.vf-b,.vf-r,.vf-qa):focus-visible{outline-color:#7b1fa2}
+/* name cards: light glass */
+#om #hp-main #home-m#home-m figcaption{border-color:rgba(255,255,255,.9);background:rgba(255,255,255,.8)}
+/* links row and AI bar in light glass; the glow then melts into the white section below */
+#om #hp-main #home-m#home-m~#hu-links{background:linear-gradient(180deg,rgba(255,255,255,0) 176px,rgba(255,255,255,.2) 200px,rgba(255,255,255,.55) 226px,rgba(255,255,255,.88) 252px,#fff 276px)}
+#om #hp-main #home-m#home-m~#hu-links .d3-cards,#om #hp-main #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .ask-bar{border-color:rgba(255,255,255,.85)!important;background:linear-gradient(160deg,rgba(255,255,255,.72),rgba(255,255,255,.5))!important}
+#om #hp-main #home-m#home-m~#hu-links .d3-cards li+li{border-left-color:rgba(255,255,255,.85)!important}
+#om #hp-main #home-m#home-m~#hu-links .d3-cards a{color:#250934}#om #hp-main #home-m#home-m~#hu-links .d3-cards a:is(:hover,:focus-visible){background:rgba(255,255,255,.5);color:#250934}#om #hp-main #home-m#home-m~#hu-links .d3-cards a:focus-visible{outline-color:#7b1fa2}
+#om #hp-main #home-m#home-m~#hu-links .d3-cards li .ic{color:#7b1fa2}#om #hp-main #home-m#home-m~#hu-links .d3-cards .qa{border-color:#fff;background:#fff;color:#7b1fa2}#om #hp-main #home-m#home-m~#hu-links .d3-cards a:is(:hover,:focus-visible) .qa{border-color:#7b1fa2;background:#7b1fa2;color:#fff}
+#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai :is(.ask-bar,.ask-rate-b,.ask-rate-b b,.ask-rate-t,.ask-also,.ask-input input){color:#250934}
+#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .ask-rate{border-color:#d3bfea}#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .ask-rate-chev{stroke:#250934}
+#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .stf-rate-st{color:#d9cbe6}#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .stf-rate-st-on{color:#f0980c}
+#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .ask-input{border-color:#fff;background:rgba(255,255,255,.8);color:#7b1fa2}#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .ask-input:focus-within{border-color:#7b1fa2;box-shadow:0 0 0 3px rgba(123,31,162,.18)}
+#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .ask-input input::placeholder{color:#5a4a68}#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai #copy-question{color:#6a2c91}#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai #copy-question:hover{background:#eadcfb}
+#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai button:focus-visible{outline-color:#7b1fa2}#om #hp-main #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .ai-status{color:#250934}
+/* tablet and phone: the row and the AI bar are taller, so the glow runs on below both */
+@media(max-width:1000px){#om #hp-main>#home-m#home-m::before{bottom:-640px}#om #hp-main #home-m#home-m~#hu-links{background:linear-gradient(180deg,rgba(255,255,255,0) calc(100% - 172px),rgba(255,255,255,.2) calc(100% - 148px),rgba(255,255,255,.55) calc(100% - 122px),rgba(255,255,255,.88) calc(100% - 96px),#fff calc(100% - 72px))}#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .ask-rate{border:0}}
+@media(max-width:640px){#om #hp-main>#home-m#home-m::before{bottom:-580px}}
+/* DNA floats a few pixels in place, slowly */
+@media(prefers-reduced-motion:no-preference){#om #hp-main #home-m#home-m .hm-cells img{animation:hl-float 9s ease-in-out infinite alternate}}
+@keyframes hl-float{from{transform:translate3d(-4px,-9px,0) rotate(-.35deg) scale(1.04)}to{transform:translate3d(4px,9px,0) rotate(.35deg) scale(1.04)}}

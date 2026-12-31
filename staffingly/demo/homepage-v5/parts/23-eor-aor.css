@@ -1,0 +1,23 @@
+/* 23 EOR/AOR: lavender full band, text left + framed team photo right with glass caption */
+#hp-main #eor-aor.sec{padding:90px 0}
+#eor-aor .hs-in{max-width:1180px;padding:0 28px}
+#eor-aor h2 .acc{color:#6a1b9a}
+#eor-aor .eo-split{align-items:center}
+#eor-aor .eo-lead{text-transform:none;letter-spacing:0;font-size:15px;display:block;line-height:1.5}
+#eor-aor .eo-lead .kic{display:inline-block;width:18px;height:18px;vertical-align:-4px;margin-right:8px}
+#eor-aor .eo-text .hs-lead{margin:0 0 16px}
+#eor-aor .eo-text .hs-lead strong{color:#250934}
+#eor-aor .eo-ph img{object-position:62% 25%;aspect-ratio:4/3}
+#eor-aor .hs-glass{flex-wrap:wrap}
+#eor-aor .hs-glass .gname{font-size:13.5px}
+#eor-aor .eo-go{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+#eor-aor .eo-go .kic{width:18px;height:18px;flex:none}
+#eor-aor .eo-side{display:flex;align-items:center;gap:18px;margin:22px 0 0;background:#fff}
+#eor-aor .eo-side .gd-ill{flex:none;width:110px;height:auto;border-radius:14px;background:#fff}
+#eor-aor .eo-side span{font-size:15.5px;line-height:1.55;font-weight:600;color:#2f1b40}
+@media(max-width:900px){
+ #hp-main #eor-aor.sec{padding:56px 0}#eor-aor .hs-in{padding:0 18px}
+ #eor-aor .eo-ph{margin:6px 0 18px}
+ #eor-aor .hs-glass{position:relative;left:auto;right:auto;bottom:auto;margin:12px 0 0}
+ #eor-aor .eo-side{flex-direction:column;align-items:flex-start}
+}

@@ -1,0 +1,86 @@
+#success-stories .eb{display:flex;align-items:center;gap:8px;width:fit-content;margin:0 auto 14px;padding:6px 14px;border:1px solid #e7dcf4;border-radius:999px;background:#fff;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6a1b9a}
+#success-stories .eb .kic{width:15px;height:15px}
+#success-stories .eb .kic{width:12px;height:12px}
+#success-stories .ss-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;align-items:start}
+#success-stories .ss-car{min-width:0}
+#success-stories .ss-rail{gap:16px;padding:2px 2px 6px;outline:none}
+#success-stories .ss-rail:focus-visible{outline:3px solid #7b1fa2;outline-offset:4px;border-radius:22px}
+#success-stories .ss-card{width:calc((100% - 16px)/2);display:flex;flex-direction:column;padding:10px;overflow:hidden}
+#success-stories .ss-play{display:block;text-decoration:none;color:#250934}
+#success-stories .ss-ph{position:relative;display:block;border-radius:14px;overflow:hidden}
+#success-stories .ss-ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 25%}
+#success-stories .ss-pc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#fff;color:#6a1b9a;box-shadow:0 10px 24px -10px rgba(37,9,52,.6);transition:transform .15s}
+#success-stories .ss-pc .kic{width:22px;height:22px;margin-left:3px}
+#success-stories .ss-play:hover .ss-pc{transform:translate(-50%,-50%) scale(1.06)}
+#success-stories .ss-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:12px 6px 0}
+#success-stories .ss-meta>span{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:#f5effc;color:#4a148c}
+#success-stories .ss-meta .ss-w{background:#250934;color:#fff}
+#success-stories .ss-meta .ss-w .kic{width:11px;height:11px}
+#success-stories .ss-play:hover .ss-w{background:#6a1b9a}
+#success-stories .ss-body{display:flex;flex-direction:column;flex:1;padding:10px 8px 8px}
+#success-stories .ss-body h3{margin:0;font-size:18px;line-height:1.3;color:#250934}
+#success-stories .ss-org{margin:2px 0 8px;font-size:14px;color:#5f5470}
+#success-stories .ss-t{margin:0 0 14px;font-size:15px;line-height:1.6;color:#3d3349}
+#success-stories .ss-grev{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin:0 0 10px;font-size:13px;font-weight:600;color:#250934;text-decoration:none;padding:4px 10px;border:1px solid #e7dcf4;border-radius:999px}
+#success-stories .ss-grev img{width:14px;height:14px}
+#success-stories .ss-grev:hover{color:#a86b00;border-color:#a86b00}
+#success-stories .ss-cta{margin-top:auto;align-self:flex-start;padding:10px 18px;font-size:14.5px}
+#success-stories .ss-cta .kic,#success-stories .ss-form .btn .kic{width:17px;height:17px}
+#success-stories .arrows{align-items:center}
+#success-stories .arrows .ss-pause{width:auto;padding:0 16px;font-size:14px;font-weight:700;font-family:inherit;border-radius:999px;margin-right:auto;border-color:#e7dcf4;color:#250934}
+#success-stories .arrows .ss-pause:hover{background:#f5effc;color:#250934}
+#success-stories .arrows button:focus-visible{outline:3px solid #7b1fa2;outline-offset:2px}
+#success-stories .ss-form{padding:26px 24px 22px}
+#success-stories .ss-form h3{display:flex;align-items:center;gap:12px;margin:0 0 18px;font-size:19px;line-height:1.3;color:#250934}
+#success-stories .ss-fi{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:14px;background:#f1e7fc;color:#6a1b9a}
+#success-stories .ss-fi .kic{width:22px;height:22px}
+#success-stories .ss-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#success-stories .ss-fields label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#250934}
+#success-stories .ss-fields .ss-msg{grid-column:1/-1}
+#success-stories .ss-fields input,#success-stories .ss-fields textarea{width:100%;min-height:46px;border:1px solid #d9c9ee;border-radius:12px;background:#fff;padding:10px 12px;font:inherit;font-size:15px;font-weight:400;color:#250934}
+#success-stories .ss-fields textarea{min-height:96px;resize:vertical}
+#success-stories .ss-fields textarea::placeholder{color:#6b6078}
+#success-stories .ss-fields input:focus,#success-stories .ss-fields textarea:focus{outline:none;border-color:#7b1fa2;box-shadow:0 0 0 3px rgba(123,31,162,.15)}
+#success-stories .ss-fields input[aria-invalid=true]{border-color:#b3261e}
+#success-stories .ss-actions{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+#success-stories .ss-actions .btn{justify-content:center;font-family:inherit;cursor:pointer}
+#success-stories .ss-form.sent button[type=submit]{background:#f1e7fc;border-color:#6a1b9a}
+#success-stories .provider-reference-status{margin:8px 0 0;font-size:13px;color:#4a3a5a;min-height:0}
+@media(max-width:1000px){#success-stories .ss-grid{grid-template-columns:minmax(0,1fr)}#success-stories .ss-card{width:calc((100% - 32px)/3)}#success-stories .ss-actions{flex-direction:row;flex-wrap:wrap}}
+@media(max-width:820px){#success-stories .ss-card{width:calc((100% - 16px)/2)}}
+@media(max-width:560px){#success-stories .ss-card{width:84%}#success-stories .ss-fields{grid-template-columns:minmax(0,1fr)}#success-stories .ss-form{padding:22px 18px}#success-stories .ss-actions{flex-direction:column}}
+
+#success-stories .ss-nc{position:absolute;left:10px;top:10px;display:flex;flex-direction:column;max-width:calc(100% - 20px);padding:7px 12px;border-radius:12px;background:#fff;line-height:1.25;box-shadow:0 6px 16px -10px rgba(37,9,52,.5)}
+#success-stories .ss-nc strong{font-size:13.5px;color:#250934}
+#success-stories .ss-nc span{font-size:12px;color:#4a3a5a}
+@media(max-width:820px){#success-stories .ss-nc{display:none}}
+
+/* story restyle (Dec 27 2026): lavender panel, left kicker + h2, sticky note, white framed video cards */
+#hp-main #success-stories.hs-sec{padding:72px 0}
+#success-stories .hs-badge .kic{width:14px;height:14px;margin-left:2px}
+#success-stories .ss-top{display:flex;align-items:flex-start;justify-content:space-between;gap:32px;margin:0 0 34px}
+#success-stories .ss-tl{max-width:760px}
+#hp-main #success-stories .hs-h2{margin:0;text-wrap:balance}
+#hp-main #success-stories .ss-note{flex:none;margin:18px 18px 0 0;--tilt:3deg;text-align:left;max-width:250px}
+#hp-main #success-stories .ss-note .intro{margin:0;max-width:none;text-align:left;color:#3a2a00;font-size:16px;font-weight:700;line-height:1.45}
+#success-stories .ss-grid{gap:28px}
+#hp-main #success-stories .ss-card{background:#fff;border:1px solid #ece2f7;border-radius:24px;padding:10px;box-shadow:0 24px 40px -30px rgba(37,9,52,.55)}
+#success-stories .ss-ph{border-radius:18px}
+#success-stories .ss-meta>span{background:#f6effc;color:#6a2c91}
+#success-stories .ss-meta .ss-w{background:#44216a;color:#fff}
+#hp-main #success-stories .ss-t{text-align:left}
+#success-stories .ss-cta{border-color:#44216a;color:#250934}
+#hp-main #success-stories .ss-form{background:#fff;border:1px solid #ece2f7;border-top:4px solid #ffbd4c;border-radius:20px;box-shadow:0 24px 40px -30px rgba(37,9,52,.55)}
+#success-stories .ss-fi{border-radius:50%;background:#fff4dc;color:#a86b00}
+#success-stories .arrows .ss-pause{background:#fff}
+#success-stories .arrows button{background:#fff;border-color:#44216a;color:#44216a}
+#success-stories .arrows button:hover{background:#44216a;color:#fff}
+@media(max-width:900px){#success-stories .ss-top{flex-direction:column;gap:18px}#hp-main #success-stories .ss-note{margin:14px auto 0 18px}}
+#success-stories .ss-rail{padding:2px 4px 34px;margin:0 -4px -26px}
+/* r31 (Dan Dec 27 4:14 PM EST): testimonials panel = the very light yellow used on gold blocks; lavender panels above and below */
+#hp-main #success-stories .ss-panel{background:radial-gradient(circle at 12% 14%,#ffefcc 0,rgba(255,239,204,0) 40%),linear-gradient(180deg,#fffaf0,#fff4dc);border:1px solid #f6e3b4}
+#hp-main section#services.hs-sec{padding-bottom:28px}
+#hp-main section#success-stories.hs-sec{padding:28px 0}
+@media(max-width:820px){#hp-main section#services.hs-sec{padding-bottom:20px}#hp-main section#success-stories.hs-sec{padding:20px 0}}
+/* r44 Dan: phones show one full video card, arrows centered under it, no Pause, no auto-rotate */
+@media(max-width:600px){#success-stories .ss-card{width:100%}#success-stories .ss-rail{gap:16px}#success-stories .arrows{justify-content:center;gap:14px}#success-stories .arrows .ss-pause{display:none}}

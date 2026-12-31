@@ -1,0 +1,172 @@
+/* #home hero (lead build, Dec 24 2026). One still photo, two preview looks: .hero-dark (default) and .hero-light. Bottom melts into the #hp-main page gradient. */
+#home.hm{position:relative;overflow:hidden;padding:0;display:flex;flex-direction:column;min-height:704px}
+#home .hm-pic{position:absolute;top:0;right:0;bottom:170px;width:62%;z-index:0}
+#home .hm-pic img{width:100%;height:100%;object-fit:cover;object-position:72% 30%}
+#home .hm-pic{-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 16%,#000 40%),linear-gradient(0deg,transparent 0,#000 30%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 16%,#000 40%),linear-gradient(0deg,transparent 0,#000 30%);mask-composite:intersect}
+#home .hm-in{position:relative;z-index:1;flex:1 0 auto;width:100%;padding-top:58px;padding-bottom:34px}
+#home .hm-copy{max-width:720px}
+#home .hm-intro,#home .hm-q{max-width:590px}
+#home .hm-eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 22px}
+#home .hm-best,#home .hm-wd{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:6px 14px 6px 10px;border-radius:999px;font-size:13.5px;font-weight:700;line-height:1.3;text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+#home .hm-best svg{width:17px;height:17px;flex:none}
+#home .hm-wd i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;flex:none}
+#home .hm-wd i svg{width:16px;height:16px}
+#home h1{margin:0 0 16px;font-size:52px;line-height:1.08;font-weight:800;letter-spacing:-.025em}
+#home h1 span{display:block}
+#home h1 .l2{display:inline;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#home .hm-intro{margin:0 0 16px;font-size:17px;line-height:1.65;text-align:justify}
+#home .hm-intro a{color:inherit;text-decoration:none}
+#home .hm-q{display:flex;align-items:center;gap:10px;margin:0 0 26px;font-size:15.5px;font-weight:600;line-height:1.4}
+#home .hm-q>svg{width:18px;height:18px;flex:none}
+#home .hm-qa{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;flex:none;transition:background .15s,color .15s}
+#home .hm-qa svg{width:13px;height:13px}
+#home .hm-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+#home .hm-ctas .btn svg{width:19px;height:19px;flex:none}
+#home .btn.gold{color:#250934}
+#home .btn.gold:hover{background:#ffcb70}
+#home .hm-tel,#home .hm-talent{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-size:16px;text-decoration:none}
+#home .hm-tel svg,#home .hm-talent svg{width:18px;height:18px;flex:none}
+#home .hm-tel:hover,#home .hm-talent:hover{text-decoration:underline;text-underline-offset:3px}
+#home .hm-tw{position:relative;z-index:1;width:100%;max-width:1400px;padding-top:24px;padding-bottom:40px}
+#home .hm-trust{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+#home .hm-trust li{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;background:#fff;border:1px solid #e7dcf4;font-size:13px;font-weight:600;line-height:1.3;color:#250934;box-shadow:0 6px 18px -12px rgba(37,9,52,.45)}
+#home .hm-trust svg{width:15px;height:15px;flex:none;color:#6a1b9a}
+#home a:focus-visible{outline:3px solid #ffbd4c;outline-offset:3px}
+
+/* DARK (default): deep plum like live, photo full strength right, plum fade only behind the text, soft drop into the page gradient */
+#hp-main>#home.hero-dark{background:linear-gradient(180deg,#250934 0,#250934 calc(100% - 260px),#2f0e48 calc(100% - 200px),rgba(74,28,120,.9) calc(100% - 140px),rgba(124,70,190,.6) calc(100% - 80px),rgba(190,150,236,.25) calc(100% - 30px),rgba(228,212,248,0) 100%);color:#fff}
+#home.hero-dark h1{color:#fff}
+#home.hero-dark h1 .l2{color:#ffbd4c}
+#home.hero-dark .hm-intro{color:#e9def5}
+#home.hero-dark .hm-intro a:hover{color:#ffd27a;text-decoration:underline}
+#home.hero-dark .hm-best{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);color:#fff}
+#home.hero-dark .hm-best svg{color:#ffbd4c}
+#home.hero-dark .hm-best:hover{background:rgba(255,255,255,.18);color:#ffd27a}
+#home.hero-dark .hm-wd{background:transparent;border:1px solid rgba(255,255,255,.24);color:#fff}
+#home.hero-dark .hm-wd i{background:#ffbd4c;color:#250934}
+#home.hero-dark .hm-wd:hover{background:rgba(255,255,255,.14);color:#ffd27a}
+#home.hero-dark .hm-q{color:#f1e8fb}
+#home.hero-dark .hm-q>svg{color:#ffbd4c}
+#home.hero-dark .hm-qa{background:rgba(255,255,255,.14);color:#fff}
+#home.hero-dark .hm-qa:hover{background:#ffbd4c;color:#250934}
+#home.hero-dark .hm-tel,#home.hero-dark .hm-talent{color:#fff}
+#home.hero-dark .hm-tel:hover,#home.hero-dark .hm-talent:hover{color:#ffd27a}
+
+/* LIGHT: kit 01-hero look, lavender fade left, dark plum text, gold band on line 2 */
+#hp-main>#home.hero-light{background:linear-gradient(180deg,#d9c6f2 0,#e6d9f8 calc(100% - 220px),rgba(228,212,248,.6) calc(100% - 110px),rgba(228,212,248,0) 100%);color:#250934}
+#home.hero-light h1{color:#250934}
+#home.hero-light h1 .l2{color:#4a148c;background:linear-gradient(180deg,transparent 64%,rgba(255,189,76,.75) 64%,rgba(255,189,76,.75) 92%,transparent 92%)}
+#home.hero-light .hm-intro{color:#3d3349}
+#home.hero-light .hm-intro a:hover{color:#a86b00;text-decoration:underline}
+#home.hero-light .hm-best{background:#fff;border:1px solid #e0d2f3;color:#250934}
+#home.hero-light .hm-best svg{color:#a86b00}
+#home.hero-light .hm-best:hover{color:#a86b00;border-color:#cdb6ea}
+#home.hero-light .hm-wd{background:#fff;border:1px solid #e0d2f3;color:#250934}
+#home.hero-light .hm-wd i{background:#250934;color:#fff}
+#home.hero-light .hm-wd:hover{color:#a86b00;border-color:#cdb6ea}
+#home.hero-light .hm-q{color:#250934}
+#home.hero-light .hm-q>svg{color:#6a1b9a}
+#home.hero-light .hm-qa{background:#fff;color:#6a1b9a;border:1px solid #e0d2f3}
+#home.hero-light .hm-qa:hover{background:#250934;color:#fff}
+#home.hero-light .hm-tel,#home.hero-light .hm-talent{color:#250934}
+#home.hero-light .hm-tel:hover,#home.hero-light .hm-talent:hover{color:#a86b00}
+
+@media (max-width:1200px){#home h1{font-size:46px}#home .hm-intro,#home .hm-q{max-width:540px}#home .hm-pic{width:58%}}
+@media (max-width:1000px){#home h1{font-size:40px}#home .hm-intro,#home .hm-q{max-width:470px}}
+@media (max-width:820px){
+ #home.hm{min-height:0}
+ #home .hm-in{order:1;padding-top:30px;padding-bottom:26px}
+ #home .hm-copy,#home .hm-intro,#home .hm-q{max-width:none}
+ #home .hm-pic{position:relative;order:2;inset:auto;width:auto;height:260px;margin:0 18px;border-radius:20px;overflow:hidden}
+ #home .hm-pic img{object-position:78% 28%}
+ #home .hm-pic{-webkit-mask-image:none;mask-image:none}
+ #home .hm-tw{order:3;padding-top:22px;padding-bottom:30px}
+ #home h1{font-size:34px}
+ #home .hm-intro{font-size:16px;text-align:left}
+ #home .hm-ctas{gap:4px 20px}
+ #home .hm-trust{gap:6px}
+ #home .hm-trust li{font-size:12.5px;padding:6px 11px}
+ #hp-main>#home.hero-dark{background:linear-gradient(180deg,#250934 0,#250934 calc(100% - 240px),#3a1459 calc(100% - 160px),rgba(110,60,170,.6) calc(100% - 70px),rgba(228,212,248,0) 100%)}
+ #hp-main>#home.hero-light{background:linear-gradient(180deg,#e2d3f6 0,#e9ddf8 calc(100% - 200px),rgba(228,212,248,0) 100%)}
+}
+@media (max-width:560px){#home .hm-pic{margin:0 18px}#home h1{font-size:31px}#home .hm-best{font-size:12.5px}}
+/* preview-only hero switch (not for WordPress) */
+.pv-switch{position:fixed;top:14px;right:14px;z-index:9999;display:flex;align-items:center;gap:4px;padding:4px 4px 4px 12px;background:#fff;border:1px solid #e7dcf4;border-radius:999px;box-shadow:0 10px 30px -12px rgba(37,9,52,.45);font-family:"Plus Jakarta Sans",Arial,sans-serif}
+.pv-switch .pv-lbl{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#5f5470;margin-right:6px}
+.pv-switch button{min-height:36px;padding:6px 14px;border:0;border-radius:999px;background:transparent;color:#250934;font:700 13px/1 "Plus Jakarta Sans",Arial,sans-serif;cursor:pointer}
+.pv-switch button:hover{background:#f5effc}
+.pv-switch button[aria-pressed="true"]{background:#250934;color:#fff}
+.pv-switch button:focus-visible{outline:3px solid #ffbd4c;outline-offset:2px}
+@media (max-width:560px){.pv-switch{top:auto;bottom:12px;right:12px}.pv-switch .pv-lbl{display:none}}
+@media(max-width:820px){.pv-switch{top:auto!important;bottom:12px!important;right:50%!important;transform:translateX(50%)}}
+
+/* r3 (Dan Dec 24 2:37-2:38 PM EST): dark hero only, faint Staffingly heart + EKG on the left, trust strip pulled up, no Explore Talent */
+#home.hm{min-height:600px}
+#home .hm-in{padding-top:50px;padding-bottom:10px;flex:0 0 auto}
+@media (min-width:821px){#home .hm-pic{bottom:96px}}
+#home .hm-tw{padding-top:14px;padding-bottom:34px;margin-top:auto}
+#home .hm-heart{position:absolute;z-index:0;left:-70px;top:70px;width:440px;height:auto;opacity:.09;transform:rotate(-8deg);pointer-events:none}
+#home .hm-heart .hh-fill{fill:#c9a8f0}
+#home .hm-heart .hh-ekg{stroke:#ffbd4c;fill:none}
+@media (max-width:820px){#home .hm-heart{width:260px;left:auto;right:-60px;top:20px;opacity:.07}#home .hm-tw{margin-top:0}#home .hm-in{padding-bottom:26px}}
+/* r4 (Dan Dec 24 2:44 PM EST): trust strip = transparent glass pills on the dark plum, white text; the plum fade into the page starts below the strip */
+#hp-main>#home.hero-dark{background:linear-gradient(180deg,#250934 0,#250934 calc(100% - 170px),#2c0c42 calc(100% - 110px),rgba(74,28,120,.85) calc(100% - 70px),rgba(150,105,215,.45) calc(100% - 35px),rgba(228,212,248,0) 100%)}
+#home .hm-tw{padding-bottom:96px}
+#home .hm-trust li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.28);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.12);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#home .hm-trust svg{color:#ffbd4c}
+@media (max-width:820px){#hp-main>#home.hero-dark{background:linear-gradient(180deg,#250934 0,#250934 calc(100% - 120px),rgba(74,28,120,.8) calc(100% - 60px),rgba(228,212,248,0) 100%)}#home .hm-tw{padding-bottom:80px}}
+/* r7 (Dan Dec 26 9:36 AM EST, all light-design pages): hero trust cards stay in ONE row on desktop; phones keep tiles */
+@media (min-width:900px){#home .hm-tw{padding-left:16px;padding-right:16px}#home .hm-trust{flex-wrap:nowrap;gap:clamp(4px,.5vw,8px)}#home .hm-trust li{flex:0 1 auto;white-space:nowrap;font-size:clamp(10.5px,.9vw,13px);padding:7px clamp(7px,.75vw,13px);gap:clamp(4px,.4vw,7px)}#home .hm-trust svg{width:clamp(12px,1vw,15px);height:clamp(12px,1vw,15px)}}
+/* r9 (Dan Dec 27 10:15 AM EST): trust strip back to white cards; less gap down to the Ask AI bar */
+#hp-main>#home.hero-dark{background:linear-gradient(180deg,#250934 0,#250934 calc(100% - 230px),#2f0e48 calc(100% - 180px),rgba(74,28,120,.9) calc(100% - 125px),rgba(124,70,190,.6) calc(100% - 70px),rgba(190,150,236,.25) calc(100% - 25px),rgba(228,212,248,0) 100%)}
+#home .hm-tw{padding-bottom:36px}
+#home .hm-trust li{background:#fff;border:1px solid #e7dcf4;color:#250934;box-shadow:0 6px 18px -12px rgba(37,9,52,.45);-webkit-backdrop-filter:none;backdrop-filter:none}
+#home .hm-trust svg{color:#6a1b9a}
+@media (max-width:820px){#hp-main>#home.hero-dark{background:linear-gradient(180deg,#250934 0,#250934 calc(100% - 240px),#3a1459 calc(100% - 160px),rgba(110,60,170,.6) calc(100% - 70px),rgba(228,212,248,0) 100%)}#home .hm-tw{padding-bottom:28px}}
+
+/* r17 (Dan Dec 27 10:34 AM EST): hero CTA slot 1 slowly rotates Trial <-> phone; slot 2 = instant proposal. Reusable: .stf-rot / .stf-prop */
+#home .stf-rot{position:relative;display:inline-grid;min-width:268px}
+#home .stf-rot>.stf-rot-i{grid-area:1/1;justify-content:center;transition:opacity .7s ease,transform .7s ease}
+#home .stf-rot>.stf-rot-i:not(.is-on){opacity:0;transform:translateY(8px);pointer-events:none;visibility:hidden;transition:opacity .7s ease,transform .7s ease,visibility 0s linear .7s}
+#home .stf-rot>.stf-rot-i.is-on{opacity:1;transform:none;visibility:visible}
+#home .btn.stf-rot-tel{background:#fff;color:#250934;border:1px solid #fff;font-weight:800;letter-spacing:.01em}
+#home .btn.stf-rot-tel:hover{background:#f3eafc;color:#250934}
+#home .btn.stf-rot-tel svg{width:19px;height:19px;flex:none;color:#6a1b9a}
+#home .btn.stf-prop{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#home .btn.stf-prop:hover,#home .btn.stf-prop:focus-visible{background:#fff;color:#250934;border-color:#fff}
+#home .btn.stf-prop svg{width:19px;height:19px;flex:none}
+#home .hm-ctas{gap:12px 14px}
+@media (max-width:600px){#home .stf-rot,#home .btn.stf-prop{width:100%;min-width:0}#home .stf-rot>.stf-rot-i,#home .btn.stf-prop{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){#home .stf-rot>.stf-rot-i{transition:none}}
+#hp-main{overflow-x:clip}
+
+/* r25 (Dan Dec 27 3:56 PM EST): hero background like live (deep plum, photo on the right with a dark side shade), hard stop at the bottom, no purple fade into the page. Trust strip = live single glass bar. */
+#hp-main>#home.hero-dark{background:linear-gradient(135deg,#240e3c 0,#1f0938 22%,#1a0533 50%,#1e0538 100%)}
+@media (min-width:821px){
+ #home .hm-pic{top:0;bottom:0;width:64%;-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.25) 14%,rgba(0,0,0,.75) 28%,#000 42%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.25) 14%,rgba(0,0,0,.75) 28%,#000 42%);-webkit-mask-composite:source-over;mask-composite:add}
+ #home .hm-pic::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,3,40,.55) 0,rgba(20,3,40,0) 24%);pointer-events:none}
+}
+#home .hm-tw{padding-top:18px;padding-bottom:32px}
+#home .hm-trust{background:rgba(26,5,51,.55);border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:14px 28px;justify-content:space-between;gap:6px 14px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#home .hm-trust li{background:none;border:0;box-shadow:none;padding:0;border-radius:0;color:#fff;font-weight:500;gap:6px;-webkit-backdrop-filter:none;backdrop-filter:none}
+#home .hm-trust svg{color:#ffbd4c}
+@media (min-width:900px){#home .hm-trust{flex-wrap:nowrap}#home .hm-trust li{padding:0;font-size:clamp(11px,.88vw,13px)}}
+@media (max-width:899px) and (min-width:821px){#home .hm-trust{flex-wrap:wrap;justify-content:center;gap:8px 22px}#home .hm-trust li{font-size:12.5px}}
+@media (max-width:820px){
+ #hp-main>#home.hero-dark{background:linear-gradient(160deg,#240e3c 0,#1f0938 40%,#1a0533 100%)}
+ #home .hm-tw{padding-top:18px;padding-bottom:24px}
+ #home .hm-trust{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:10px;border-radius:20px}
+ #home .hm-trust li{padding:7px 9px;font-size:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-radius:10px;white-space:normal}
+}
+@media (min-width:900px){#home .hm-tw{max-width:1180px;padding-left:28px;padding-right:28px}#home .hm-trust{padding:14px 24px}}
+/* r43 Dan: hero H1 50px (live 48, old 52) */
+#home h1{font-size:50px}
+@media (max-width:1200px){#home h1{font-size:44px}}
+@media (max-width:1000px){#home h1{font-size:38px}}
+@media (max-width:900px){#home h1{font-size:33px}}
+@media (max-width:560px){#home h1{font-size:30px}}
+
+/* 9th trust item (U.S.-Based Account Leadership, Dan Dec 28 2026): keep one row on desktop */
+@media (min-width:900px){#home .hm-trust{padding:14px 18px;column-gap:10px}#home .hm-trust li{font-size:clamp(9.5px,.79vw,11px);gap:5px}#home .hm-trust svg{width:13px;height:13px}}
+@media (min-width:900px) and (max-width:1099px){#home .hm-trust{flex-wrap:wrap;justify-content:center;row-gap:8px;column-gap:16px}}
+#home .hm-trust li:last-child:nth-child(odd){grid-column:1/-1;justify-content:center}

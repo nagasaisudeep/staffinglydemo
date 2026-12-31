@@ -1,0 +1,6 @@
+/* No soft shadows on cards or buttons inside the page sections. */
+#om #hp-main #practice-booking :is(.inquiry-contact-card,.thm-card):nth-child(n),
+#om #hp-main #patient-communication .pc-play,
+#om #hp-main #faq .fq-acc-s,
+#om #hp-main #provider-communication :is(button,span),
+#om #hp-main #healthcare-it-staffing .it-c{box-shadow:none!important}

@@ -1,0 +1,41 @@
+/* security (group-c): lavender story panel with white badge tiles */
+#hp-main #security.sec{padding:24px 24px 72px}
+#security .sc-shield{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:#fff;color:#6a2c91;box-shadow:0 8px 20px -10px rgba(37,9,52,.4)}
+#security .sc-shield svg{width:26px;height:26px}
+#security .sc-panel{padding:56px 56px 48px;position:relative;overflow:hidden}
+#security .sc-panel::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:#e4d3f6;opacity:.7;pointer-events:none}
+#security .sc-card{position:relative;z-index:1}
+#security .sc-d{background:none;border:0;border-radius:0;margin:0;padding:0}
+#security .sc-d summary{display:flex;align-items:center;gap:18px;padding:0 0 4px;cursor:pointer;list-style:none}
+#security .sc-d summary::after{content:none}
+#security .sc-d summary::-webkit-details-marker{display:none}
+#security .sc-d summary h2{margin:0;flex:1;max-width:none}
+#security .sc-tg{display:inline-flex;align-items:center;gap:8px;flex:none;min-height:46px;padding:0 20px;border:0;border-radius:999px;background:#44216a;color:#fff;font-size:14.5px;font-weight:800;transition:transform .15s,box-shadow .15s}
+#security .sc-tg .kic{width:16px;height:16px;transition:transform .2s}
+#security .sc-d summary:hover .sc-tg{transform:translateY(-1px);box-shadow:0 10px 22px -12px rgba(37,9,52,.6)}
+#security .sc-d summary:focus-visible{outline:3px solid #ffbd4c;outline-offset:6px;border-radius:12px}
+#security .sc-hide{display:none}
+#security .sc-d[open] .sc-hide{display:inline}
+#security .sc-d[open] .sc-show{display:none}
+#security .sc-d[open] .sc-tg .kic{transform:rotate(180deg)}
+#security .sc-badges{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;padding:30px 0 6px}
+#security .sc-b>a{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;min-height:200px;border:1px solid #fff;border-radius:20px;background:#fff;text-decoration:none;color:#250934;text-align:center;padding:14px;box-shadow:0 14px 28px -22px rgba(37,9,52,.55);transition:transform .18s,box-shadow .18s}
+#security .sc-b>a:hover{transform:translateY(-3px);box-shadow:0 20px 32px -20px rgba(37,9,52,.5)}
+#security .sc-b>a:focus-visible{outline:3px solid #ffbd4c;outline-offset:3px}
+#security .sc-im img{width:auto;max-width:100%;height:164px;object-fit:contain}
+#security .sc-gb{display:block;width:130px;height:56px;overflow:hidden}
+#security .sc-gb img{width:130px;height:auto}
+#security .sc-gs{color:#b07800;letter-spacing:2px;font-size:15px;margin-top:4px}
+#security .sc-g strong{font-size:30px;line-height:1.1;font-weight:800;color:#250934;margin:4px 0}
+#security .sc-gl,#security .sc-oac{font-size:12px;font-weight:700;letter-spacing:.06em;color:#5f5470}
+#security .sc-oan{font-size:19px;line-height:1.2;font-weight:800;color:#250934;margin-bottom:8px}
+#security .sc-oas{font-size:13px;color:#3d3349;margin:2px 0 10px}
+#security .sc-oaa{font-size:13.5px;font-weight:700;color:#6a1b9a}
+#security .sc-press{display:flex;align-items:center;gap:28px;flex-wrap:wrap;margin-top:26px;padding:20px 26px;border-radius:18px;background:rgba(255,255,255,.78);border:1px solid #fff;box-shadow:0 14px 30px -24px rgba(37,9,52,.5)}
+#security .sc-press h2{margin:0;color:#6a2c91;font-size:14px;font-weight:800;letter-spacing:.08em;text-align:left;max-width:none}
+#security .sc-logos{display:flex;align-items:center;justify-content:space-around;gap:30px;flex:1;flex-wrap:wrap}
+#security .sc-logos img{height:40px;width:auto}
+#security .sc-press p{margin:0;font-size:13px;color:#5f5470}
+@media(max-width:1000px){#security .sc-badges{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){#hp-main #security.sec{padding:8px 0 52px}#security .sc-panel{padding:40px 20px 30px}#security .sc-panel::after{width:140px;height:140px;right:-50px;top:-50px}#security .sc-d summary{flex-wrap:wrap;gap:14px}#security .sc-d summary h2{flex:1 1 calc(100% - 70px)}#security .sc-press{flex-direction:column;align-items:flex-start;gap:14px;padding:18px}#security .sc-logos{justify-content:flex-start}}
+@media(max-width:560px){#security .sc-badges{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#security .sc-b>a{min-height:160px}#security .sc-im img{height:130px}#security .sc-logos{gap:20px}#security .sc-logos img{height:32px}}

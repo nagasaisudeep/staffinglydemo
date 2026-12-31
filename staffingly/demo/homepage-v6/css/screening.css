@@ -1,0 +1,41 @@
+/* Talent screening: one animated scene on top of each card, 6-second loop, paused off screen (js/screening.js). */
+#om #hp-main #qualifications .ql-grid{gap:16px}
+#om #hp-main #qualifications .ql-c:nth-child(n){display:flex;flex-direction:column;padding:12px 12px 28px;border:0;border-radius:32px;background:#fff}
+#om #hp-main #qualifications .ql-art{display:block;width:100%;height:auto;margin:0 0 22px;border-radius:22px;background:linear-gradient(145deg,#7d3fae,#451b68 48%,#250934)}
+#om #hp-main #qualifications .ql-c h3{margin:0 14px;font-size:21px;line-height:1.25;letter-spacing:-.02em}#om #hp-main #qualifications .ql-c .ql-lb{margin:5px 14px 8px;font-size:16px;font-weight:650;color:var(--pu)}#om #hp-main #qualifications .ql-c .ql-d{margin:0 14px;font-size:15.5px;line-height:1.5;color:var(--tx);text-align:left}
+#om #hp-main #qualifications .ql-c:not(:last-child)::after{top:124px;right:-30px;width:44px;height:44px;margin-top:-22px;border:5px solid #f4ecfc;border-radius:50%;box-sizing:border-box;background:#ffbd4c;color:var(--ink);font-size:17px}
+#om #hp-main #qualifications .ql-art :is(g,path,rect,circle)[class]{transform-box:fill-box;transform-origin:center}
+#om #hp-main #qualifications .ql-art .qa-arc{transform-box:view-box;transform-origin:0 0}
+#om #hp-main #qualifications .qa-orb{offset-path:path("M20 118A140 44 0 1 1 300 118A140 44 0 1 1 20 118Z");offset-distance:12%}#om #hp-main #qualifications .qa-orb2{offset-distance:62%}
+@media(prefers-reduced-motion:no-preference){
+#om #hp-main #qualifications .ql-art [class]{animation:6s cubic-bezier(.4,0,.2,1) infinite}#om #hp-main #qualifications.ql-off .ql-art [class]{animation-play-state:paused}
+#om #hp-main #qualifications .ql-art .qa-t1{animation-name:qa-t1}#om #hp-main #qualifications .ql-art .qa-t2{animation-name:qa-t2}#om #hp-main #qualifications .ql-art .qa-t3{animation-name:qa-t3}
+#om #hp-main #qualifications .ql-art .qa-lens{animation-name:qa-lens}#om #hp-main #qualifications .ql-art .qa-seal{animation-name:qa-seal}#om #hp-main #qualifications .ql-art .qa-bk{animation-name:qa-sway}
+#om #hp-main #qualifications .ql-art .qa-fl{transform-origin:left}#om #hp-main #qualifications .ql-art .qa-f1{animation-name:qa-f1}#om #hp-main #qualifications .ql-art .qa-f2{animation-name:qa-f2}#om #hp-main #qualifications .ql-art .qa-f3{animation-name:qa-f3}
+#om #hp-main #qualifications .ql-art .qa-arc{stroke-dasharray:100;animation-name:qa-arc}#om #hp-main #qualifications .ql-art .qa-dt{stroke-dasharray:100;animation-name:qa-dt}#om #hp-main #qualifications .ql-art .qa-cur{animation-name:qa-cur}#om #hp-main #qualifications .ql-art .qa-ch{transform-origin:bottom;animation:qa-ch 3s ease-in-out infinite alternate}#om #hp-main #qualifications .ql-art .qa-ch:nth-child(2){animation-delay:-1s}#om #hp-main #qualifications .ql-art .qa-ch:nth-child(3){animation-delay:-2s}
+#om #hp-main #qualifications .ql-art .qa-bob{animation:qa-bob 4s ease-in-out infinite alternate}#om #hp-main #qualifications .ql-art .qa-b2{animation-delay:-2s}
+#om #hp-main #qualifications .ql-art .qa-orb{animation:qa-orb 9s linear infinite}#om #hp-main #qualifications .ql-art .qa-orb2{animation-delay:-4.5s}#om #hp-main #qualifications .ql-art .qa-scan{animation-name:qa-scan}#om #hp-main #qualifications .ql-art .qa-shk{animation-name:qa-shk}#om #hp-main #qualifications .ql-art .qa-pw{animation-name:qa-pw}#om #hp-main #qualifications .ql-art .qa-w2{animation-delay:.18s}#om #hp-main #qualifications .ql-art .qa-w3{animation-delay:.36s}#om #hp-main #qualifications .ql-art .qa-w4{animation-delay:.54s}
+#om #hp-main #qualifications .ql-art .qa-lf{animation-name:qa-lf}#om #hp-main #qualifications .ql-art .qa-rt{animation-name:qa-rt}#om #hp-main #qualifications .ql-art .qa-hit{animation-name:qa-hit}#om #hp-main #qualifications .ql-art .qa-ring{animation-name:qa-ring}#om #hp-main #qualifications .ql-art .qa-flow{animation:qa-flow 3s linear infinite}}
+@keyframes qa-t1{0%,10%{transform:scale(0)}16%{transform:scale(1.25)}20%,94%{transform:none}100%{transform:scale(0)}}
+@keyframes qa-t2{0%,24%{transform:scale(0)}30%{transform:scale(1.25)}34%,94%{transform:none}100%{transform:scale(0)}}
+@keyframes qa-t3{0%,38%{transform:scale(0)}44%{transform:scale(1.25)}48%,94%{transform:none}100%{transform:scale(0)}}
+@keyframes qa-lens{0%,12%{transform:none}22%,28%{transform:translateY(26px)}36%,44%{transform:translateY(52px)}58%,88%{transform:translate(-62px,64px) rotate(-14deg)}100%{transform:none}}
+@keyframes qa-seal{0%,50%{transform:scale(1.7) rotate(-24deg);opacity:0}60%{transform:scale(.9);opacity:1}66%,94%{transform:none;opacity:1}100%{transform:scale(.7);opacity:0}}
+@keyframes qa-sway{50%{transform:rotate(3deg)}}
+@keyframes qa-f1{0%,5%{transform:scaleX(0)}16%,95%{transform:none}100%{transform:scaleX(0)}}
+@keyframes qa-f2{0%,18%{transform:scaleX(0)}30%,95%{transform:none}100%{transform:scaleX(0)}}
+@keyframes qa-f3{0%,32%{transform:scaleX(0)}44%,95%{transform:none}100%{transform:scaleX(0)}}
+@keyframes qa-arc{0%,5%{stroke-dashoffset:100}16%,20%{stroke-dashoffset:67}30%,34%{stroke-dashoffset:34}46%,94%{stroke-dashoffset:0}100%{stroke-dashoffset:100}}
+@keyframes qa-dt{0%,46%{stroke-dashoffset:100;opacity:0}47%{opacity:1}56%,94%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes qa-cur{0%,14%{transform:none}22%,30%{transform:translate(4px,34px)}38%,46%{transform:translate(0,68px)}60%,90%{transform:translate(52px,86px)}100%{transform:none}}
+@keyframes qa-ch{from{transform:scaleY(.55)}}
+@keyframes qa-bob{from{transform:translateY(-6px)}to{transform:translateY(6px)}}
+@keyframes qa-orb{from{offset-distance:0%}to{offset-distance:100%}}
+@keyframes qa-scan{0%,8%{transform:translateY(-50px)}42%,100%{transform:translateY(200px)}}
+@keyframes qa-shk{0%,46%{transform:translateY(-15px)}54%{transform:translateY(2px)}58%,94%{transform:none}100%{transform:translateY(-15px)}}
+@keyframes qa-pw{0%,8%{opacity:.25;transform:scale(.7)}16%,88%{opacity:1;transform:none}100%{opacity:.25;transform:scale(.7)}}
+@keyframes qa-lf{0%,6%{transform:translateX(-22px) rotate(-6deg)}34%,92%{transform:none}100%{transform:translateX(-22px) rotate(-6deg)}}
+@keyframes qa-rt{0%,6%{transform:translateX(22px) rotate(6deg)}34%,92%{transform:none}100%{transform:translateX(22px) rotate(6deg)}}
+@keyframes qa-hit{0%,34%{transform:scale(0)}44%{transform:scale(1.18)}50%,92%{transform:none}100%{transform:scale(0)}}
+@keyframes qa-ring{0%,40%{transform:none;opacity:0}42%{opacity:1}64%,100%{transform:scale(2.3);opacity:0}}
+@keyframes qa-flow{to{stroke-dashoffset:-111}}

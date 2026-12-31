@@ -1,0 +1,61 @@
+/* faq (group-c): story heading + sticky note, pill tabs, light question cards */
+#hp-main #faq.sec{padding:84px 0 80px}
+#faq .fq-head{display:grid;grid-template-columns:minmax(0,1fr) 270px;column-gap:48px;align-items:start;margin-bottom:26px}
+#faq .fq-eyi{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#6a2c91;color:#fff;flex:none}
+#faq .fq-eyi svg{width:18px;height:18px}
+#faq .fq-lead{margin-bottom:0}
+#faq .fq-stick{--tilt:2.5deg;margin:34px 0 0;width:auto}
+#faq .fq-stick .fq-sub{margin:0;font-size:15px;line-height:1.55;color:#14324a;font-weight:600}
+#faq .fq-box{margin-top:0}
+#faq .fq-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 24px;padding:8px;border-radius:24px;background:#f5effc;border:1px solid #ece2f7;width:auto}
+#faq .fq-tabs button{font:inherit;font-size:14.5px;font-weight:700;color:#3d2a52;background:transparent;border:0;border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer;transition:background .15s,color .15s,box-shadow .15s}
+#faq .fq-tabs button:hover{background:#fff;color:#250934}
+#faq .fq-tabs button[aria-selected="true"]{background:#44216a;color:#fff;box-shadow:0 8px 18px -10px rgba(37,9,52,.6)}
+#faq .fq-tabs button:focus-visible{outline:3px solid #ffbd4c;outline-offset:2px}
+#faq .fq-short{display:none}
+#faq .fq-panel:focus-visible{outline:none}
+#faq .meeting-context{max-width:820px;margin:0 0 20px;text-align:left;font-size:15.5px;line-height:1.65;color:#4a3a5a}
+#faq .fq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+#faq .fq-col{display:grid;gap:16px;align-content:start}
+#faq .fq-grid details{margin:0;padding:0 22px;border-radius:18px;border:1px solid #ece2f7;border-left:4px solid #b79ad6;background:linear-gradient(160deg,#fbf8fe,#fff 70%);box-shadow:0 12px 26px -24px rgba(37,9,52,.5);transition:border-color .15s,box-shadow .15s}
+#faq .fq-col>details:nth-child(3n+2){border-left-color:#7fcbd3;background:linear-gradient(160deg,#f2fafb,#fff 70%)}
+#faq .fq-col>details:nth-child(3n){border-left-color:#f0c873;background:linear-gradient(160deg,#fff9ec,#fff 70%)}
+#faq .fq-grid details[open]{border-color:#d8c4ee;border-left-color:#6a2c91;background:#fff;box-shadow:0 18px 34px -22px rgba(74,20,140,.4)}
+#faq .fq-grid summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;font-size:16px;line-height:1.45;font-weight:700;color:#250934;min-height:44px;cursor:pointer;list-style:none}
+#faq .fq-grid summary::-webkit-details-marker{display:none}
+#faq .fq-grid summary::after{content:"";position:static;flex:none;width:32px;height:32px;border-radius:50%;background:#fff url("../img/draw/faq-chev.svg") center/14px no-repeat;box-shadow:0 6px 14px -8px rgba(37,9,52,.45);transition:transform .2s,background-color .15s}
+#faq .fq-grid details[open] summary::after{content:"";transform:rotate(180deg);background-color:#44216a;background-image:url("../img/draw/faq-chev-w.svg")}
+#faq .fq-grid summary:hover{color:#4a148c}
+#faq .fq-grid summary:focus-visible{outline:3px solid #ffbd4c;outline-offset:4px;border-radius:10px}
+#faq .fq-a{padding:0 0 18px;font-size:15.5px;line-height:1.7;color:#3d3349}
+#faq .fq-a p{margin:0 0 12px;text-align:justify}
+#faq .fq-a p:last-child{margin-bottom:0}
+#faq .fq-a strong{color:#250934}
+#faq .fq-a q{font-style:italic}
+#faq .fq-note{text-align:left;max-width:none;margin:28px 0 0;padding:14px 18px;border-radius:14px;background:#fff8e9;border:1px solid #f3dfae;font-size:13.5px;color:#5a4a2a}
+@media(max-width:900px){
+ #hp-main #faq.sec{padding:52px 0}
+ #faq .fq-head{grid-template-columns:minmax(0,1fr);margin-bottom:20px}
+ #faq .fq-stick{margin:30px auto 8px;width:260px;max-width:calc(100% - 20px)}
+ #faq .fq-grid{grid-template-columns:minmax(0,1fr)}
+ #faq .fq-long{display:none}
+ #faq .fq-short{display:inline}
+ #faq .fq-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:auto;border-radius:18px}
+ #faq .fq-tabs::-webkit-scrollbar{display:none}
+ #faq .fq-tabs button{flex:none;font-size:14px;padding:10px 16px}
+ #faq .fq-grid details{padding:0 16px}
+ #faq .fq-a p{text-align:left}
+}
+
+/* r16 (Dan Dec 27 10:33 AM EST): FAQ body collapsed by default; heading, lead and sticky note stay visible */
+#faq .fq-acc{margin-top:8px}
+#faq .fq-acc>summary{list-style:none;display:flex;align-items:center;justify-content:center;gap:14px;width:max-content;max-width:100%;margin:0 auto;padding:10px 10px 10px 24px;border-radius:999px;background:#fff;border:1px solid #e3d4f3;color:#250934;font-weight:700;font-size:16px;cursor:pointer;box-shadow:0 12px 26px -18px rgba(37,9,52,.5);transition:transform .2s,box-shadow .2s}
+#faq .fq-acc>summary::-webkit-details-marker{display:none}
+#faq .fq-acc>summary:hover{transform:translateY(-2px);box-shadow:0 16px 30px -18px rgba(37,9,52,.55)}
+#faq .fq-acc>summary:focus-visible{outline:3px solid #ffbd4c;outline-offset:3px}
+#faq .fq-acc-pl{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#ffbd4c;color:#250934;transition:transform .25s}
+#faq .fq-acc-pl svg{width:18px;height:18px}
+#faq .fq-acc[open]>summary{margin-bottom:24px}
+#faq .fq-acc[open] .fq-acc-pl{transform:rotate(45deg)}
+#faq details.fq-acc{background:none;border:0;border-radius:0;padding:0;margin:8px 0 0}
+#faq .fq-acc>summary::after{content:none;display:none}
