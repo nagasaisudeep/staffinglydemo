@@ -96,3 +96,7 @@
 #om #hp-main #home-m .hm-cells:nth-child(n){opacity:.05}
 /* Prior Authorization name card sits a little lower, so the logo on the shirt stays visible */
 #om #hp-main #home-m .p3:nth-child(n)>figcaption{bottom:-12px}
+/* tablet and phone: the links row and AI bar are taller, so the dark glow runs on below both before it melts into white */
+@media(max-width:1000px){#om #hp-main>#home-m#home-m:first-child::before,#om #hp-main>#home-m#home-m:first-child::after{bottom:-580px}
+#om #hp-main #home-m#home-m~#hu-links{background:linear-gradient(180deg,transparent calc(100% - 112px),rgba(58,18,96,.35) calc(100% - 100px),rgba(84,32,130,.72) calc(100% - 88px),rgba(118,62,170,.93) calc(100% - 74px),#a679d2 calc(100% - 60px),#d0b1ea calc(100% - 46px),#ecdcf9 calc(100% - 32px),#f9f4fd calc(100% - 18px),#fff calc(100% - 4px))}
+#om #home-m#home-m~#hu-links #ask-ai .ask-rate{border:0}}

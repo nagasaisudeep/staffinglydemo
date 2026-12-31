@@ -26,7 +26,7 @@
 #om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .ask-input input::placeholder{color:#5a4a68}#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai #copy-question{color:#6a2c91}#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai #copy-question:hover{background:#eadcfb}
 #om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai button:focus-visible{outline-color:#7b1fa2}#om #hp-main #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .ai-status{color:#250934}
 /* tablet and phone: the row and the AI bar are taller, so the glow runs on below both */
-@media(max-width:1000px){#om #hp-main>#home-m#home-m::before{bottom:-640px}#om #hp-main #home-m#home-m~#hu-links{background:linear-gradient(180deg,rgba(255,255,255,0) calc(100% - 172px),rgba(255,255,255,.2) calc(100% - 148px),rgba(255,255,255,.55) calc(100% - 122px),rgba(255,255,255,.88) calc(100% - 96px),#fff calc(100% - 72px))}#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .ask-rate{border:0}}
+@media(max-width:1000px){#om #hp-main>#home-m#home-m::before{bottom:-640px}#om #hp-main #home-m#home-m~#hu-links{background:linear-gradient(180deg,rgba(255,255,255,0) calc(100% - 108px),rgba(255,255,255,.2) calc(100% - 84px),rgba(255,255,255,.55) calc(100% - 58px),rgba(255,255,255,.88) calc(100% - 30px),#fff calc(100% - 6px))}#om #home-m#home-m~#hu-links:not(.ask-on) #ask-ai .ask-rate{border:0}}
 @media(max-width:640px){#om #hp-main>#home-m#home-m::before{bottom:-580px}}
 /* DNA floats a few pixels in place, slowly */
 @media(prefers-reduced-motion:no-preference){#om #hp-main #home-m#home-m .hm-cells img{animation:hl-float 9s ease-in-out infinite alternate}}
